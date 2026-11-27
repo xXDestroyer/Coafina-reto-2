@@ -1,0 +1,50 @@
+export interface EntityRef { qid: string; label: string }
+export interface Coordinate { latitude: number; longitude: number; precision: number | null; globe: string }
+export interface Institution {
+  qid: string;
+  labels: { es: string | null; en: string | null };
+  descriptions: { es: string | null; en: string | null };
+  aliases: { es: string[]; en: string[] };
+  scope_roots: string[];
+  types: EntityRef[];
+  countries: EntityRef[];
+  territories: EntityRef[];
+  operators: EntityRef[];
+  subjects: EntityRef[];
+  addresses: { text: string; language: string }[];
+  websites: string[];
+  images: string[];
+  inception: { time: string; precision: number }[];
+  coordinates: Coordinate[];
+  claim_states: Record<string, string[]>;
+  revision_id: number | null;
+  modified: string | null;
+  review_status: 'unreviewed';
+  country_membership: 'declared' | 'territorial-query';
+  selection_country_qid: string;
+}
+export interface Dataset {
+  schema_version: '1.0'; dataset_id: string; generated_at: string;
+  country_qid: string; source: 'Wikidata'; license: 'CC0-1.0'; manifest_path: string;
+  records: Institution[];
+  counts: {total: number; scientific: number; with_coordinates: number; without_coordinates: number; generic_candidates: number};
+  wdqs_links: { table: string; map: string };
+  type_counts: { qid: string; label: string; count: number }[];
+}
+export interface Country {
+  code: string; name: string; qid: string; center: number[]; zoom: number;
+  externalDirectory: string; verifiedAudit: boolean;
+}
+export interface SnapshotStatus {
+  status: 'success' | 'error'; last_attempt_at: string; error: string | null;
+  retained_snapshot?: boolean;
+}
+export interface LoadResult { dataset: Dataset | null; status: SnapshotStatus | null; error: string | null }
+// Reserved contracts: no persistence or approval is simulated in this release.
+export interface Evidence { url: string; excerpt: string; retrieved_at: string; source_date: string | null; page: string | null }
+export interface Proposal {
+  id: string; qid: string | null; institution_name: string; property: string;
+  current_value: unknown; proposed_value: unknown; evidence: Evidence[]; justification: string;
+  status: 'draft' | 'pending' | 'needs-evidence' | 'approved-local' | 'rejected';
+}
+export interface ReviewEvent { proposal_id: string; reviewer_id: string; decision: Proposal['status']; justification: string; created_at: string }
