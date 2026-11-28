@@ -1,0 +1,6 @@
+SELECT DISTINCT ?class ?classLabel ?parent ?parentLabel WHERE {
+  VALUES ?root { wd:Q588140 wd:Q148319 }
+  ?class wdt:P279* ?root .
+  OPTIONAL { ?class wdt:P279 ?parent }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+}

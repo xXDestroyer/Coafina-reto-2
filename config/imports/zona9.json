@@ -1,0 +1,17 @@
+{
+  "sheet": "Inventario DMQ",
+  "nationalSheet": "Archivo Ecuador 2019",
+  "proposalsSheet": "Propuestas QID",
+  "sourceDate": "2019",
+  "license": "unverified-local-only",
+  "fields": {
+    "id": "ID", "name": "Museo", "inclusion": "Alcance educativo DMQ",
+    "officialCandidate": "Núcleo oficial preliminar", "disciplines": "Códigos temáticos candidatos",
+    "primaryDiscipline": "Disciplina principal", "classification": "Tipología 2019",
+    "province": "Provincia", "canton": "Cantón", "city": "Ciudad",
+    "parish": "Parroquia", "address": "Dirección (fuente)", "phone": "Teléfono fijo histórico (validar)",
+    "website": "Web (2019)", "hours": "Horario (2019)", "page": "Página PDF",
+    "source": "Fuente directorio", "additionalSource": "Fuente adicional",
+    "qidCandidate": "QID candidato", "capturedAt": "Fecha captura"
+  }
+}

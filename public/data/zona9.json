@@ -1,0 +1,1917 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "zona9-local-subset",
+  "generated_at": "2026-11-27T21:36:04.544384+00:00",
+  "country_qid": "Q736",
+  "source": "Wikidata",
+  "license": "CC0-1.0",
+  "manifest_path": "data/raw/wikidata/ec/20261127T213541870635Z/manifest.json",
+  "records": [
+    {
+      "qid": "Q111109459",
+      "labels": {
+        "es": "Museo Arqueológico Weilbauer",
+        "en": "Museo Arqueológico Weilbauer"
+      },
+      "descriptions": {
+        "es": "Museo Arqueológico en la ciudad de Quito",
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2490363153,
+      "modified": "2026-05-12T10:02:54Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        },
+        {
+          "qid": "Q3329412",
+          "label": "museo arqueológico"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q122840060",
+      "labels": {
+        "es": "Museo de sitio La Florida",
+        "en": null
+      },
+      "descriptions": {
+        "es": "museuo de Ecuador",
+        "en": "museum in Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.14696625626572288,
+          "longitude": -78.50736107920429,
+          "precision": 1e-08,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2404626821,
+      "modified": "2025-09-14T07:31:20Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q126546688",
+      "labels": {
+        "es": "Palacio del Antiguo Círculo Militar",
+        "en": "Palacio del Antiguo Círculo Militar"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "palace and museum in Quito, Pichincha, Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": [
+          "Palacio del Antiguo Círculo Militar, Quito"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.21917,
+          "longitude": -78.51059,
+          "precision": 1e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2540307728,
+      "modified": "2026-09-05T00:00:55Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q16560",
+          "label": "palacio"
+        },
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q130397525",
+      "labels": {
+        "es": "Convento de San Diego",
+        "en": "Convent of San Diego"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "religious complex in Quito, Ecuador"
+      },
+      "aliases": {
+        "es": [
+          "Recoleta de San Diego",
+          "Convento de los frailes menores de San Diego",
+          "Recoleta de San Diego de Alcalá"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.223714,
+          "longitude": -78.522299,
+          "precision": 1e-06,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2560923571,
+      "modified": "2026-10-26T03:43:27Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q44613",
+          "label": "monasterio"
+        },
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        },
+        {
+          "qid": "Q16970",
+          "label": "iglesia"
+        },
+        {
+          "qid": "Q98116669",
+          "label": "complejo religioso"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Convento de San Diego, Quito.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1597-01-30T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q17374407",
+      "labels": {
+        "es": "Museo Nacional del Ecuador",
+        "en": "National Museum of Ecuador"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "national museum in Pichincha, Ecuador"
+      },
+      "aliases": {
+        "es": [
+          "Museo del Banco Central del Ecuador",
+          "Museo Nacional del Banco Central del Ecuador"
+        ],
+        "en": [
+          "Museum of the Central Bank of Ecuador",
+          "National Museum of the Central Bank of Ecuador"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.21,
+          "longitude": -78.495,
+          "precision": 0.001,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2520030041,
+      "modified": "2026-07-20T05:18:59Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Casa de la Cultura Ecuatoriana 01.JPG"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q18416960",
+      "labels": {
+        "es": "Museo Alberto Mena Caamaño",
+        "en": "Alberto Mena Caamaño Museum"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "museum in Quito, Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.2198662,
+          "longitude": -78.5131179,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2390190527,
+      "modified": "2025-08-10T14:30:58Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Museo Alberto Mena Caamaño (Quito).JPG"
+      ],
+      "inception": [
+        {
+          "time": "+1957-01-01T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q18416972",
+      "labels": {
+        "es": "Museo Casa de Sucre",
+        "en": "Sucre House"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "museum in Quito, Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.221667,
+          "longitude": -78.5131,
+          "precision": 0.0089832200704542,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2422374189,
+      "modified": "2025-10-27T04:05:33Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "O Sexo 2, O Sexo, Agolada.JPG"
+      ],
+      "inception": [
+        {
+          "time": "+1977-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q19896440",
+      "labels": {
+        "es": "Museo de la Ciudad (Quito)",
+        "en": "City Museum"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "History museum in Quito, Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.223056,
+          "longitude": -78.515,
+          "precision": 0.0089832209156373,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "value"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2441970116,
+      "modified": "2025-12-13T17:43:03Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "addresses": [
+        {
+          "text": "García Moreno, Quito 170405",
+          "language": "es"
+        }
+      ],
+      "websites": [],
+      "images": [
+        "Museo de la Ciudad, Quito (exterior) pic b1.JPG"
+      ],
+      "inception": [
+        {
+          "time": "+1998-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q21869596",
+      "labels": {
+        "es": "Museo de sitio Intiñán",
+        "en": "Intiñan Museum"
+      },
+      "descriptions": {
+        "es": "museo ubicado en Quito, Ecuador",
+        "en": "museum in Quito, Ecuador"
+      },
+      "aliases": {
+        "es": [
+          "Mueo Intiñán"
+        ],
+        "en": [
+          "Intiñan Museum"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.00071380555555556,
+          "longitude": -78.454411111111,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2475701866,
+      "modified": "2026-03-27T19:39:10Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Mitad del Mundo GPS equator.JPG"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q22671183",
+      "labels": {
+        "es": null,
+        "en": "Cinemateca Nacional del Ecuador"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "film archive in Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.214816,
+          "longitude": -78.50368,
+          "precision": 1e-06,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2375635853,
+      "modified": "2025-07-08T01:23:26Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q1352795",
+          "label": "filmoteca"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "addresses": [],
+      "websites": [
+        "http://www.cinematecaecuador.com"
+      ],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q23020418",
+      "labels": {
+        "es": "Museo Camilo Egas",
+        "en": "Museo Camilo Egas"
+      },
+      "descriptions": {
+        "es": "museo de arte en Quito, Ecuador",
+        "en": "Ecuadorian art museum"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.2174143,
+          "longitude": -78.5092339,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2422417309,
+      "modified": "2025-10-27T07:12:55Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q272586",
+          "label": "Pichincha"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [
+        {
+          "time": "+1980-01-01T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q23072880",
+      "labels": {
+        "es": null,
+        "en": "Museo Ecuadoriano de Ciencias Naturales"
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.186143,
+          "longitude": -78.4855838,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "value"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2029548461,
+      "modified": "2023-12-14T04:37:18Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q9055813",
+          "label": "Parque La Carolina"
+        }
+      ],
+      "addresses": [
+        {
+          "text": "Rumipamba 341 y Av. de los Shyris Iñaquito",
+          "language": "es"
+        }
+      ],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q23759598",
+      "labels": {
+        "es": "Panóptico de Quito",
+        "en": "Panopticon"
+      },
+      "descriptions": {
+        "es": "ex penal en Quito",
+        "en": "former prison in Quito"
+      },
+      "aliases": {
+        "es": [
+          "Penal García Moreno",
+          "Panoptico",
+          "Penal Garcia Moreno"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.2175,
+          "longitude": -78.5207,
+          "precision": 0.0001,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2438001421,
+      "modified": "2025-12-04T11:33:44Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q40357",
+          "label": "prisión"
+        },
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Antiguo Penal García Moren, Quito, Ecuador.jpg"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q23816850",
+      "labels": {
+        "es": "Museo Fray Pedro Gocial San Francisco",
+        "en": "Museum of the church of St. Francis, Quito"
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [
+          "Museo de la Iglesia de San Francisco de Quito"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2131407986,
+      "modified": "2024-04-17T16:19:14Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q2822134",
+      "labels": {
+        "es": "Abya Yala",
+        "en": "Abya Yala"
+      },
+      "descriptions": {
+        "es": "editorial ecuatoriana de la Universidad Politecnica Salesiana especialmente sobre cultura indigena",
+        "en": "Ecuadorian publishing house and museum"
+      },
+      "aliases": {
+        "es": [
+          "Museo Abya Yala",
+          "Editorial Abya Yala",
+          "Ediciones Abya-Yala",
+          "Editorial Universitaria Abya-Yala"
+        ],
+        "en": [
+          "Editorial Abya Yala"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.20767319444444,
+          "longitude": -78.488920611111,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2547557641,
+      "modified": "2026-09-18T21:13:14Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q2085381",
+          "label": "editorial"
+        },
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "addresses": [],
+      "websites": [
+        "https://abyayala.org.ec/"
+      ],
+      "images": [
+        "Editorial y Museo Abya Yala.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1975-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q56324110",
+      "labels": {
+        "es": "Museo Numismático del Ecuador",
+        "en": "Numismatic Museum of Ecuador"
+      },
+      "descriptions": {
+        "es": "museo de Ecuador",
+        "en": "museum in Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.22101718570891185,
+          "longitude": -78.51395763154713,
+          "precision": 1e-08,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2551175107,
+      "modified": "2026-09-30T05:57:44Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q5640065",
+      "labels": {
+        "es": "La Capilla del Hombre",
+        "en": "La Capilla del Hombre"
+      },
+      "descriptions": {
+        "es": "museo de arte ubicado en Quito, Ecuador",
+        "en": "art museum in Quito, Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.1908,
+          "longitude": -78.4695,
+          "precision": 0.0001,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "value"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2422400162,
+      "modified": "2025-10-27T06:02:13Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "addresses": [
+        {
+          "text": "Calle Mariano Calvache E18-94 y Lorenzo Chávez, Barrio Bellavista",
+          "language": "es"
+        }
+      ],
+      "websites": [
+        "http://www.capilladelhombre.com"
+      ],
+      "images": [
+        "La Capilla del Hombre, Quito.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+2000-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q6033890",
+      "labels": {
+        "es": "Museo de Arte Precolombino Casa del Alabado",
+        "en": "Casa del Alabado Pre-Columbian Art Museum"
+      },
+      "descriptions": {
+        "es": "museo de arte precolombino en Ecuador",
+        "en": "museum"
+      },
+      "aliases": {
+        "es": [
+          "Casa del Alabado"
+        ],
+        "en": [
+          "Casa del Alabado Museum of Pre-Columbian Art",
+          "Casa del Alabado"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.221258,
+          "longitude": -78.515822,
+          "precision": 0.001,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2377493453,
+      "modified": "2025-07-10T16:57:25Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q207694",
+          "label": "museo de arte"
+        },
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "addresses": [],
+      "websites": [
+        "http://alabado.org"
+      ],
+      "images": [
+        "Quito Museo Casa del Alabado seen from Calle Cuenca.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+2010-04-11T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        },
+        {
+          "time": "+2010-01-01T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q6034022",
+      "labels": {
+        "es": "Museo de Historia Natural Gustavo Orcés V.",
+        "en": "Gustavo Orcés V. Natural History Museum"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "natural history museum in Quito, Ecuador"
+      },
+      "aliases": {
+        "es": [
+          "Museo de Historia Natural Gustavo Orces V."
+        ],
+        "en": [
+          "Gustavo Orces V. Natural History Museum",
+          "MEPN",
+          "Museo de Historia Natural Gustavo Orcés V."
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.210394,
+          "longitude": -78.492844,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2492211494,
+      "modified": "2026-05-15T20:26:24Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Gustavo Orcés Natural History Museum in Quito, Ecuador. 001.JPG",
+        "The Gustavo Orcés Natural History Museum is on the campus of The National Polytechnic School in Quito, Ecuador..JPG",
+        "Inside the (Gustavo Orcés Natural History Museum) on the campus of The National Polytechnic School, Quito.JPG"
+      ],
+      "inception": [
+        {
+          "time": "+2005-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q56569631",
+      "labels": {
+        "es": "Instituto Nacional de Biodiversidad",
+        "en": "National Biodiversity Institute"
+      },
+      "descriptions": {
+        "es": "institución pública de investigación en Ecuador",
+        "en": "public research institution in Ecuador"
+      },
+      "aliases": {
+        "es": [
+          "INABIO",
+          "MECN",
+          "QCNE",
+          "Museo Ecuatoriano de Ciencias Naturales",
+          "Herbario Nacional"
+        ],
+        "en": [
+          "INABIO",
+          "MECN",
+          "QCNE"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.185714,
+          "longitude": -78.485669,
+          "precision": 1e-06,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2572773814,
+      "modified": "2026-11-20T18:18:16Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q43229",
+          "label": "organización"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [
+        "http://inabio.biodiversidad.gob.ec"
+      ],
+      "images": [],
+      "inception": [
+        {
+          "time": "+2014-01-01T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "search-unconfirmed",
+      "discovery_method": "name-search; country and identity not confirmed",
+      "entity_role": "instance-candidate"
+    }
+  ],
+  "counts": {
+    "total": 20,
+    "scientific": 0,
+    "with_coordinates": 18,
+    "without_coordinates": 2,
+    "generic_candidates": 20
+  },
+  "wdqs_links": {
+    "map": "https://query.wikidata.org/#%23defaultView%3AMap%0A%23%20Las%20coordenadas%20son%20opcionales%3B%20las%20filas%20sin%20ellas%20se%20consultan%20en%20table.rq.%0ASELECT%20DISTINCT%20%3Fitem%20%3FitemLabel%20%3Fcoord%20WHERE%20%7B%0A%20%20VALUES%20%3Froot%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%0A%20%20%3Fitem%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Froot%20.%0A%20%20VALUES%20%3Farea%20%7B%20wd%3AQ2466472%20wd%3AQ2900%20%7D%0A%20%20%7B%20%3Fitem%20wdt%3AP131%2A%20%3Farea%20%7D%20UNION%20%7B%20%3Fitem%20wdt%3AP276%2Fwdt%3AP131%2A%20%3Farea%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fcoord%20%7D%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%7D%0A%7D%0A",
+    "table": "https://query.wikidata.org/#%23%20DMQ%20Q2466472%3B%20Quito%20urbano%20Q2900%20como%20alternativa%20territorial%20expl%C3%ADcita.%0A%23%20No%20requiere%20P17%3B%20no%20demuestra%20exhaustividad%20cuando%20falta%20toda%20relaci%C3%B3n%20territorial.%0A%23%20Coordenadas%20opcionales%3A%20esta%20tabla%20conserva%20instituciones%20sin%20ubicaci%C3%B3n.%0ASELECT%20DISTINCT%20%3Fitem%20%3FitemLabel%20%3FitemDescription%20%3Ftype%20%3FtypeLabel%20%3Fcoord%20WHERE%20%7B%0A%20%20VALUES%20%3Froot%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%0A%20%20%3Fitem%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Froot%20.%0A%20%20VALUES%20%3Farea%20%7B%20wd%3AQ2466472%20wd%3AQ2900%20%7D%0A%20%20%7B%20%3Fitem%20wdt%3AP131%2A%20%3Farea%20%7D%20UNION%20%7B%20%3Fitem%20wdt%3AP276%2Fwdt%3AP131%2A%20%3Farea%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP31%20%3Ftype%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fcoord%20%7D%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%7D%0A%7D%0A"
+  },
+  "type_counts": [],
+  "territorial_scope": "Q2466472",
+  "territorial_method": "P131 captured Quito/DMQ OR municipal polygon; subset of historical country snapshot, not exhaustive"
+}

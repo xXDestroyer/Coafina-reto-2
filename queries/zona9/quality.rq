@@ -1,0 +1,15 @@
+SELECT DISTINCT ?item ?itemLabel ?country ?territory ?address ?coord ?type ?labelEs ?descriptionEs ?labelEn ?descriptionEn WHERE {
+  ?item wdt:P31/wdt:P279* wd:Q33506 .
+  VALUES ?area { wd:Q2466472 wd:Q2900 }
+  { ?item wdt:P131* ?area } UNION { ?item wdt:P276/wdt:P131* ?area }
+  OPTIONAL { ?item wdt:P17 ?country }
+  OPTIONAL { ?item wdt:P131 ?territory }
+  OPTIONAL { ?item wdt:P6375 ?address }
+  OPTIONAL { ?item wdt:P625 ?coord }
+  OPTIONAL { ?item wdt:P31 ?type }
+  OPTIONAL { ?item rdfs:label ?labelEs FILTER(LANG(?labelEs)="es") }
+  OPTIONAL { ?item schema:description ?descriptionEs FILTER(LANG(?descriptionEs)="es") }
+  OPTIONAL { ?item rdfs:label ?labelEn FILTER(LANG(?labelEn)="en") }
+  OPTIONAL { ?item schema:description ?descriptionEn FILTER(LANG(?descriptionEn)="en") }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+}

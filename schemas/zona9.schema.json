@@ -1,0 +1,9 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "type":"object","required":["version","territory","records","report","proposalsOriginal"],
+  "properties":{
+    "version":{"const":"zona9-1.0"},"territory":{"const":"zona9"},
+    "records":{"type":"array","items":{"type":"object","required":["id","name","identityConfirmed","historical","contactVerified","inclusion","original","provenance"],"properties":{"id":{"type":"string","minLength":1},"name":{"type":"string","minLength":1},"identityConfirmed":{"const":false},"contactVerified":{"const":false},"historical":{"const":true},"inclusion":{"enum":["provisional-included","provisional-excluded"]},"qidCandidate":{"type":["string","null"],"pattern":"^Q[1-9][0-9]*$"},"original":{"type":"object"},"provenance":{"type":"object","required":["file","sha256","sheet","row"]}}}},
+    "report":{"type":"object"},"proposalsOriginal":{"type":"array"}
+  }
+}

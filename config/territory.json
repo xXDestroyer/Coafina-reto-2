@@ -1,0 +1,16 @@
+{
+  "id": "zona9",
+  "name": "Distrito Metropolitano de Quito",
+  "shortName": "Zona 9 · Quito",
+  "countryQid": "Q736",
+  "qid": "Q2466472",
+  "urbanQid": "Q2900",
+  "center": [-0.15, -78.48],
+  "zoom": 10,
+  "defaultView": "expanded",
+  "officialRoots": ["Q588140", "Q148319"],
+  "archivedCountries": ["ec", "pe", "ve"],
+  "boundarySource": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/limite_dmq_pugs_a_2024/FeatureServer/0",
+  "boundaryLicense": "unverified-local-only",
+  "territoryIdentitySource": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=eswiki&titles=Distrito%20metropolitano%20de%20Quito&format=json"
+}
