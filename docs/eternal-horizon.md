@@ -91,7 +91,9 @@ porque no se proporcionaron identidades ni atribuciones individuales confirmadas
 Archivos nuevos: `src/ui/home.ts`, `src/domain/home.ts`, `src/horizon.css`,
 `config/team.json`, `config/sources.json`, `tests/home.test.ts`, los dos scripts,
 fuentes OFL, siluetas SVG, manifiestos públicos, GeoJSON y este informe.
-Modificados: `src/main.ts`, `index.html`, `package.json`.
+Modificados: `src/main.ts`, `index.html`, `package.json` y `.gitattributes`.
+Los recursos conservan sus bytes originales en Git para mantener sus hashes
+entre sistemas operativos; también se comprobaron los ocho blobs del repositorio.
 No se instalaron paquetes npm o Python adicionales.
 
 ```powershell
