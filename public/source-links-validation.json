@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-11-28T04:49:43.641411+00:00",
+  "links": [
+    {
+      "url": "https://www.wikidata.org/",
+      "status": 200,
+      "final_url": "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    },
+    {
+      "url": "https://query.wikidata.org/",
+      "status": 200,
+      "final_url": "https://query.wikidata.org/"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "status": 200,
+      "final_url": "https://commons.wikimedia.org/wiki/Main_Page"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Wikidata:WikiProject_Heritage_institutions",
+      "status": 200,
+      "final_url": "https://www.wikidata.org/wiki/Wikidata:WikiProject_Heritage_institutions"
+    },
+    {
+      "url": "https://www.ibermuseos.org/acciones/observatorio-iberoamericano-de-museos/registro-de-museos-iberoamericanos/",
+      "status": 200,
+      "final_url": "https://www.ibermuseos.org/acciones/observatorio-iberoamericano-de-museos/registro-de-museos-iberoamericanos/"
+    },
+    {
+      "url": "https://laa-hecap.github.io/coafina/reto-02.html",
+      "status": 200,
+      "final_url": "https://laa-hecap.github.io/coafina/reto-02.html"
+    },
+    {
+      "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "status": 200,
+      "final_url": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "url": "https://github.com/xXDestroyer/Coafina-reto-2",
+      "status": 200,
+      "final_url": "https://github.com/xXDestroyer/Coafina-reto-2"
+    }
+  ]
+}

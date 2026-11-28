@@ -7,7 +7,7 @@
     "dev": "vite --host 127.0.0.1",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "test": "node --experimental-strip-types --test tests/domain.test.ts tests/research.test.ts tests/taxonomy.test.ts"
+    "test": "node --experimental-strip-types --test tests/domain.test.ts tests/research.test.ts tests/taxonomy.test.ts tests/home.test.ts"
   },
   "dependencies": {
     "leaflet": "^1.9.4",

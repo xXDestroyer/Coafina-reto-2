@@ -1,0 +1,54 @@
+{
+  "retrieved_at": "2026-11-28T04:44:17.987723+00:00",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/dancingscript/DancingScript%5Bwght%5D.ttf",
+      "path": "public/fonts/DancingScript.ttf",
+      "sha256": "21808625578fe8d8cd10cb684be546dca077b27cd03a53a2f1ec11dc743c924c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/dancingscript/OFL.txt",
+      "path": "public/fonts/dancingscript-OFL.txt",
+      "sha256": "6f090277c00af96651ce6dbcc38ff1591047a3bffef486e80b6a32e8276a8201"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/pressstart2p/PressStart2P-Regular.ttf",
+      "path": "public/fonts/PressStart2P-Regular.ttf",
+      "sha256": "034c77f1f05ec89421e4a63f0e3a4ca1ecf852cc6d2bf611f126f275728e017d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/pressstart2p/OFL.txt",
+      "path": "public/fonts/pressstart2p-OFL.txt",
+      "sha256": "705960c3281a5765ecc0b59bd4ed7ca59eed165748076bc2fc3e8fdbfeb944b0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
+      "path": "data/raw/design/ne_50m_admin_0_countries.geojson",
+      "sha256": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb"
+    },
+    {
+      "path": "public/geography/ec.svg",
+      "sha256": "65d07bf5e893629865fc98a166cd517893078c3a375dc3e05335aa134ec6c8af",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
+      "feature": "ECU",
+      "license": "public-domain",
+      "projection": "local equirectangular, uniform scale, complete multipart geometry"
+    },
+    {
+      "path": "public/geography/pe.svg",
+      "sha256": "63f029c01db0f21461655f1360cf344af25a35f10599f16c2d9ff0a1a3163d9a",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
+      "feature": "PER",
+      "license": "public-domain",
+      "projection": "local equirectangular, uniform scale, complete multipart geometry"
+    },
+    {
+      "path": "public/geography/ve.svg",
+      "sha256": "c5b5e48e3dbdcb5d14a4916210701a52257b2e8b325667b6ea6d684b5a8db33b",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
+      "feature": "VEN",
+      "license": "public-domain",
+      "projection": "local equirectangular, uniform scale, complete multipart geometry"
+    }
+  ]
+}

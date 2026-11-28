@@ -1,3 +1,5 @@
+import {homeHTML,countryNumbers,homeStatsHTML,animateHome} from './ui/home';
+import teamConfig from '../config/team.json';
 import {branchIds,taxonomy,disciplineLabels,matchesTaxonomy,emptyTaxonomyFilters,markerIdentity,taxonomyIcon,mapLocations,classificationOf,type TaxonomyFilters} from './domain/taxonomy';
 import {taxonomyControls,taxonomyLegend,classificationBadges,markerHTML} from './ui/taxonomy';
 import L from 'leaflet';
@@ -5,6 +7,7 @@ import 'leaflet/dist/leaflet.css';
 import './styles.css';
 import './research.css';
 import './taxonomy.css';
+import './horizon.css';
 import 'leaflet.markercluster/dist/MarkerCluster.css';
 import 'leaflet.markercluster/dist/MarkerCluster.Default.css';
 import type {} from 'leaflet.markercluster';
@@ -41,7 +44,6 @@ const icons: Record<string, string> = {
 };
 const icon = (name: string) => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icons[name] || icons.globe}</svg>`;
 const date = (value: string) => new Date(value).toLocaleString('es-EC', {dateStyle:'medium', timeStyle:'short', timeZone:'America/Guayaquil'});
-const statusLabel = (result?: LoadResult): string => result?.dataset ? `${result.dataset.counts.scientific} en el alcance científico` : result ? 'Captura no disponible' : 'Comprobando captura…';
 let allLoads: Record<string, LoadResult> = {};
 let activeCountry: Country | undefined;
 let activeLoad: LoadResult | undefined;
@@ -61,6 +63,7 @@ let contributionTarget:string|null=null;
 let contributionName='';
 let validation:Awaited<ReturnType<typeof loadValidation>>=null;
 let homeWorkspace:ResearchWorkspace|null=null;
+let cleanupHome:(()=>void)|undefined;
 const reducedMotion=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
 function favorites():Set<string>{try{return new Set(JSON.parse(localStorage.getItem('mapa-vivo-favorites')||'[]'));}catch{return new Set();}}
 
@@ -92,24 +95,28 @@ function updateURL() {
   history.replaceState(null, '', `${location.pathname}${p.size ? '?' + p : ''}`);
 }
 
+function homeProposals(){return countries.flatMap(c=>mergeProposals(c.code==='ec'?homeWorkspace?.proposals||[]:[],c.code));}
+function refreshHomeData(){
+  if(activeCountry||!document.querySelector('.horizon-home'))return;
+  countries.forEach(c=>{const node=document.querySelector('#stats-'+c.code);if(node)node.innerHTML=countryNumbers(allLoads[c.code],homeWorkspace,c.code);});
+  const stats=document.querySelector('#home-stats');if(stats)stats.innerHTML=homeStatsHTML(allLoads,homeWorkspace,homeProposals());
+}
 function home() {
-  sequence++;
-  destroyMap(); activeCountry = undefined; selected = null;
-  history.replaceState(null, '', location.pathname);
-  app.innerHTML = `<div class="home">
-    <header class="home-header"><a class="brand" href="./" aria-label="Mapa Vivo, inicio">${brand()}</a><span class="open-label">CONOCIMIENTO ABIERTO · LATINOAMÉRICA</span><a href="#method" id="about-link">Acerca del proyecto</a></header>
-    <main id="main" class="home-main">
-      <section class="home-intro"><div class="eyebrow"><span class="small-orbit"></span> UNA REGIÓN, MUCHAS FORMAS DE DESCUBRIR</div><h1>La ciencia tiene<br>un lugar.<br><em>Encuéntralo.</em></h1><p>Explora museos científicos y planetarios de Latinoamérica. Descubre sus historias y ayúdanos a mejorar el conocimiento abierto.</p><div class="intro-credit">${icon('globe')} Datos de Wikidata <span>·</span> Un proyecto para CoAfina</div>
-      <div class="orbital-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="planet-grid">${icon('globe')}</div><span class="satellite">✦</span></div></section>
-      <section class="country-selection" aria-labelledby="choose-country"><div class="eyebrow">ELIGE DÓNDE EXPLORAR</div><h2 id="choose-country">Tu próximo descubrimiento</h2><p class="muted">Comienza por un país. Cada dato es un punto de partida.</p><div class="country-cards">${countries.map(c => `<button class="country-card" data-country="${c.code}"><span class="country-art art-${c.code}" aria-hidden="true"><span class="country-code">${esc(c.code.toUpperCase())}</span>${icon('pin')}</span><span class="country-card-body"><strong>${esc(c.name)}</strong><span class="country-stats" id="stats-${c.code}">${statusLabel(allLoads[c.code])}</span><span class="country-facts">Directorio externo: ${c.code==='ec'&&homeWorkspace?'importado localmente · 175 + 148 registros':c.externalDirectory === 'available-unreviewed' ? 'originales disponibles · uso local' : 'pendiente'}<br>Auditoría verificada: ${c.verifiedAudit ? 'disponible' : 'pendiente'}</span></span><span class="country-action">Explorar</span></button>`).join('')}</div><p class="source-note">${icon('audit')} Las capturas conservan sus fechas y fuentes. Una ausencia de datos no equivale a una ausencia de instituciones.</p></section>
-    </main><footer class="home-footer"><span>Ciencia, educación y patrimonio para todas las personas.</span><span>Prototipo de investigación · Sin ediciones automáticas en Wikidata</span></footer></div>`;
-  document.querySelectorAll<HTMLButtonElement>('[data-country]').forEach(b => b.onclick = () => { thematic=emptyTaxonomyFilters(); filters = {search:'',scope:'science',type:'',info:''}; tableView = false; section = 'explore'; void openCountry(b.dataset.country!); });
-  document.querySelector('#about-link')!.addEventListener('click', e => {e.preventDefault(); section = 'method'; void openCountry('ec');});
+  sequence++;cleanupHome?.();
+  destroyMap();activeCountry=undefined;selected=null;initialBounds=null;areaOnly=false;mobileView='map';
+  history.replaceState(null,'',location.pathname);
+  app.innerHTML=homeHTML(countries,allLoads,homeWorkspace,homeProposals(),brand());
+  document.querySelectorAll<HTMLButtonElement>('[data-country]').forEach(b=>b.onclick=()=>{
+    thematic=emptyTaxonomyFilters();filters={search:'',scope:'science',type:'',info:''};tableView=false;section='explore';void openCountry(b.dataset.country!);
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-home-section]').forEach(b=>b.onclick=()=>{section=b.dataset.homeSection!;void openCountry('ec');});
+  cleanupHome=animateHome(app.querySelector<HTMLElement>('.horizon-home')!);
 }
 
 async function openCountry(code: string) {
   const country = countries.find(c => c.code === code);
   if (!country) { home(); return; }
+  cleanupHome?.();cleanupHome=undefined;
   const token = ++sequence;
   destroyMap(); activeCountry = country; activeLoad = undefined;
   app.innerHTML = `<main id="main" class="loading"><div class="brand">${brand()}</div><h1>Cargando ${esc(country.name)}</h1><p>Abriendo la captura de Wikidata…</p></main>`;
@@ -125,9 +132,10 @@ const sections = [
 function renderShell() {
   destroyMap();
   const c = activeCountry!;
-  app.innerHTML = `<div class="workspace"><header class="app-header"><button class="brand brand-button" id="home" aria-label="Volver a selección de país">${brand()}</button><span class="header-divider"></span><span class="header-caption">Explorador de ciencia y conocimiento abierto</span><label class="country-switch">${icon('globe')}<span class="sr-only">Seleccionar país</span><select id="country-switch">${countries.map(x => `<option value="${x.code}" ${x.code === c.code ? 'selected' : ''}>${x.name}</option>`).join('')}</select></label><span class="prototype-label">PROTOTIPO</span></header>
+  app.innerHTML = `<div class="workspace"><header class="app-header"><button class="brand brand-button" id="home" aria-label="Volver a selección de país">${brand()}</button><span class="header-divider"></span><span class="team-wordmark workspace-team">${esc(teamConfig.name)}</span><label class="country-switch">${icon('globe')}<span class="sr-only">Seleccionar país</span><select id="country-switch">${countries.map(x => `<option value="${x.code}" ${x.code === c.code ? 'selected' : ''}>${x.name}</option>`).join('')}</select></label><button class="workspace-home" id="workspace-home" aria-label="Home, volver al inicio">Home</button></header>
       <nav class="rail" aria-label="Secciones">${sections.map(([id, symbol, label]) => `<button data-section="${id}" class="rail-button ${section === id ? 'active' : ''}" aria-label="${label}" title="${label}" ${section === id ? 'aria-current="page"' : ''}>${icon(symbol)}<span>${id === 'proposals' ? 'Propuestas' : id === 'community' ? 'Participar' : id === 'method' ? 'Método' : label}</span></button>`).join('')}<span class="rail-bottom">CC0<br>Wikidata</span></nav><main id="main" class="workspace-main"></main></div>`;
   document.querySelector<HTMLButtonElement>('#home')!.onclick = home;
+  document.querySelector<HTMLButtonElement>('#workspace-home')!.onclick=home;
   document.querySelector<HTMLSelectElement>('#country-switch')!.onchange = e => {selected = null; thematic=emptyTaxonomyFilters(); filters = {search:'',scope:'science',type:'',info:''};initialBounds=null;areaOnly=false; void openCountry((e.target as HTMLSelectElement).value);};
   document.querySelectorAll<HTMLButtonElement>('[data-section]').forEach(b => b.onclick = () => { section = b.dataset.section!; renderShell(); });
   if (section === 'explore') renderExplorer(); else renderSection();
@@ -145,7 +153,7 @@ function renderExplorer() {
   const d = activeLoad!.dataset;
   const types = new Map<string,string>();
   d?.records.forEach(r => r.types.forEach(t => types.set(t.qid, t.label)));
-  document.querySelector('#main')!.innerHTML = `<div class="explorer">
+  document.querySelector('#main')!.innerHTML = `<div class="explorer ${tableView ? 'is-table' : ''}">
     <aside class="results-panel" aria-label="Búsqueda e instituciones"><div class="panel-heading"><div class="eyebrow">EXPLORAR ${esc(activeCountry!.name.toUpperCase())}</div><h1>Espacios para descubrir</h1><p class="muted">Museos, ciencia y nuevas perspectivas.</p></div>
     <label class="search-box">${icon('search')}<span class="sr-only">Buscar por nombre o QID</span><input id="search" type="search" placeholder="Busca una institución o QID" value="${esc(filters.search)}" autocomplete="off"></label>
     <div class="filters"><label>Alcance<select id="scope"><option value="science">Ciencia Wikidata + selección externa</option><option value="official">Alcance oficial del reto</option><option value="all">Todo el inventario de museos</option><option value="research">Otros museos para investigar</option></select></label><label>Clasificación<select id="type"><option value="">Todas las clasificaciones</option>${[...types.entries()].sort((a,b) => a[1].localeCompare(b[1],'es')).map(([id,label]) => `<option value="${id}">${esc(label)}</option>`).join('')}</select></label><label>Disponibilidad de información<select id="info"><option value="">Todos los registros</option><option value="no-coordinates">Sin coordenadas</option><option value="no-description">Sin descripción en español</option><option value="no-address">Sin dirección</option><option value="no-country">Sin país declarado</option><option value="generic">Clasificación genérica, por revisar</option></select></label></div>
@@ -260,6 +268,7 @@ function initMap() {
 
 function setView(table: boolean) {
   tableView = table;
+  document.querySelector('.explorer')!.classList.toggle('is-table',table);
   document.querySelector<HTMLElement>('#map')!.hidden = table;
   document.querySelector<HTMLElement>('#table-container')!.hidden = !table;
   document.querySelector('#map-view')!.classList.toggle('selected', !table);
@@ -299,7 +308,7 @@ function updateResults(fit = false) {
   const count = document.querySelector('#result-count')!;
   count.textContent = data ? (records.some(r=>!r.qid)?`${records.length} registros · ${records.filter(r=>r.qid).length} QID`:`${records.length} ${records.length === 1 ? 'institución' : 'instituciones'}`) : 'Datos no disponibles';
   document.querySelector('#results-list')!.innerHTML = records.length ? records.map(r => `<button class="institution-card ${selected === keyOf(r) ? 'active' : ''}" data-qid="${esc(keyOf(r))}"><span class="institution-icon taxonomy-institution-icon" style="--category:${markerIdentity(r).color}">${taxonomyIcon(markerIdentity(r).icon)}</span><span class="institution-card-content"><strong>${esc(nameOf(r))}</strong><span class="institution-type">${esc(r.types.map(t => t.label).join(' · ') || ('external_theme' in r ? r.external_theme+' · selección externa pendiente' : 'Sin clasificación'))}</span>${classificationBadges(r)}<span class="institution-location">${esc(r.territories.map(t => t.label).join(' · ') || ('external_city'in r?r.external_city:'Entidad territorial no indicada'))}</span><span class="record-status ${r.coordinates.length ? 'located' : 'missing'}">${r.coordinates.length ? 'Con ubicación' : 'Sin coordenadas · visible en tabla'}</span></span></button>`).join('') : `<div class="empty-state">${icon('search')}<h2>${data ? 'Sin resultados para estos filtros' : 'Aún no hay una captura disponible'}</h2><p>${data ? 'Prueba con otro nombre o amplía el alcance. Los registros sin coordenadas permanecen en el listado.' : 'Consulta el aviso de extracción. Esto no significa que no existan instituciones.'}</p></div>`;
-  document.querySelector('#table-container')!.innerHTML = `<div class="table-intro"><h2>El inventario, sin puntos ciegos</h2><p>Esta tabla conserva también las instituciones sin coordenadas. Los tipos científicos se distinguen del inventario de investigación.</p></div><table><caption class="sr-only">Instituciones filtradas de ${esc(activeCountry!.name)}</caption><thead><tr><th scope="col">Institución</th><th scope="col">Clasificación</th><th scope="col">Ubicación</th><th scope="col">Coordenadas</th><th scope="col">Wikidata</th></tr></thead><tbody>${records.map(r => `<tr><td><button class="table-name" data-qid="${esc(keyOf(r))}">${esc(nameOf(r))}</button><span class="table-subtitle">${!r.qid?'Selección externa · sin QID confirmado':isScientific(r)?'Alcance técnico científico':'Para investigar'}</span></td><td>${esc(r.types.map(t => t.label).join('; '))}${classificationBadges(r)}</td><td>${esc(r.territories.map(t => t.label).join('; ') || 'No indicada')}</td><td>${r.coordinates.length ? r.coordinates.map(c => `${c.latitude.toFixed(5)}, ${c.longitude.toFixed(5)}`).join('<br>') : '<span class="record-status missing">Sin coordenadas</span>'}</td><td>${r.qid?`<a href="https://www.wikidata.org/wiki/${r.qid}" target="_blank" rel="noopener noreferrer">${r.qid}</a>`:'Sin QID confirmado'}</td></tr>`).join('')}</tbody></table>${!records.length ? '<p class="table-empty">No hay filas disponibles para la selección actual.</p>' : ''}`;
+  document.querySelector('#table-container')!.innerHTML = `<div class="table-intro"><h2>El inventario, sin puntos ciegos</h2><p>Esta tabla conserva también las instituciones sin coordenadas. Los tipos científicos se distinguen del inventario de investigación.</p><p class="table-result-count"><strong>${records.length}</strong> registros · ${records.filter(r=>r.coordinates.length).length} con ubicación · ${records.filter(r=>!r.coordinates.length).length} sin coordenadas.</p></div><table><caption class="sr-only">Instituciones filtradas de ${esc(activeCountry!.name)}</caption><thead><tr><th scope="col">Institución</th><th scope="col">Clasificación</th><th scope="col">Ubicación</th><th scope="col">Coordenadas</th><th scope="col">Wikidata</th></tr></thead><tbody>${records.map(r => `<tr><td><button class="table-name" data-qid="${esc(keyOf(r))}">${esc(nameOf(r))}</button><span class="table-subtitle">${!r.qid?'Selección externa · sin QID confirmado':isScientific(r)?'Alcance técnico científico':'Para investigar'}</span></td><td>${esc(r.types.map(t => t.label).join('; '))}${classificationBadges(r)}</td><td>${esc(r.territories.map(t => t.label).join('; ') || 'No indicada')}</td><td>${r.coordinates.length ? r.coordinates.map(c => `${c.latitude.toFixed(5)}, ${c.longitude.toFixed(5)}`).join('<br>') : '<span class="record-status missing">Sin coordenadas</span>'}</td><td>${r.qid?`<a href="https://www.wikidata.org/wiki/${r.qid}" target="_blank" rel="noopener noreferrer">${r.qid}</a>`:'Sin QID confirmado'}</td></tr>`).join('')}</tbody></table>${!records.length ? '<p class="table-empty">No hay filas disponibles para la selección actual.</p>' : ''}`;
   document.querySelectorAll<HTMLButtonElement>('[data-qid]').forEach(b => b.onclick = () => openDetail(b.dataset.qid!));
   markers?.clearLayers();markerIndex.clear();
   const points: L.LatLngExpression[] = [];
@@ -376,10 +385,10 @@ async function boot() {
   const bounds=p.get('bbox')?.split(',').map(Number);if(bounds?.length===4&&bounds.every(Number.isFinite)&&Math.abs(bounds[0])<=90&&Math.abs(bounds[2])<=90&&Math.abs(bounds[1])<=180&&Math.abs(bounds[3])<=180)initialBounds=[[bounds[0],bounds[1]],[bounds[2],bounds[3]]];
   const code = p.get('country');
   if (code) void openCountry(code); else home();
-  void loadResearch('ec').then(w=>{homeWorkspace=w;const node=document.querySelector('[data-country=ec] .country-facts');if(node&&w)node.textContent='Directorio y RMI: 175 + 148 registros · selección operativa: 12 · verificación pendiente';});
+  void loadResearch('ec').then(w=>{homeWorkspace=w;refreshHomeData();});
   await Promise.all(countries.map(async c => {
     allLoads[c.code] = await loadCountry(c);
-    const n = document.querySelector(`#stats-${c.code}`); if (n) n.textContent = statusLabel(allLoads[c.code]);
+    refreshHomeData();
   }));
 }
 void boot();
