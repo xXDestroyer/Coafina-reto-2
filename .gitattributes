@@ -1,0 +1,5 @@
+* text=auto
+data/raw/** -text
+*.rq text eol=lf
+*.ts text eol=lf
+*.py text eol=lf
