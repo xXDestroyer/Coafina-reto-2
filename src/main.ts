@@ -310,6 +310,7 @@ function initMap() {
     const node = document.querySelector<HTMLElement>('#tile-error'); if (node) node.hidden = false;
   }).addTo(map);
   if(isZona()&&boundary){const outline=L.geoJSON(boundary as any,{style:{color:'#9E2A2B',weight:2,fillOpacity:.025},interactive:false}).addTo(map);outline.bindTooltip('Límite DMQ · Municipio de Quito · PUGS 2024');if(!initialBounds){const bounds=outline.getBounds();initialBounds=[[bounds.getSouth(),bounds.getWest()],[bounds.getNorth(),bounds.getEast()]];}}
+  if(isZona()&&boundary)map.attributionControl.addAttribution(`<a href="${territory.boundarySource}" target="_blank" rel="noopener noreferrer">Límite DMQ · Municipio de Quito · PUGS 2024</a>`);
   markers = L.markerClusterGroup({showCoverageOnHover:false,spiderfyOnMaxZoom:true,zoomToBoundsOnClick:true,maxClusterRadius:45,animate:!reducedMotion(),iconCreateFunction:cluster=>L.divIcon({html:`<span>${cluster.getChildCount()}</span>`,className:'science-cluster',iconSize:[44,44]})}).addTo(map);
   map.on('moveend',()=>{if(areaOnly&&!selecting&&!tableView)updateResults();});
   if(initialBounds)map.fitBounds(initialBounds,{animate:false});

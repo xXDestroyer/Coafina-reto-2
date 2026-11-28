@@ -1,8 +1,65 @@
 # Mapa Vivo
 
-Explorador local de museos científicos, sus subclases y planetarios de Ecuador,
-Venezuela y Perú. Prototipo del Reto 02 de CoAfina, con espacio local de investigación,
-comparación y revisión de propuestas. Ver `docs/stage-2-report.md`.
+Plataforma de exploración, investigación y mantenimiento de museos y planetarios
+del **Distrito Metropolitano de Quito — Zona 9**, para CoAfina 2026, Reto 02.
+Eternal Horizon: **Descubrir. Conectar. Actualizar.**
+
+La página inicial abre Explorar, Investigar y Actualizar. Núcleo oficial de Wikidata,
+alcance educativo ampliado e inventario territorial son conjuntos distintos.
+Las bases de Ecuador, Perú y Venezuela, y la integración de Jokabel, se conservan
+como archivo para expansión; no se presentan como resultados exclusivos del DMQ.
+
+Equipo: Ariel (arquitectura, desarrollo e integración), Cynthia (fuentes y validación),
+Vicky (mantenimiento, lenguas y pruebas) y Jokabel (datos, SPARQL y auditoría).
+Roles declarados por el equipo; verificaciones y pruebas con usuarios pendientes
+no se presentan como realizadas.
+
+Consulte [informe Zona 9](docs/zona9-implementation-report.md),
+[guía de colaboración](docs/collaboration-zona9.md) y
+[asistente y preparación de telefonía](docs/maintenance-prototype.md).
+
+### Importar el recurso local Zona 9
+
+Con dependencias instaladas, desde esta carpeta:
+
+```powershell
+.\.venv\Scripts\python.exe -m pipeline.zona9_geography --fetch
+.\.venv\Scripts\python.exe -m pipeline.zona9 "C:\Users\Ariel Ramos\Downloads\Mapa_Vivo_Zona_9_Quito.xlsx"
+npm.cmd run dev
+```
+
+`--fetch` solo obtiene las dos geometrías municipales cuando faltan sus capturas
+exactas. No consulta repetitivamente el servicio. Originales, geometrías y extractos
+externos quedan en `data/research/zona9/`, ignorados por Git y fuera de dist.
+El Excel no se modifica. CSV y JSON con columnas equivalentes también se admiten;
+el mapeo está en `config/imports/zona9.json`.
+
+La captura CC0 territorial incluida contiene 20 QID; la importación privada añade
+61 filas históricas, de las cuales 44 tienen inclusión preliminar. No se suman
+como identidades confirmadas. Cero propuestas verificadas: se requiere revisión
+humana. Sin importación privada, se puede consultar el inventario Wikidata.
+
+### Demostración del asistente
+
+Abra **Actualizar**, autorice la simulación, pulse Comenzar y después
+**Cargar ejemplo ficticio para demostración**. Revise y confirme el resumen:
+el borrador aparece como SIMULADO en la cola local. No pertenece a un museo real
+ni cambia el inventario. El modo de voz requiere capacidades del navegador y
+tiene alternativa escrita. Telefonía real y grabación están deshabilitadas.
+
+```powershell
+npm.cmd test
+.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p "test_*.py"
+npm.cmd run build
+# Ejecución remota explícita, un intento; respeta caché y cooldown:
+.\.venv\Scripts\python.exe -m pipeline.audit_wdqs --query-dir queries/zona9 --query-name table.rq --limit 1
+```
+
+WDQS puede no responder; no bloquea la consulta de capturas locales. La aplicación
+no es una PWA offline: requiere el servidor local; la cartografía necesita red.
+No hay backend compartido, autenticación ni llamadas reales. Las revisiones se
+guardan en el navegador y se intercambian por archivos.
 
 ## Inicio rápido (Windows / PowerShell)
 
@@ -20,8 +77,8 @@ npm.cmd run dev
 ```
 
 Abrir http://127.0.0.1:5173/. Las capturas reales están incluidas: el navegador
-no consulta SPARQL por cada visita. La cartografía OSM y las fuentes tipográficas
-requieren conexión; la interfaz tiene tipografías de respaldo. No se precargan
+no consulta SPARQL por cada visita. La cartografía OSM requiere conexión; las fuentes
+tipográficas abiertas se alojan localmente y tienen alternativas de respaldo. No se precargan
 teselas. Si falla el mapa base, el catálogo y la tabla siguen siendo utilizables.
 
 La instalación editable es opcional para ejecutar `python -m pipeline.extract`
