@@ -1,6 +1,20 @@
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import './styles.css';
+import './research.css';
+import 'leaflet.markercluster/dist/MarkerCluster.css';
+import 'leaflet.markercluster/dist/MarkerCluster.Default.css';
+import type {} from 'leaflet.markercluster';
+import { externalCatalog } from './domain/external-catalog';
+import { themesOf,themeLabels,keyOf,distanceKm,areaRecords,applyLayers } from './domain/catalog';
+import type { Filters } from './domain/catalog';
+import type { CatalogRecord } from './domain/types';
+import type { ResearchWorkspace } from './domain/research';
+import { isVerified } from './domain/research';
+import { loadResearch,loadSupplemental,mergeProposals,loadValidation } from './repositories/research';
+import { mountResearch } from './ui/research-panel';
+import { detailHTML } from './ui/institution-detail';
+import { commonsPhoto } from './repositories/commons';
 import countriesConfig from '../config/countries.json';
 import scopeConfig from '../config/scope.json';
 import type { Country, Institution, LoadResult } from './domain/types';
@@ -29,14 +43,31 @@ let allLoads: Record<string, LoadResult> = {};
 let activeCountry: Country | undefined;
 let activeLoad: LoadResult | undefined;
 let map: L.Map | undefined;
-let markers: L.LayerGroup | undefined;
+let markers: L.MarkerClusterGroup | undefined;
+let research:ResearchWorkspace|null=null;
+let supplemental:Institution[]=[];
+let markerIndex=new Map<string,L.Marker[]>();
+let areaOnly=false;
+let panelCollapsed=false;
+let userLocation:{latitude:number;longitude:number}|null=null;
+let sortByDistance=false;
+let layers={science:true,external:true,generic:false,verified:true,inventory:false};
+let initialBounds:L.LatLngBoundsExpression|null=null;
+let selecting=false;
+let contributionTarget:string|null=null;
+let contributionName='';
+let validation:Awaited<ReturnType<typeof loadValidation>>=null;
+let homeWorkspace:ResearchWorkspace|null=null;
+const reducedMotion=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+function favorites():Set<string>{try{return new Set(JSON.parse(localStorage.getItem('mapa-vivo-favorites')||'[]'));}catch{return new Set();}}
+
 let selected: string | null = null;
 let detailTrigger: HTMLElement | null = null;
 let section = 'explore';
 let tableView = false;
 let mobileView = 'map';
 let sequence = 0;
-let filters = { search: '', scope: 'science', type: '', info: '' };
+let filters:Filters = { search: '', scope: 'science', type: '', info: '' };
 
 function brand() { return `<span class="brand-symbol">${icon('globe')}</span><span>mapa<span class="brand-light">vivo</span></span>`; }
 function destroyMap() { map?.remove(); map = undefined; markers = undefined; }
@@ -46,7 +77,10 @@ function updateURL() {
   if (section !== 'explore') p.set('section', section);
   if (tableView) p.set('view', 'table');
   for (const [key, value] of Object.entries(filters)) if (value && !(key === 'scope' && value === 'science')) p.set(key, value);
-  if (selected) p.set('qid', selected);
+  if (selected) p.set('institution', selected);
+  p.set('layers',Object.entries(layers).filter(([,enabled])=>enabled).map(([key])=>key).join(','));
+  if(areaOnly)p.set('area','1');
+  if(areaOnly&&map){const b=map.getBounds();p.set('bbox',[b.getSouth(),b.getWest(),b.getNorth(),b.getEast()].map(n=>n.toFixed(5)).join(','));}
   history.replaceState(null, '', `${location.pathname}${p.size ? '?' + p : ''}`);
 }
 
@@ -59,7 +93,7 @@ function home() {
     <main id="main" class="home-main">
       <section class="home-intro"><div class="eyebrow"><span class="small-orbit"></span> UNA REGIÓN, MUCHAS FORMAS DE DESCUBRIR</div><h1>La ciencia tiene<br>un lugar.<br><em>Encuéntralo.</em></h1><p>Explora museos científicos y planetarios de Latinoamérica. Descubre sus historias y ayúdanos a mejorar el conocimiento abierto.</p><div class="intro-credit">${icon('globe')} Datos de Wikidata <span>·</span> Un proyecto para CoAfina</div>
       <div class="orbital-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="planet-grid">${icon('globe')}</div><span class="satellite">✦</span></div></section>
-      <section class="country-selection" aria-labelledby="choose-country"><div class="eyebrow">ELIGE DÓNDE EXPLORAR</div><h2 id="choose-country">Tu próximo descubrimiento</h2><p class="muted">Comienza por un país. Cada dato es un punto de partida.</p><div class="country-cards">${countries.map(c => `<button class="country-card" data-country="${c.code}"><span class="country-art art-${c.code}" aria-hidden="true"><span class="country-code">${esc(c.code.toUpperCase())}</span>${icon('pin')}</span><span class="country-card-body"><strong>${esc(c.name)}</strong><span class="country-stats" id="stats-${c.code}">${statusLabel(allLoads[c.code])}</span><span class="country-facts">Directorio externo: ${c.externalDirectory === 'available-unreviewed' ? 'disponible, sin importar' : 'pendiente'}<br>Auditoría verificada: ${c.verifiedAudit ? 'disponible' : 'pendiente'}</span></span><span class="country-action">Explorar</span></button>`).join('')}</div><p class="source-note">${icon('audit')} Las capturas conservan sus fechas y fuentes. Una ausencia de datos no equivale a una ausencia de instituciones.</p></section>
+      <section class="country-selection" aria-labelledby="choose-country"><div class="eyebrow">ELIGE DÓNDE EXPLORAR</div><h2 id="choose-country">Tu próximo descubrimiento</h2><p class="muted">Comienza por un país. Cada dato es un punto de partida.</p><div class="country-cards">${countries.map(c => `<button class="country-card" data-country="${c.code}"><span class="country-art art-${c.code}" aria-hidden="true"><span class="country-code">${esc(c.code.toUpperCase())}</span>${icon('pin')}</span><span class="country-card-body"><strong>${esc(c.name)}</strong><span class="country-stats" id="stats-${c.code}">${statusLabel(allLoads[c.code])}</span><span class="country-facts">Directorio externo: ${c.code==='ec'&&homeWorkspace?'importado localmente · 175 + 148 registros':c.externalDirectory === 'available-unreviewed' ? 'originales disponibles · uso local' : 'pendiente'}<br>Auditoría verificada: ${c.verifiedAudit ? 'disponible' : 'pendiente'}</span></span><span class="country-action">Explorar</span></button>`).join('')}</div><p class="source-note">${icon('audit')} Las capturas conservan sus fechas y fuentes. Una ausencia de datos no equivale a una ausencia de instituciones.</p></section>
     </main><footer class="home-footer"><span>Ciencia, educación y patrimonio para todas las personas.</span><span>Prototipo de investigación · Sin ediciones automáticas en Wikidata</span></footer></div>`;
   document.querySelectorAll<HTMLButtonElement>('[data-country]').forEach(b => b.onclick = () => { filters = {search:'',scope:'science',type:'',info:''}; tableView = false; section = 'explore'; void openCountry(b.dataset.country!); });
   document.querySelector('#about-link')!.addEventListener('click', e => {e.preventDefault(); section = 'method'; void openCountry('ec');});
@@ -71,14 +105,14 @@ async function openCountry(code: string) {
   const token = ++sequence;
   destroyMap(); activeCountry = country; activeLoad = undefined;
   app.innerHTML = `<main id="main" class="loading"><div class="brand">${brand()}</div><h1>Cargando ${esc(country.name)}</h1><p>Abriendo la captura de Wikidata…</p></main>`;
-  const load = allLoads[code] || await loadCountry(country);
+  const [load,workspace,extra,checks] = await Promise.all([allLoads[code] || loadCountry(country),loadResearch(code),loadSupplemental(code),loadValidation(code)]);
   if (sequence !== token) return;
-  allLoads[code] = load; activeLoad = load;
+  allLoads[code] = load; activeLoad = load; research=workspace;supplemental=extra;validation=checks;if(code==='ec')homeWorkspace=workspace;
   renderShell();
 }
 
 const sections = [
-  ['explore','map','Explorar'], ['audit','audit','Auditoría'], ['proposals','proposals','Propuestas de mejora'], ['community','community','Participación ciudadana'], ['method','book','Metodología y entregables'],
+  ['explore','map','Explorar'], ['audit','audit','Auditoría'], ['proposals','proposals','Propuestas de mejora'], ['community','community','Participación ciudadana'], ['review','audit','Revisión local'], ['method','book','Metodología y entregables'],
 ];
 function renderShell() {
   destroyMap();
@@ -86,7 +120,7 @@ function renderShell() {
   app.innerHTML = `<div class="workspace"><header class="app-header"><button class="brand brand-button" id="home" aria-label="Volver a selección de país">${brand()}</button><span class="header-divider"></span><span class="header-caption">Explorador de ciencia y conocimiento abierto</span><label class="country-switch">${icon('globe')}<span class="sr-only">Seleccionar país</span><select id="country-switch">${countries.map(x => `<option value="${x.code}" ${x.code === c.code ? 'selected' : ''}>${x.name}</option>`).join('')}</select></label><span class="prototype-label">PROTOTIPO</span></header>
       <nav class="rail" aria-label="Secciones">${sections.map(([id, symbol, label]) => `<button data-section="${id}" class="rail-button ${section === id ? 'active' : ''}" aria-label="${label}" title="${label}" ${section === id ? 'aria-current="page"' : ''}>${icon(symbol)}<span>${id === 'proposals' ? 'Propuestas' : id === 'community' ? 'Participar' : id === 'method' ? 'Método' : label}</span></button>`).join('')}<span class="rail-bottom">CC0<br>Wikidata</span></nav><main id="main" class="workspace-main"></main></div>`;
   document.querySelector<HTMLButtonElement>('#home')!.onclick = home;
-  document.querySelector<HTMLSelectElement>('#country-switch')!.onchange = e => {selected = null; filters = {search:'',scope:'science',type:'',info:''}; void openCountry((e.target as HTMLSelectElement).value);};
+  document.querySelector<HTMLSelectElement>('#country-switch')!.onchange = e => {selected = null; filters = {search:'',scope:'science',type:'',info:''};initialBounds=null;areaOnly=false; void openCountry((e.target as HTMLSelectElement).value);};
   document.querySelectorAll<HTMLButtonElement>('[data-section]').forEach(b => b.onclick = () => { section = b.dataset.section!; renderShell(); });
   if (section === 'explore') renderExplorer(); else renderSection();
   updateURL();
@@ -129,8 +163,50 @@ function renderExplorer() {
     map?.invalidateSize();
   };
   if (mobileView === 'list') { document.querySelector('.explorer')!.classList.add('show-list'); document.querySelector('#mobile-toggle')!.textContent = 'Ver mapa / tabla'; }
-  initMap(); updateResults(true);
-  if (selected && d?.records.some(r => r.qid === selected)) openDetail(selected, false);
+  initMap(); enhanceExplorer(); updateResults(true);
+  if (selected && allRecords().some(r => keyOf(r) === selected)) openDetail(selected, false);
+}
+
+const themeSymbol=(theme:string)=>({astronomy:'✦',technology:'⚛',paleontology:'⌁',natural:'❋',biodiversity:'♧',medicine:'✚',environment:'≈',other:'◇',research:'▣'}[theme]||'◇');
+function bindMarkerKey(marker:L.Marker,record:CatalogRecord){
+  const node=marker.getElement();if(!node||node.dataset.keyboardBound)return;node.dataset.keyboardBound='true';
+  node.setAttribute('aria-label',nameOf(record));
+  node.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();event.stopPropagation();openDetail(keyOf(record));}});
+}
+function revealMarker(id:string){
+  const marker=markerIndex.get(id)?.[0];if(!marker||!markers||!map)return;
+  selecting=true;
+  markers.zoomToShowLayer(marker,()=>{
+    if(!map){selecting=false;return;}
+    marker.getElement()?.classList.add('selected-marker');
+    if(reducedMotion())map.setView(marker.getLatLng(),Math.max(map.getZoom(),13),{animate:false});
+    else map.flyTo(marker.getLatLng(),Math.max(map.getZoom(),13),{duration:.6});
+    setTimeout(()=>{selecting=false;},700);
+  });
+}
+function enhanceExplorer(){
+  const input=document.querySelector<HTMLInputElement>('#search')!;
+  input.placeholder='Nombre, ciudad, temática o QID';input.setAttribute('list','institution-suggestions');
+  const suggestions=new Set(allRecords().flatMap(r=>[nameOf(r),...r.aliases.es,...r.aliases.en,...r.territories.map(t=>t.label),'external_city'in r?r.external_city||'':'']).filter(Boolean));
+  input.insertAdjacentHTML('afterend',`<datalist id="institution-suggestions">${[...suggestions].map(s=>`<option value="${esc(s)}"></option>`).join('')}</datalist>`);
+  document.querySelector('#scope')!.insertAdjacentHTML('beforeend','<option value="external">Selección científica externa</option>');
+  document.querySelector('#info')!.insertAdjacentHTML('beforeend','<option value="favorites">Mis favoritos</option>');
+  document.querySelector<HTMLSelectElement>('#scope')!.value=filters.scope;
+  document.querySelector('.filters')!.insertAdjacentHTML('beforeend',`<label>Temática educativa<select id="theme"><option value="">Todas las temáticas</option>${Object.entries(themeLabels).map(([id,label])=>`<option value="${id}" ${filters.theme===id?'selected':''}>${label}</option>`).join('')}</select></label><label>Procedencia<select id="source"><option value="">Todas las fuentes activas</option><option value="wikidata">Wikidata</option><option value="external">Selección externa</option></select></label><label>Revisión<select id="review"><option value="">Todos los estados</option><option value="pending">Investigación externa pendiente</option><option value="verified">Propuestas verificadas localmente</option></select></label>`);
+  for(const field of ['theme','source','review'] as const){const el=document.querySelector<HTMLSelectElement>('#'+field)!;el.value=filters[field]||'';el.onchange=()=>{filters[field]=el.value;updateResults();};}
+  const canvas=document.querySelector('.explorer-canvas')!;
+  canvas.insertAdjacentHTML('beforeend',`<details class="map-layers" open><summary>Capas y procedencia</summary><div>${Object.entries({science:'Ciencia según Wikidata',external:'Selección externa · por revisar',generic:'Genéricos · posibles omisiones',verified:'Propuestas verificadas localmente',inventory:'Inventario general de investigación'}).map(([id,label])=>`<label class="checkbox-label"><input type="checkbox" data-layer="${id}" ${layers[id as keyof typeof layers]?'checked':''}>${label}</label>`).join('')}<p>${research?'Contenido externo solo en este entorno local.':'Sin directorio externo cargado para este entorno.'} Identidades no confirmadas se mantienen separadas.</p></div></details><div class="map-tools"><button id="country-frame" title="Regresar al encuadre del país" aria-label="Regresar al encuadre del país">⌖</button><button id="toggle-panel" title="Ampliar o contraer panel" aria-label="Ampliar o contraer panel" aria-expanded="${!panelCollapsed}">☰</button><button id="fullscreen" title="Pantalla completa" aria-label="Pantalla completa">⛶</button><button id="geolocate" title="Compartir mi ubicación (opcional)" aria-label="Compartir mi ubicación (opcional)">◎</button></div><div class="area-controls"><label class="checkbox-label"><input type="checkbox" id="search-area" ${areaOnly?'checked':''}>Buscar solo en esta área</label><label class="checkbox-label"><input type="checkbox" id="distance-sort" ${sortByDistance?'checked':''} ${!userLocation?'disabled':''}>Ordenar por distancia</label></div><div class="map-legend" aria-label="Leyenda temática interactiva"><button data-legend="">Todas</button>${Object.entries(themeLabels).filter(([id])=>allRecords().some(r=>themesOf(r).includes(id))).map(([id,label])=>`<button data-legend="${id}" class="theme-${id}" title="Filtrar por ${label}"><span aria-hidden="true">${themeSymbol(id)}</span>${label}</button>`).join('')}</div><div id="map-tool-message" class="map-tool-message" role="status" hidden></div>`);
+  if(matchMedia('(max-width:760px)').matches)document.querySelector<HTMLDetailsElement>('.map-layers')!.open=false;
+  document.querySelector('.explorer')!.classList.toggle('panel-collapsed',panelCollapsed);
+  document.querySelectorAll<HTMLInputElement>('[data-layer]').forEach(el=>el.onchange=()=>{layers[el.dataset.layer as keyof typeof layers]=el.checked;if(['generic','inventory'].includes(el.dataset.layer!)){filters.scope='all';document.querySelector<HTMLSelectElement>('#scope')!.value='all';}updateResults();});
+  document.querySelectorAll<HTMLButtonElement>('[data-legend]').forEach(b=>b.onclick=()=>{filters.theme=b.dataset.legend!;document.querySelector<HTMLSelectElement>('#theme')!.value=filters.theme;updateResults();});
+  const message=(text:string)=>{const n=document.querySelector<HTMLElement>('#map-tool-message')!;n.hidden=false;n.textContent=text;};
+  document.querySelector<HTMLButtonElement>('#country-frame')!.onclick=()=>{initialBounds=null;map?.setView(activeCountry!.center as [number,number],activeCountry!.zoom,{animate:!reducedMotion()});};
+  document.querySelector<HTMLButtonElement>('#toggle-panel')!.onclick=e=>{panelCollapsed=!panelCollapsed;document.querySelector('.explorer')!.classList.toggle('panel-collapsed',panelCollapsed);(e.currentTarget as HTMLElement).setAttribute('aria-expanded',String(!panelCollapsed));setTimeout(()=>map?.invalidateSize(),200);};
+  document.querySelector<HTMLButtonElement>('#fullscreen')!.onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.querySelector('.explorer')!.requestFullscreen();setTimeout(()=>map?.invalidateSize(),100);}catch{message('Este navegador no habilitó la pantalla completa.');}};
+  document.querySelector<HTMLInputElement>('#search-area')!.onchange=e=>{areaOnly=(e.target as HTMLInputElement).checked;updateResults();};
+  document.querySelector<HTMLInputElement>('#distance-sort')!.onchange=e=>{sortByDistance=(e.target as HTMLInputElement).checked;updateResults();};
+  document.querySelector<HTMLButtonElement>('#geolocate')!.onclick=()=>{if(!navigator.geolocation){message('Geolocalización no disponible.');return;}message('Tu navegador solicitará permiso. La ubicación no se almacena ni se envía al equipo.');navigator.geolocation.getCurrentPosition(position=>{userLocation={latitude:position.coords.latitude,longitude:position.coords.longitude};L.circleMarker([userLocation.latitude,userLocation.longitude],{radius:7,color:'#fff',weight:3,fillColor:'#267dca',fillOpacity:1}).addTo(map!).bindTooltip('Tu ubicación · solo durante esta visita');document.querySelector<HTMLInputElement>('#distance-sort')!.disabled=false;message('Ubicación disponible durante esta visita. Puedes ordenar por distancia.');updateResults();},()=>message('No se obtuvo permiso o no pudo determinarse tu ubicación. Puedes seguir explorando.'),{enableHighAccuracy:false,timeout:12000,maximumAge:60000});};
 }
 
 function initMap() {
@@ -141,7 +217,9 @@ function initMap() {
   L.tileLayer(scopeConfig.tileUrl, {attribution:scopeConfig.tileAttribution, maxZoom:19}).on('tileerror', () => {
     const node = document.querySelector<HTMLElement>('#tile-error'); if (node) node.hidden = false;
   }).addTo(map);
-  markers = L.layerGroup().addTo(map);
+  markers = L.markerClusterGroup({showCoverageOnHover:false,spiderfyOnMaxZoom:true,zoomToBoundsOnClick:true,maxClusterRadius:45,animate:!reducedMotion(),iconCreateFunction:cluster=>L.divIcon({html:`<span>${cluster.getChildCount()}</span>`,className:'science-cluster',iconSize:[44,44]})}).addTo(map);
+  map.on('moveend',()=>{if(areaOnly&&!selecting&&!tableView)updateResults();});
+  if(initialBounds)map.fitBounds(initialBounds,{animate:false});
 }
 
 function setView(table: boolean) {
@@ -151,48 +229,74 @@ function setView(table: boolean) {
   document.querySelector('#map-view')!.classList.toggle('selected', !table);
   document.querySelector('#table-view')!.classList.toggle('selected', table);
   if (!table) requestAnimationFrame(() => map?.invalidateSize());
-  updateURL();
+  updateResults();updateURL();
 }
 
-function filtered() { return filterRecords(activeLoad?.dataset?.records || [], filters); }
+function allRecords():CatalogRecord[] {
+  const records:CatalogRecord[]=[...(activeLoad?.dataset?.records||[])];
+  const decisions=mergeProposals(research?.proposals||[],activeCountry?.code).filter(isVerified);
+  const external=externalCatalog(research);
+  for(const r of external){
+    const ids=new Set(decisions.filter(p=>p.external_id===r.id&&p.identity_confirmed).map(p=>p.qid));
+    if(ids.size===1){const qid=[...ids][0];if(records.some(x=>x.qid===qid))continue;const extra=supplemental.find(x=>x.qid===qid);if(extra){records.push(extra);continue;}}
+    records.push(r);
+  }
+  return records;
+}
+function filtered():CatalogRecord[] {
+  const verified=new Set(mergeProposals(research?.proposals||[],activeCountry?.code).filter(isVerified).map(p=>p.qid));
+  let records=applyLayers(allRecords(),layers,verified);
+  records=filterRecords(records,{...filters,scope:filters.scope==='science'&&layers.generic?'all':filters.scope});
+  if(filters.review==='verified')records=records.filter(r=>verified.has(r.qid));
+  if(filters.info==='favorites'){const ids=favorites();records=records.filter(r=>ids.has(keyOf(r)));}
+  if(map){const b=map.getBounds();records=areaRecords(records,{south:b.getSouth(),west:b.getWest(),north:b.getNorth(),east:b.getEast()},areaOnly,tableView);}
+  if(sortByDistance&&userLocation)records.sort((a,b)=>nearest(a)-nearest(b));
+  return records;
+}
+function nearest(r:CatalogRecord):number{return userLocation&&r.coordinates.length?Math.min(...r.coordinates.map(c=>distanceKm(userLocation!,c))):Infinity;}
+
 function updateResults(fit = false) {
   const records = filtered();
   const data = activeLoad?.dataset;
   const count = document.querySelector('#result-count')!;
-  count.textContent = data ? `${records.length} ${records.length === 1 ? 'institución' : 'instituciones'}` : 'Datos no disponibles';
-  document.querySelector('#results-list')!.innerHTML = records.length ? records.map(r => `<button class="institution-card ${selected === r.qid ? 'active' : ''}" data-qid="${r.qid}"><span class="institution-icon ${!isScientific(r) ? 'research' : ''}">${icon(isScientific(r) ? 'proposals' : 'book')}</span><span class="institution-card-content"><strong>${esc(nameOf(r))}</strong><span class="institution-type">${esc(r.types.map(t => t.label).join(' · '))}</span><span class="institution-location">${esc(r.territories.map(t => t.label).join(' · ') || 'Entidad territorial no indicada')}</span><span class="record-status ${r.coordinates.length ? 'located' : 'missing'}">${r.coordinates.length ? 'Con ubicación' : 'Sin coordenadas · visible en tabla'}</span></span></button>`).join('') : `<div class="empty-state">${icon('search')}<h2>${data ? 'Sin resultados para estos filtros' : 'Aún no hay una captura disponible'}</h2><p>${data ? 'Prueba con otro nombre o amplía el alcance. Los registros sin coordenadas permanecen en el listado.' : 'Consulta el aviso de extracción. Esto no significa que no existan instituciones.'}</p></div>`;
-  document.querySelector('#table-container')!.innerHTML = `<div class="table-intro"><h2>El inventario, sin puntos ciegos</h2><p>Esta tabla conserva también las instituciones sin coordenadas. Los tipos científicos se distinguen del inventario de investigación.</p></div><table><caption class="sr-only">Instituciones filtradas de ${esc(activeCountry!.name)}</caption><thead><tr><th scope="col">Institución</th><th scope="col">Clasificación</th><th scope="col">Ubicación</th><th scope="col">Coordenadas</th><th scope="col">Wikidata</th></tr></thead><tbody>${records.map(r => `<tr><td><button class="table-name" data-qid="${r.qid}">${esc(nameOf(r))}</button><span class="table-subtitle">${isScientific(r) ? 'Alcance científico' : 'Para investigar'}</span></td><td>${esc(r.types.map(t => t.label).join('; '))}</td><td>${esc(r.territories.map(t => t.label).join('; ') || 'No indicada')}</td><td>${r.coordinates.length ? r.coordinates.map(c => `${c.latitude.toFixed(5)}, ${c.longitude.toFixed(5)}`).join('<br>') : '<span class="record-status missing">Sin coordenadas</span>'}</td><td><a href="https://www.wikidata.org/wiki/${r.qid}" target="_blank" rel="noopener noreferrer">${r.qid}</a></td></tr>`).join('')}</tbody></table>${!records.length ? '<p class="table-empty">No hay filas disponibles para la selección actual.</p>' : ''}`;
+  count.textContent = data ? (records.some(r=>!r.qid)?`${records.length} registros · ${records.filter(r=>r.qid).length} QID`:`${records.length} ${records.length === 1 ? 'institución' : 'instituciones'}`) : 'Datos no disponibles';
+  document.querySelector('#results-list')!.innerHTML = records.length ? records.map(r => `<button class="institution-card ${selected === keyOf(r) ? 'active' : ''}" data-qid="${esc(keyOf(r))}"><span class="institution-icon ${!isScientific(r) ? 'research' : ''}">${icon(isScientific(r) ? 'proposals' : 'book')}</span><span class="institution-card-content"><strong>${esc(nameOf(r))}</strong><span class="institution-type">${esc(r.types.map(t => t.label).join(' · ') || ('external_theme' in r ? r.external_theme+' · selección externa pendiente' : 'Sin clasificación'))}</span><span class="institution-location">${esc(r.territories.map(t => t.label).join(' · ') || ('external_city'in r?r.external_city:'Entidad territorial no indicada'))}</span><span class="record-status ${r.coordinates.length ? 'located' : 'missing'}">${r.coordinates.length ? 'Con ubicación' : 'Sin coordenadas · visible en tabla'}</span></span></button>`).join('') : `<div class="empty-state">${icon('search')}<h2>${data ? 'Sin resultados para estos filtros' : 'Aún no hay una captura disponible'}</h2><p>${data ? 'Prueba con otro nombre o amplía el alcance. Los registros sin coordenadas permanecen en el listado.' : 'Consulta el aviso de extracción. Esto no significa que no existan instituciones.'}</p></div>`;
+  document.querySelector('#table-container')!.innerHTML = `<div class="table-intro"><h2>El inventario, sin puntos ciegos</h2><p>Esta tabla conserva también las instituciones sin coordenadas. Los tipos científicos se distinguen del inventario de investigación.</p></div><table><caption class="sr-only">Instituciones filtradas de ${esc(activeCountry!.name)}</caption><thead><tr><th scope="col">Institución</th><th scope="col">Clasificación</th><th scope="col">Ubicación</th><th scope="col">Coordenadas</th><th scope="col">Wikidata</th></tr></thead><tbody>${records.map(r => `<tr><td><button class="table-name" data-qid="${esc(keyOf(r))}">${esc(nameOf(r))}</button><span class="table-subtitle">${!r.qid?'Selección externa · sin QID confirmado':isScientific(r)?'Alcance técnico científico':'Para investigar'}</span></td><td>${esc(r.types.map(t => t.label).join('; '))}</td><td>${esc(r.territories.map(t => t.label).join('; ') || 'No indicada')}</td><td>${r.coordinates.length ? r.coordinates.map(c => `${c.latitude.toFixed(5)}, ${c.longitude.toFixed(5)}`).join('<br>') : '<span class="record-status missing">Sin coordenadas</span>'}</td><td>${r.qid?`<a href="https://www.wikidata.org/wiki/${r.qid}" target="_blank" rel="noopener noreferrer">${r.qid}</a>`:'Sin QID confirmado'}</td></tr>`).join('')}</tbody></table>${!records.length ? '<p class="table-empty">No hay filas disponibles para la selección actual.</p>' : ''}`;
   document.querySelectorAll<HTMLButtonElement>('[data-qid]').forEach(b => b.onclick = () => openDetail(b.dataset.qid!));
-  markers?.clearLayers();
+  markers?.clearLayers();markerIndex.clear();
   const points: L.LatLngExpression[] = [];
   for (const record of records) for (const coord of record.coordinates) {
     const point: L.LatLngExpression = [coord.latitude, coord.longitude]; points.push(point);
-    const marker = L.marker(point, {title:nameOf(record), alt:nameOf(record), keyboard:true, icon:L.divIcon({className:`museum-marker ${isScientific(record) ? 'scientific' : 'research-marker'}`, html:`<span>${icon(isScientific(record) ? 'proposals' : 'book')}</span>`, iconSize:[36,42],iconAnchor:[18,40]})})
-      .on('click', () => openDetail(record.qid)).bindTooltip(esc(nameOf(record)),{direction:'top',offset:[0,-35]}).addTo(markers!);
-    marker.getElement()?.addEventListener('keydown', event => {
-      if (event.key === 'Enter' || event.key === ' ') {
-        event.preventDefault(); event.stopPropagation(); openDetail(record.qid);
-      }
-    });
+    const marker = L.marker(point, {title:nameOf(record), alt:nameOf(record), keyboard:true, icon:L.divIcon({className:`museum-marker theme-${themesOf(record)[0]} ${selected===keyOf(record)?'selected-marker':''}`, html:`<span><b>${themeSymbol(themesOf(record)[0])}</b></span>`, iconSize:[36,42],iconAnchor:[18,40]})})
+      .on('click', () => openDetail(keyOf(record))).bindTooltip(esc(nameOf(record)),{direction:'top',offset:[0,-35]}).addTo(markers!);
+    const group=markerIndex.get(keyOf(record))||[];group.push(marker);markerIndex.set(keyOf(record),group);
+    marker.on('add',()=>bindMarkerKey(marker,record));
+    bindMarkerKey(marker,record);
   }
-  if (fit && points.length && !tableView) map?.fitBounds(L.latLngBounds(points), {padding:[45,45],maxZoom:11});
+  if (fit && points.length>1 && !tableView && !initialBounds) map?.fitBounds(L.latLngBounds(points), {padding:[45,45],maxZoom:11});
   const withCoords = records.filter(r => r.coordinates.length).length;
-  document.querySelector('#map-summary')!.innerHTML = `${icon('pin')}<span>${data ? `<strong>${withCoords}</strong> con ubicación <span class="summary-divider">/</span> <strong>${records.length - withCoords}</strong> sin coordenadas` : 'Sin captura válida'}<small>Los datos faltantes son oportunidades para investigar.</small></span>`;
-  if (selected && !records.some(r => r.qid === selected)) { selected = null; document.querySelector<HTMLElement>('#detail')!.hidden = true; }
+  document.querySelector('#map-summary')!.innerHTML = `${icon('pin')}<span>${data ? `<strong>${withCoords}</strong> con ubicación <span class="summary-divider">/</span> <strong>${records.length - withCoords}</strong> sin coordenadas` : 'Sin captura válida'}<small>${points.length} marcadores · ${records.filter(r=>r.qid).length} QID · ${records.filter(r=>!r.qid).length} externos sin conciliar. ${areaOnly&&!tableView?'Área visible activa; la tabla general conserva los registros sin ubicación.':'Fuentes y estados diferenciados.'}</small></span>`;
+  if (selected && !allRecords().some(r => keyOf(r) === selected)) { selected = null; document.querySelector<HTMLElement>('#detail')!.hidden = true; }
   updateURL();
 }
 
 function openDetail(qid: string, focus = true) {
-  const r = activeLoad!.dataset?.records.find(x => x.qid === qid);
+  const r = allRecords().find(x => keyOf(x) === qid);
   if (!r) return;
   if (focus) detailTrigger = document.activeElement instanceof HTMLElement ? document.activeElement : null;
-  selected = qid;
-  const node = document.querySelector<HTMLElement>('#detail')!;
-  node.hidden = false;
-  const absent = missingFields(r);
-  node.innerHTML = `<button class="close-detail" id="close-detail" aria-label="Cerrar ficha">${icon('close')}</button><div class="detail-banner">${icon('proposals')}<span>CONOCIMIENTO ABIERTO</span></div><div class="detail-content"><span class="eyebrow">${isScientific(r) ? 'ALCANCE CIENTÍFICO' : 'INVENTARIO PARA INVESTIGACIÓN'}</span><h2 id="detail-title" tabindex="-1">${esc(nameOf(r))}</h2><p class="detail-description">${esc(r.descriptions.es || r.descriptions.en || 'Sin descripción disponible en español o inglés.')}</p><div class="tags">${r.types.map(t => `<a class="tag" href="https://www.wikidata.org/wiki/${t.qid}" target="_blank" rel="noopener noreferrer">${esc(t.label)}</a>`).join('')}</div><dl class="detail-facts"><dt>País declarado</dt><dd>${esc(r.countries.map(t => t.label).join('; ') || 'Sin declaración en Wikidata')}</dd><dt>Entidad territorial</dt><dd>${esc(r.territories.map(t => t.label).join('; ') || 'No disponible')}</dd><dt>Dirección</dt><dd>${esc(r.addresses.map(a => a.text).join('; ') || 'No disponible')}</dd><dt>Coordenadas</dt><dd>${r.coordinates.length ? r.coordinates.map(c => `${c.latitude.toFixed(6)}, ${c.longitude.toFixed(6)}`).join('<br>') : 'No disponibles. Esta institución permanece en la tabla.'}</dd><dt>Nombre en inglés</dt><dd>${esc(r.labels.en || 'No disponible')}</dd></dl><div class="detail-links">${r.websites.filter(safeWebUrl).map(w => `<a class="secondary-button" href="${esc(safeWebUrl(w))}" target="_blank" rel="noopener noreferrer">Sitio web institucional</a>`).join('')}<a class="primary-button" href="https://www.wikidata.org/wiki/${r.qid}" target="_blank" rel="noopener noreferrer">Consultar ${r.qid} en Wikidata</a></div>${absent.length || isGeneric(r) ? `<div class="notice"><strong>Información para investigar</strong><p>${absent.length ? `No disponible en esta captura: ${esc(absent.join(', '))}.` : ''} ${isGeneric(r) ? 'Clasificación genérica: revisar temática con fuentes independientes.' : ''}</p><p>Señales automáticas de completitud; no son correcciones verificadas.</p></div>` : ''}<p class="source-note">Origen: Wikidata · CC0<br>Revisión ${r.revision_id ?? 'no disponible'} · Captura ${esc(date(activeLoad!.dataset!.generated_at))}<br>${r.country_membership === 'territorial-query' ? 'Incluida por relación territorial; no se ha añadido un país al registro original.' : 'País presente en las declaraciones de la institución.'}</p></div>`;
+  selected=qid;
+  const node=document.querySelector<HTMLElement>('#detail')!;node.hidden=false;
+  const saved=favorites();
+  node.innerHTML=detailHTML(r,(!r.qid&&research?research.generated_at:activeLoad!.dataset!.generated_at),mergeProposals(research?.proposals||[],activeCountry?.code),saved.has(qid));
+  document.querySelector<HTMLButtonElement>('#favorite-detail')!.onclick=()=>{try{if(saved.has(qid))saved.delete(qid);else saved.add(qid);localStorage.setItem('mapa-vivo-favorites',JSON.stringify([...saved]));openDetail(qid,false);}catch{document.querySelector('#detail-message')!.textContent='No se pudo guardar el favorito en este navegador.';}};
+  document.querySelector<HTMLButtonElement>('#share-detail')!.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);document.querySelector('#detail-message')!.textContent='Enlace copiado con institución y filtros.';}catch{document.querySelector('#detail-message')!.textContent=location.href;}};
+  document.querySelector<HTMLButtonElement>('#correct-detail')!.onclick=()=>{contributionTarget=r.qid;contributionName=nameOf(r);section='community';renderShell();};
+  document.querySelector<HTMLButtonElement>('#locate-detail')?.addEventListener('click',()=>{setView(false);revealMarker(qid);});
+  if(r.images.length){void commonsPhoto(r.images[0]).then(photo=>{if(!photo||selected!==qid||!node.isConnected)return;const element=document.querySelector('#detail-photo')!;element.classList.add('has-photo');element.innerHTML=`<img src="${esc(photo.url)}" alt="Fotografía de ${esc(nameOf(r))}" loading="lazy"><p class="photo-attribution">${esc(photo.author)} · <a href="${esc(photo.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(photo.license)}</a> · <a href="${esc(photo.page)}" target="_blank" rel="noopener noreferrer">Commons</a></p>`;});}
   document.querySelector<HTMLButtonElement>('#close-detail')!.onclick = closeDetail;
-  if (r.coordinates.length && !tableView) map?.setView([r.coordinates[0].latitude,r.coordinates[0].longitude], Math.max(map.getZoom(),11));
+  if (r.coordinates.length && !tableView && focus) revealMarker(qid);
+  markerIndex.forEach((group,key)=>group.forEach(m=>{m.getElement()?.classList.toggle('selected-marker',key===qid);m.setZIndexOffset(key===qid?1000:0);}));
+  document.querySelector<HTMLButtonElement>(`.institution-card[data-qid="${CSS.escape(qid)}"]`)?.scrollIntoView({block:'nearest',behavior:reducedMotion()?'instant':'smooth'});
   document.querySelectorAll<HTMLElement>('.institution-card').forEach(b => b.classList.toggle('active', b.dataset.qid === qid));
   if (focus) document.querySelector<HTMLElement>('#detail-title')!.focus();
   updateURL();
@@ -208,32 +312,31 @@ function closeDetail() {
 document.addEventListener('keydown', e => {if(e.key === 'Escape' && selected && section === 'explore') closeDetail();});
 
 function exportCSV() {
-  const rows: unknown[][] = [['QID','Nombre es','Nombre en','Descripción es','Descripción en','Tipos QID','Tipos','País','Territorio','Dirección','Coordenadas lat,lon','Alcance científico','Fecha de captura']];
-  filtered().forEach(r => rows.push([r.qid,r.labels.es,r.labels.en,r.descriptions.es,r.descriptions.en,r.types.map(t=>t.qid).join('; '),r.types.map(t=>t.label).join('; '),r.countries.map(c=>c.label).join('; '),r.territories.map(t=>t.label).join('; '),r.addresses.map(a=>a.text).join('; '),r.coordinates.map(c=>`${c.latitude},${c.longitude}`).join('; '),isScientific(r)?'sí':'por investigar',activeLoad!.dataset!.generated_at]));
+  const rows: unknown[][] = [['ID registro','QID','Nombre es','Nombre en','Descripción es','Descripción en','Tipos QID','Tipos','País','Territorio','Dirección','Coordenadas lat,lon','Alcance científico','Fecha de captura','Temáticas educativas','Fuente','Estado']];
+  filtered().forEach(r => rows.push([keyOf(r),r.qid,r.labels.es,r.labels.en,r.descriptions.es,r.descriptions.en,r.types.map(t=>t.qid).join('; '),r.types.map(t=>t.label).join('; '),r.countries.map(c=>c.label).join('; '),r.territories.map(t=>t.label).join('; '),r.addresses.map(a=>a.text).join('; '),r.coordinates.map(c=>`${c.latitude},${c.longitude}`).join('; '),isScientific(r)?'sí':'por investigar',activeLoad!.dataset!.generated_at,themesOf(r).map(t=>themeLabels[t]).join('; '),r.qid?'Wikidata':'Selección externa local',r.review_status]));
   const url = URL.createObjectURL(new Blob(['\uFEFF'+rows.map(row=>row.map(csvValue).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));
   const a = document.createElement('a'); a.href=url; a.download=`mapa-vivo-${activeCountry!.code}.csv`; a.click(); setTimeout(()=>URL.revokeObjectURL(url),5000);
 }
 
-function renderSection() {
-  const d = activeLoad?.dataset;
-  const dataBase = import.meta.env.BASE_URL;
-  const pending = `<span class="tag pending">Pendiente de implementación</span>`;
-  const intro = (label: string, title: string, text: string) => `<div class="eyebrow">${label}</div><h1>${title}</h1><p class="section-lead">${text}</p>`;
-  let content = '';
-  if (section === 'audit') content = `${intro('CALIDAD DE DATOS','Cada ausencia abre una pregunta','Diagnóstico automático de completitud de la captura. La comparación con directorios externos y la verificación humana están pendientes.')}${snapshotNotice()}<div class="availability"><span>Wikidata: ${d ? 'captura disponible' : 'no disponible'}</span><span>Directorio externo: ${activeCountry!.code === 'ec' ? 'disponible, sin importar' : 'pendiente'}</span><span>Auditoría verificada: pendiente</span></div>${d ? `<div class="metric-grid">${[['Instituciones del inventario', d.counts.total],['En el alcance científico',d.counts.scientific],['Sin coordenadas',d.counts.without_coordinates],['Genéricas fuera del alcance',d.counts.generic_candidates]].map(([label,value])=>`<article class="metric"><strong>${value}</strong><span>${label}</span></article>`).join('')}</div><h2>Disponibilidad en el inventario completo</h2><div class="audit-bars">${[['Sin dirección',d.records.filter(r=>!r.addresses.length).length],['Sin descripción en español',d.records.filter(r=>!r.descriptions.es).length],['Sin etiqueta en español',d.records.filter(r=>!r.labels.es).length],['Sin país declarado',d.records.filter(r=>!r.countries.length).length],['Sin entidad territorial',d.records.filter(r=>!r.territories.length).length]].map(([label,n])=>`<div class="audit-row"><span>${label}</span><progress max="${d.counts.total || 1}" value="${n}"></progress><strong>${n}</strong></div>`).join('')}</div><p class="source-note">Un dato no disponible no implica una declaración incorrecta. No se han comparado todavía las fuentes externas.</p>`:''}`;
-  else if (section === 'proposals') content = `${intro('MEJORAS CON EVIDENCIA','De una señal a una propuesta','Cada mejora necesita identidad confirmada, evidencia independiente y revisión humana.')}${pending}<div class="notice"><strong>No hay propuestas verificadas publicadas.</strong><p>La meta del reto es documentar entre 5 y 10 mejoras reales. No se han generado registros para completar esa cantidad.</p></div><div class="process-grid">${['Identificar una posible mejora','Reunir fuentes y evidencia','Revisar con el equipo','Preparar una edición manual'].map(t=>`<article>${icon('audit')}<h2>${t}</h2></article>`).join('')}</div><p>El contrato incluye QID, propiedad, valor actual y propuesto, fuente, evidencia, justificación, estado y decisiones de revisión. La aprobación local no modifica Wikidata.</p>`;
-  else if (section === 'community') content = `${intro('PARTICIPACIÓN CIUDADANA','Tu conocimiento del lugar cuenta','En una próxima fase podrás proponer correcciones, reportar instituciones y aportar fotografías con licencia documentada.')}${pending}<div class="notice"><strong>La recepción de aportes aún no está habilitada.</strong><p>Esta versión no envía ni almacena formularios o fotografías. No introduzcas datos personales aquí.</p></div><h2>Un recorrido con revisión humana</h2><p>Aporte pendiente · Revisión de fuentes · Solicitud de evidencia adicional, aprobación o rechazo · Publicación local identificada.</p><p>Supabase, autenticación, permisos de revisión y almacenamiento de fotografías se evaluarán en la siguiente fase.</p>`;
-  else content = `${intro('METODOLOGÍA Y ENTREGABLES','Abierto también en el proceso','Consultas, capturas y criterios explícitos para descubrir y mejorar espacios educativos.')}${snapshotNotice()}<div class="method-grid"><article><h2>Qué incluye el mapa</h2><p>Instancias de museo de ciencias (Q588140), sus subclases y planetarios (Q148319). El inventario ampliado de museos (Q33506) permite investigar omisiones y no presupone una temática científica.</p></article><article><h2>Qué conserva la tabla</h2><p>Todos los registros del filtro, incluidos los que no tienen coordenadas. Se preservan QID, clasificaciones múltiples, etiquetas por idioma y datos ausentes.</p></article><article><h2>Procedencia y actualización</h2><p>Consultas SPARQL y declaraciones de entidades obtenidas de Wikidata. Actualización explícita con Python, sin edición de datos remotos. Fechas mostradas en hora de Quito.</p></article><article><h2>Fuentes externas</h2><p>El directorio ecuatoriano de 2019 es histórico y todavía no se ha importado. Sus archivos originales no se publican mientras no se comprueben sus permisos de redistribución.</p></article></div><h2>Entregables de ${esc(activeCountry!.name)}</h2>${d ? `<div class="deliverable-links"><a class="primary-button" href="${esc(d.wdqs_links.map)}" target="_blank" rel="noopener noreferrer">Abrir mapa en WDQS</a><a class="secondary-button" href="${esc(d.wdqs_links.table)}" target="_blank" rel="noopener noreferrer">Abrir tabla en WDQS</a><a href="${dataBase}data/${activeCountry!.code}.json" download>Descargar captura JSON</a><a href="${dataBase}data/${activeCountry!.code}.geojson" download>Descargar GeoJSON</a></div><p class="source-note">Los enlaces WDQS contienen la consulta, que debe ejecutarse en el servicio. Sus resultados vivos pueden cambiar respecto a esta captura.</p><h2>Conteo científico por tipos declarados</h2><table><thead><tr><th>Tipo</th><th>Instituciones únicas</th></tr></thead><tbody>${d.type_counts.map(t=>`<tr><td>${esc(t.label)} (${t.qid})</td><td>${t.count}</td></tr>`).join('')}</tbody></table><p>Una institución puede tener varios tipos: la suma de filas puede superar el total único.</p>` : '<p>Los enlaces y conteos se generan tras una extracción correcta.</p>'}<div class="notice"><strong>Entrega parcial del reto</strong><p>Propuestas verificadas, casos dudosos revisados y nota de hallazgos: pendientes. La aplicación no sustituye esos entregables.</p></div><h2>Licencias y referencias</h2><p>Datos estructurados de Wikidata: CC0. Cartografía: © OpenStreetMap contributors. Las fotografías y directorios externos mantienen sus propias condiciones.</p><p><a href="https://laa-hecap.github.io/coafina/index.html" target="_blank" rel="noopener noreferrer">Reto CoAfina</a> · <a href="https://www.wikidata.org/wiki/Wikidata:WikiProject_Heritage_institutions" target="_blank" rel="noopener noreferrer">WikiProject Heritage institutions</a> · <a href="https://www.wikidata.org/wiki/Wikidata:WikiProject_Heritage_institutions/Typology" target="_blank" rel="noopener noreferrer">Tipología</a></p>`;
-  document.querySelector('#main')!.innerHTML = `<section class="content-page">${content}</section>`;
+function renderSection(){
+  const target=document.querySelector('#main')!;
+  target.innerHTML='<section class="content-page research-page"></section>';
+  mountResearch(target.querySelector<HTMLElement>('section')!,{section,countryCode:activeCountry!.code,countryName:activeCountry!.name,workspace:research,dataset:activeLoad?.dataset||null,wikiRecords:[...(activeLoad?.dataset?.records||[]),...supplemental],openInstitution:id=>{selected=id;section='explore';renderShell();},filterMissing:value=>{filters={search:'',scope:'all',type:'',info:value};layers.inventory=true;selected=null;section='explore';renderShell();},contributionInstitution:contributionTarget,contributionName,validation});
 }
 
 async function boot() {
+  (window as Window & {L:typeof L}).L=L;
+  await import('leaflet.markercluster');
   const p = new URLSearchParams(location.search);
   section = sections.some(s => s[0] === p.get('section')) ? p.get('section')! : 'explore';
-  tableView = p.get('view') === 'table'; selected = p.get('qid');
-  filters = {search:p.get('search') || '', scope:['science','all','research'].includes(p.get('scope') || '') ? p.get('scope')! : 'science',type:p.get('type') || '',info:p.get('info') || ''};
+  tableView = p.get('view') === 'table'; selected = p.get('institution')||p.get('qid');
+  filters = {search:p.get('search') || '', scope:['science','all','research','external'].includes(p.get('scope') || '') ? p.get('scope')! : 'science',type:p.get('type') || '',info:p.get('info') || '',theme:p.get('theme')||'',source:p.get('source')||'',review:p.get('review')||''};
+  if(p.has('layers')){const enabled=new Set(p.get('layers')!.split(','));for(const key of Object.keys(layers) as (keyof typeof layers)[])layers[key]=enabled.has(key);}
+  areaOnly=p.get('area')==='1';
+  const bounds=p.get('bbox')?.split(',').map(Number);if(bounds?.length===4&&bounds.every(Number.isFinite)&&Math.abs(bounds[0])<=90&&Math.abs(bounds[2])<=90&&Math.abs(bounds[1])<=180&&Math.abs(bounds[3])<=180)initialBounds=[[bounds[0],bounds[1]],[bounds[2],bounds[3]]];
   const code = p.get('country');
   if (code) void openCountry(code); else home();
+  void loadResearch('ec').then(w=>{homeWorkspace=w;const node=document.querySelector('[data-country=ec] .country-facts');if(node&&w)node.textContent='Directorio y RMI: 175 + 148 registros · selección operativa: 12 · verificación pendiente';});
   await Promise.all(countries.map(async c => {
     allLoads[c.code] = await loadCountry(c);
     const n = document.querySelector(`#stats-${c.code}`); if (n) n.textContent = statusLabel(allLoads[c.code]);

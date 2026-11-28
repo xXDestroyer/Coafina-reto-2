@@ -20,7 +20,8 @@ export interface Institution {
   revision_id: number | null;
   modified: string | null;
   review_status: 'unreviewed';
-  country_membership: 'declared' | 'territorial-query';
+  country_membership: 'declared' | 'territorial-query' | 'search-unconfirmed';
+  entity_role?:'class'|'instance-candidate';
   selection_country_qid: string;
 }
 export interface Dataset {
@@ -40,7 +41,7 @@ export interface SnapshotStatus {
   retained_snapshot?: boolean;
 }
 export interface LoadResult { dataset: Dataset | null; status: SnapshotStatus | null; error: string | null }
-// Reserved contracts: no persistence or approval is simulated in this release.
+// Legacy stage-1 draft contracts. Current local review contract: domain/research.ts (v2).
 export interface Evidence { url: string; excerpt: string; retrieved_at: string; source_date: string | null; page: string | null }
 export interface Proposal {
   id: string; qid: string | null; institution_name: string; property: string;
@@ -48,3 +49,10 @@ export interface Proposal {
   status: 'draft' | 'pending' | 'needs-evidence' | 'approved-local' | 'rejected';
 }
 export interface ReviewEvent { proposal_id: string; reviewer_id: string; decision: Proposal['status']; justification: string; created_at: string }
+
+export interface ExternalInstitution extends Omit<Institution,'qid'|'review_status'|'country_membership'> {
+  id:string; qid:null; review_status:'pending-investigation';country_membership:'external-source';
+  external_source_id:string; external_theme:string; external_urls:string[];external_city?:string;external_province?:string;
+  consulted_facts?:{learning?:string;hours?:string;prices?:string;source_url:string;consulted_on:string;status:string};
+}
+export type CatalogRecord=Institution|ExternalInstitution;

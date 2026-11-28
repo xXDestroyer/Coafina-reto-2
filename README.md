@@ -1,7 +1,8 @@
 # Mapa Vivo
 
 Explorador local de museos científicos, sus subclases y planetarios de Ecuador,
-Venezuela y Perú. Prototipo del Reto 02 de CoAfina, fases 1–3.
+Venezuela y Perú. Prototipo del Reto 02 de CoAfina, con espacio local de investigación,
+comparación y revisión de propuestas. Ver `docs/stage-2-report.md`.
 
 ## Inicio rápido (Windows / PowerShell)
 
@@ -61,8 +62,49 @@ ejecutar la extracción. La cobertura depende del modelado en Wikidata.
 La inspección es de solo lectura. `--copy` copia los dos originales a
 `data/external/` y comprueba sus hashes; rehúsa sobrescribir un archivo distinto.
 Los originales se excluyen de Git y de la web. El informe de estructura está en
-`data/manifests/external-inspection.json`. No se ha implementado la importación
-normalizada del directorio ni se ha validado la extracción contra el PDF.
+`data/manifests/external-inspection.json`. Todavía no se ha validado el contenido
+completo contra el PDF. La importación normalizada está implementada en esta etapa.
+
+## Investigación y propuestas (segunda etapa)
+
+```powershell
+# Importar los cuatro Excel reales mediante el mapeo configurado
+.\.venv\Scripts\python.exe -m pipeline.research --directory 'C:/Users/Ariel Ramos/Downloads'
+# Búsqueda acotada fuera del inventario inicial (requiere red, no confirma identidades)
+.\.venv\Scripts\python.exe -m pipeline.discover
+# Recalcular candidatos con los elementos descubiertos
+.\.venv\Scripts\python.exe -m pipeline.research --directory 'C:/Users/Ariel Ramos/Downloads'
+# Preparar archivos para trabajar sin programar
+.\.venv\Scripts\python.exe -m pipeline.export_research
+# Volver a ejecutar y validar los enlaces compartibles
+.\.venv\Scripts\python.exe -m pipeline.validate_deliverables
+npm.cmd run dev
+```
+
+El mapeo está en `config/imports/ecuador.json`. `pipeline.importers` admite XLSX,
+CSV y JSON. Los originales íntegros, normalizados, informes y candidatos quedan
+en `data/research/`, excluido de Git y de `dist/`. El servidor local de Vite sirve
+solo una proyección con campos permitidos en `/research/ec.json`; no incluye
+los campos originales de contacto del RMI. Los directorios completos no se publican.
+
+**Para usar la investigación y revisión con los datos externos, ejecutar `dev`.**
+`build` y `preview` conservan el explorador público de Wikidata, pero excluyen
+los contenidos externos cuya licencia sigue pendiente. No hay backend ni auth.
+El endpoint local no debe exponerse a una red pública.
+
+`output/research/` contiene candidatos JSON/CSV, casos dudosos, informes, nota
+borrador y plantillas de prueba educativa y contribuciones. Son archivos locales,
+excluidos de Git. Las propuestas se pueden importar y exportar desde la aplicación.
+Las decisiones se guardan en localStorage, por país, y requieren exportación para
+compartirlas. Si el selector de archivos del navegador no responde, se puede
+importar pegando JSON o CSV en el panel. No son una publicación ni una edición de Wikidata. Para fotografías
+de aportes, el borrador JSON incluye la imagen; las cuotas del navegador pueden
+limitar su almacenamiento local.
+
+Los estados verificados requieren identidad confirmada, fuente independiente y
+contenido comprobados, revisor, fecha, evidencia, justificación e historial ligado
+al valor propuesto. Una institución sin QID no cuenta para las mejoras oficiales.
+El formulario ciudadano solo genera un archivo local. No se envía a un servidor.
 
 ## Verificación y versión de producción
 
@@ -91,14 +133,17 @@ usa preview: el catálogo se conserva en memoria durante una visita.
 
 ## Alcance de esta versión
 
-Selección de tres países, mapa, búsqueda por nombres/alias/QID, filtros,
+Selección de tres países, mapa con clustering y desagrupación, búsqueda por
+nombres/alias/ciudad/temática/QID, capas por procedencia, filtros combinables,
 clasificaciones múltiples, fichas, tabla con registros sin coordenadas, CSV,
-capturas JSON/GeoJSON, diagnóstico de completitud y enlaces WDQS.
+capturas JSON/GeoJSON, comparación lado a lado, auditoría interactiva,
+propuestas, revisión local y enlaces WDQS ejecutados y validados.
 
 El inventario ampliado incluye museos fuera del alcance científico y se etiqueta
 como investigación. Los hallazgos automáticos no son propuestas verificadas.
-Participación, comparación externa, revisión experta y persistencia son secciones
-pendientes. No hay formulario que simule un envío. No se edita Wikidata.
+La comparación externa y la revisión funcionan localmente. Participación tiene
+exportación de borradores, sin recepción remota. Persistencia compartida,
+autenticación y Supabase siguen pendientes. No se edita Wikidata.
 
 No se ha configurado un remoto Git, publicado un sitio ni elegido una licencia
 para el código en nombre del equipo. Los datos estructurados de Wikidata son CC0;
