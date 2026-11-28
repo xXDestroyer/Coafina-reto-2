@@ -1,6 +1,7 @@
 export interface EntityRef { qid: string; label: string }
 export interface Coordinate { latitude: number; longitude: number; precision: number | null; globe: string }
 export interface Institution {
+  educational?: import('./taxonomy.ts').EducationalClassification;
   qid: string;
   labels: { es: string | null; en: string | null };
   descriptions: { es: string | null; en: string | null };

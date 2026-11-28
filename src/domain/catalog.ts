@@ -1,3 +1,4 @@
+import {classificationOf,disciplineLabels,taxonomy,validateClassification} from './taxonomy.ts';
 import type { Dataset, Institution,CatalogRecord } from './types.ts';
 
 export interface Filters { search:string;scope:string;type:string;info:string;theme?:string;source?:string;review?:string }
@@ -15,6 +16,7 @@ export const missingFields = (r: CatalogRecord): string[] => [
 export function filterRecords(records: CatalogRecord[], f: Filters): CatalogRecord[] {
   const query = fold(f.search.trim());
   return records.filter(r => {
+    if (f.scope === 'official' && (!r.qid || !isScientific(r))) return false;
     if (f.scope === 'science' && r.qid && !isScientific(r)) return false;
     if (f.scope === 'research' && (isScientific(r)||!r.qid)) return false;
     if (f.scope === 'external' && r.qid) return false;
@@ -24,7 +26,7 @@ export function filterRecords(records: CatalogRecord[], f: Filters): CatalogReco
     if (f.type && !r.types.some(t => t.qid === f.type)) return false;
     const topics=themesOf(r);
     if(f.theme&&!topics.includes(f.theme))return false;
-    if (query && !fold([nameOf(r),r.labels.es,r.labels.en,r.qid,...r.aliases.es,...r.aliases.en,...r.territories.map(t=>t.label),...topics,...topics.map(t=>themeLabels[t]),'external_theme'in r?[r.external_theme,r.external_city,r.external_province].join(' '):''].join(' ')).includes(query)) return false;
+    if (query && !fold([nameOf(r),r.labels.es,r.labels.en,r.qid,...r.aliases.es,...r.aliases.en,...r.territories.map(t=>t.label),...topics,...topics.map(t=>themeLabels[t]),...classificationOf(r).disciplines.map(d=>disciplineLabels[d]),...classificationOf(r).branches.map(b=>taxonomy[b].label),'external_theme'in r?[r.external_theme,r.external_city,r.external_province].join(' '):''].join(' ')).includes(query)) return false;
     if (f.info === 'no-coordinates' && r.coordinates.length) return false;
     if (f.info === 'no-description' && r.descriptions.es) return false;
     if (f.info === 'no-address' && r.addresses.length) return false;
@@ -67,6 +69,7 @@ export function parseDataset(value: unknown, countryQid: string): Dataset {
   if (!d || d.schema_version !== '1.0' || d.country_qid !== countryQid || d.source !== 'Wikidata' || !Array.isArray(d.records) || !Number.isFinite(Date.parse(d.generated_at))) throw Error('Formato o país de captura inválido.');
   const ids = new Set<string>();
   for (const r of d.records) {
+    if(r.educational)validateClassification(r.educational);
     if (!/^Q[1-9]\d*$/.test(r.qid) || ids.has(r.qid)) throw Error('QID inválido o duplicado en la captura.');
     ids.add(r.qid);
     for (const field of ['types','countries','territories','addresses','websites','coordinates','scope_roots','operators','subjects','images','inception'] as const) {
