@@ -1,11 +1,47 @@
 [
-  {"name":"Wikidata","url":"https://www.wikidata.org/","note":"Datos estructurados · CC0. Fechas de captura disponibles en las estadísticas y fichas."},
-  {"name":"Wikidata Query Service","url":"https://query.wikidata.org/","note":"Consultas y vistas compartibles del alcance oficial. Disponibles en Metodología y entregables."},
-  {"name":"Wikimedia Commons","url":"https://commons.wikimedia.org/wiki/Main_Page","note":"Fotografías solo si se comprueba su licencia individual, autoría y enlace original."},
-  {"name":"WikiProject Heritage institutions","url":"https://www.wikidata.org/wiki/Wikidata:WikiProject_Heritage_institutions","note":"Proyecto de referencia para instituciones patrimoniales y nuestra nota de hallazgos."},
-  {"name":"Registro de Museos Iberoamericanos","url":"https://www.ibermuseos.org/acciones/observatorio-iberoamericano-de-museos/registro-de-museos-iberoamericanos/","note":"Descarga de Ecuador importada para investigación local. Licencia de redistribución pendiente; comparte procedencia institucional con el directorio."},
-  {"name":"Directorio nacional de Ecuador · 2019","url":null,"note":"PDF y Excel aportados por el equipo. Consulta histórica y uso local; licencia de redistribución sin confirmar."},
-  {"name":"Directorios de Perú y Venezuela","url":null,"note":"Aún no importados. No se presentan como fuentes de los registros actuales."},
-  {"name":"CoAfina · Reto 02","url":"https://laa-hecap.github.io/coafina/reto-02.html","note":"Mapa vivo: descubrir y mejorar espacios educativos dentro de Wikimedia."},
-  {"name":"Natural Earth","url":"https://www.naturalearthdata.com/about/terms-of-use/","note":"Siluetas vectoriales 1:50m · dominio público. No representan límites de precisión catastral."}
+  {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/",
+    "note": "Datos estructurados · CC0. Fechas de captura disponibles en las estadísticas y fichas."
+  },
+  {
+    "name": "Wikidata Query Service",
+    "url": "https://query.wikidata.org/",
+    "note": "Consultas y vistas compartibles del alcance oficial. Disponibles en Metodología y entregables."
+  },
+  {
+    "name": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Main_Page",
+    "note": "Fotografías solo si se comprueba su licencia individual, autoría y enlace original."
+  },
+  {
+    "name": "WikiProject Heritage institutions",
+    "url": "https://www.wikidata.org/wiki/Wikidata:WikiProject_Heritage_institutions",
+    "note": "Proyecto de referencia para instituciones patrimoniales y nuestra nota de hallazgos."
+  },
+  {
+    "name": "Registro de Museos Iberoamericanos",
+    "url": "https://www.ibermuseos.org/acciones/observatorio-iberoamericano-de-museos/registro-de-museos-iberoamericanos/",
+    "note": "Descarga de Ecuador importada para investigación local. Licencia de redistribución pendiente; comparte procedencia institucional con el directorio."
+  },
+  {
+    "name": "Directorio nacional de Ecuador · 2019",
+    "url": null,
+    "note": "PDF y Excel aportados por el equipo. Consulta histórica y uso local; licencia de redistribución sin confirmar."
+  },
+  {
+    "name": "Directorios de Perú y Venezuela",
+    "url": null,
+    "note": "Investigación secundaria incorporada mediante la matriz de Jokabel. Originales Excel/PDF pendientes; cifras y licencias de los directorios aún no verificadas desde origen."
+  },
+  {
+    "name": "CoAfina · Reto 02",
+    "url": "https://laa-hecap.github.io/coafina/reto-02.html",
+    "note": "Mapa vivo: descubrir y mejorar espacios educativos dentro de Wikimedia."
+  },
+  {
+    "name": "Natural Earth",
+    "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "note": "Siluetas vectoriales 1:50m · dominio público. No representan límites de precisión catastral."
+  }
 ]

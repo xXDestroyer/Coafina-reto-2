@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 export default defineConfig({ base: './', server:{fs:{deny:['**/.git/**','**/.env*','**/data/private/**','**/data/external/**','**/data/research/**']}}, plugins:[{
   name:'local-research-workspace',
   configureServer(server) {
+    server.middlewares.use('/research/integration.json', async (req,res)=>{try{if(req.method!=='GET'){res.statusCode=405;res.end();return;}res.setHeader('Content-Type','application/json');res.setHeader('Cache-Control','no-store');res.end(await readFile(new URL('./data/research/jokabel/integration.json',import.meta.url)));}catch{res.statusCode=404;res.end('{}');}});
     server.middlewares.use('/research/ec.json', async (req,res) => {
       if (req.method !== 'GET') {res.statusCode=405;res.end();return;}
       try {const data=await readFile(new URL('./data/research/ec.app.json',import.meta.url));res.setHeader('Content-Type','application/json; charset=utf-8');res.setHeader('Cache-Control','no-store');res.end(data);}

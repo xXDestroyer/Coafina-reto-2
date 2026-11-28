@@ -148,3 +148,34 @@ autenticación y Supabase siguen pendientes. No se edita Wikidata.
 No se ha configurado un remoto Git, publicado un sitio ni elegido una licencia
 para el código en nombre del equipo. Los datos estructurados de Wikidata son CC0;
 el directorio y las fotografías conservan sus condiciones independientes.
+# Integración local de investigación — Jokabel Rojas
+
+La rama `integration/audit-jokabel-20261128` conserva Eternal Horizon e integra
+selectivamente la matriz, borradores y consultas del commit `78f53ab` de
+[JokabelRojas/Coafina-reto-2](https://github.com/JokabelRojas/Coafina-reto-2).
+No se ha fusionado con main ni publicado el trabajo integrado.
+
+Con el clon de investigación disponible en `.integration-local/jokabel`:
+
+```powershell
+.\.venv\Scripts\python.exe -m pipeline.integrate_jokabel
+npm.cmd run dev
+```
+
+En **Auditoría**, abre **Matriz Jokabel** y **Oportunidades de mejora en Wikidata**.
+Puedes buscar, filtrar, ordenar y abrir fichas con los valores originales. En
+**Explorar**, activa la capa/filtro del mismo nombre. Los registros sin coordenadas
+permanecen en tabla. **Propuestas** y **Revisión local** incluyen los borradores
+adaptados, evidencia pendiente y contribuciones, con exportación JSON/CSV.
+
+Los datos derivados externos se sirven únicamente en desarrollo: las licencias
+de los directorios no permiten afirmar todavía que sean redistribuibles.
+No se distribuyen la matriz ni el payload de investigación en `dist` o Git.
+Los contadores oficiales de Wikidata y los estados verificados permanecen separados.
+
+Validación opcional de schemas: instalar `requirements-dev.txt`. Consultas
+complementarias: `python -m pipeline.audit_wdqs --limit 1`; respeta cooldown,
+Retry-After y detiene el lote ante 429. No se consultan al navegar por la app.
+
+Consulta [el informe de integración](docs/integration-report.md) para resultados,
+fuentes pendientes, licencias, limitaciones y estado real de los entregables.

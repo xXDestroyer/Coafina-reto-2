@@ -2,6 +2,12 @@
   "name": "Eternal Horizon",
   "event": "Hackatón CoAfina",
   "challenge": "Reto 02 · Mapa Vivo",
-  "members": [],
+  "members": [
+    {
+      "name": "Jokabel Rojas",
+      "role": "Investigación y clasificación temática",
+      "contribution": "Matriz comparativa, candidatos y propuestas, consultas SPARQL de auditoría e interacción temática (commit 78f53ab)."
+    }
+  ],
   "repository": "https://github.com/xXDestroyer/Coafina-reto-2"
 }

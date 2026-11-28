@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Local Jokabel integration",
+  "type": "object",
+  "required": [
+    "version",
+    "contributor",
+    "commit",
+    "countries"
+  ],
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "countries": {
+      "type": "object",
+      "required": [
+        "ec",
+        "pe",
+        "ve"
+      ],
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "matrix",
+          "omissions",
+          "workspace",
+          "outside"
+        ],
+        "properties": {
+          "matrix": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "qid",
+                "name",
+                "original",
+                "state",
+                "provenance"
+              ],
+              "properties": {
+                "qid": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "pattern": "^Q[1-9][0-9]*$"
+                },
+                "state": {
+                  "const": "pending-investigation"
+                }
+              }
+            }
+          },
+          "omissions": {
+            "type": "array"
+          },
+          "outside": {
+            "type": "array"
+          },
+          "workspace": {
+            "type": "object",
+            "required": [
+              "records",
+              "matches",
+              "proposals",
+              "privacy"
+            ],
+            "properties": {
+              "privacy": {
+                "const": "local-research-only"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

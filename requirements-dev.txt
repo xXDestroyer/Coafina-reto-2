@@ -1,0 +1,2 @@
+# Optional development-only JSON Schema validation; not required by the web app.
+jsonschema==4.25.1

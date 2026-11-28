@@ -55,9 +55,9 @@ export function validateClassification(c:EducationalClassification):EducationalC
   return c;
 }
 export function markerIdentity(r:CatalogRecord){const c=classificationOf(r);const id=c.institutionalType==='PL'?'PL':c.primaryBranch|| (c.multidisciplinary?'MD':'pending');const identity=id in taxonomy?taxonomy[id as Branch]:complements[id as keyof typeof complements];return {id,...identity,multidisciplinary:c.multidisciplinary,classification:c};}
-export interface TaxonomyFilters { selected:string[];mode:'OR'|'AND';planetarium:boolean;multidisciplinary:boolean }
+export interface TaxonomyFilters { selected:string[];mode:'OR'|'AND';planetarium:boolean;multidisciplinary:boolean;pending?:boolean }
 export const emptyTaxonomyFilters=():TaxonomyFilters=>({selected:[],mode:'OR',planetarium:false,multidisciplinary:false});
-export function matchesTaxonomy(r:CatalogRecord,f:TaxonomyFilters){const c=classificationOf(r);if(f.planetarium&&c.institutionalType!=='PL'||f.multidisciplinary&&!c.multidisciplinary)return false;const matches=f.selected.map(id=>branchIds.includes(id as Branch)?c.branches.includes(id as Branch):c.disciplines.includes(id));return !matches.length||(f.mode==='AND'?matches.every(Boolean):matches.some(Boolean));}
+export function matchesTaxonomy(r:CatalogRecord,f:TaxonomyFilters){const c=classificationOf(r);if(f.pending&&c.branches.length)return false;if(f.planetarium&&c.institutionalType!=='PL'||f.multidisciplinary&&!c.multidisciplinary)return false;const matches=f.selected.map(id=>branchIds.includes(id as Branch)?c.branches.includes(id as Branch):c.disciplines.includes(id));return !matches.length||(f.mode==='AND'?matches.every(Boolean):matches.some(Boolean));}
 export function taxonomyCounts(records:CatalogRecord[]){const unique=[...new Map(records.map(r=>[r.qid||('id'in r?r.id:''),r])).values()];return Object.fromEntries([...branchIds,'PL','MD'].map(id=>[id,unique.filter(r=>id==='PL'?classificationOf(r).institutionalType==='PL':id==='MD'?classificationOf(r).multidisciplinary:classificationOf(r).branches.includes(id as Branch)).length]));}
 export function mapLocations(records:CatalogRecord[]){
   return [...new Map(records.map(r=>[r.qid||('id'in r?r.id:''),r])).values()]

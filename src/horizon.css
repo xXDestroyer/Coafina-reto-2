@@ -20,3 +20,5 @@ html{scroll-padding-top:90px}body{background:var(--paper)}h1,h2,h3{color:var(--b
 @media(max-width:360px){.horizon-nav{padding:0 14px;gap:7px}.horizon-nav .team-wordmark{font-size:1.3rem}.horizon-nav .brand{font-size:1.05rem;gap:5px}.horizon-nav .brand-symbol{width:24px;height:24px}.horizon-nav nav a{font-size:.6875rem}.pixel-heading{font-size:.95rem}.horizon-welcome{padding-left:19px;padding-right:19px}}
 
 .horizon-team>div{min-width:0}@media(max-width:360px){.horizon-team h2.team-wordmark{font-size:2.65rem}}
+
+.opportunity-marker .taxonomy-pin{outline:2px dashed #9E2A2B;outline-offset:4px}.integration-panel{border-top:2px solid var(--gold);padding-top:28px;margin-top:35px}.integration-panel .research-filters{flex-wrap:wrap}.integration-panel details{margin-top:15px}.integration-panel summary{cursor:pointer}.integration-panel .proposal-grid{margin-top:22px}

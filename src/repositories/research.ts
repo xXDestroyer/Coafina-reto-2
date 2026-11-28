@@ -1,11 +1,13 @@
+import {loadIntegration,mergeWorkspace} from './integration';
 import type { ResearchWorkspace,ResearchProposal } from '../domain/research';
 import { validateProposal } from '../domain/research';
 import type { Institution } from '../domain/types';
 
-export async function loadResearch(code:string):Promise<ResearchWorkspace|null> {
+async function loadBaseResearch(code:string):Promise<ResearchWorkspace|null> {
   if(code!=='ec'||!import.meta.env.DEV)return null;
   try {const response=await fetch('/research/ec.json');if(!response.ok)return null;const data=await response.json();if(data.schema_version!=='2.0'||data.country_qid!=='Q736'||!Array.isArray(data.records)||!Array.isArray(data.matches)||!Array.isArray(data.proposals))throw Error('Formato de investigación inválido');return data;}catch{return null;}
 }
+export async function loadResearch(code:string){const [base,parts]=await Promise.all([loadBaseResearch(code),loadIntegration()]);return mergeWorkspace(base,parts[code]);}
 export async function loadSupplemental(code:string):Promise<Institution[]> {
   if(code!=='ec')return [];
   try {const response=await fetch(`${import.meta.env.BASE_URL}data/ec.supplemental.json`);if(!response.ok)return [];const data=await response.json();return Array.isArray(data.records)?data.records:[];}catch{return [];}

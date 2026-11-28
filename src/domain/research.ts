@@ -32,6 +32,8 @@ export interface ResearchProposal {
   status:ReviewState;reviewer:string;reviewed_at:string|null;review_history:ReviewDecision[];
   identity_confirmed:boolean; independent_source_confirmed:boolean; source_content_checked:boolean;
   provenance?:SourceRecord['provenance'];
+  contributions?:{contributor:string;original_id:string;commit:string;original:unknown}[];
+  missing_evidence?:string[];
   photographs?:{name:string;license:string;author:string;mime:string;data_url:string}[];
 }
 export interface ResearchWorkspace {
@@ -44,7 +46,7 @@ export const isVerified=(p:ResearchProposal):boolean=>['team-verified','ready-ma
 export function validReview(p:ResearchProposal):boolean {
   const last=p.review_history?.at(-1);
   if(p.proposed_value==null||(typeof p.proposed_value==='string'&&!p.proposed_value.trim()))return false;
-  if(['P31','P131','P17'].includes(p.property)&&!/^Q[1-9]\d*$/.test(String(p.proposed_value)))return false;
+  if(['P31','P131','P17','P279'].includes(p.property)&&!/^Q[1-9]\d*$/.test(String(p.proposed_value)))return false;
   if(p.property==='P856'){try{if(!['https:','http:'].includes(new URL(String(p.proposed_value)).protocol))return false;}catch{return false;}}
   if(p.property==='P625'){
     const value=typeof p.proposed_value==='string'?p.proposed_value.split(/[,;]/).map(Number):p.proposed_value as {latitude:number;longitude:number};
@@ -79,8 +81,8 @@ export function parseCSV(text:string):string[][] {
   if(quoted)throw Error('CSV con comillas sin cerrar.');
   row.push(cell);if(row.some(Boolean))rows.push(row);return rows;
 }
-const fields=['id','qid','institution_name','external_id','property','current_value','proposed_value','source_urls','evidence','justification','status','reviewer','reviewed_at','identity_confirmed','independent_source_confirmed','source_content_checked','review_history','provenance','source_date','proposed_class_qid','source_family','match_id'] as const;
-const structured=new Set(['current_value','proposed_value','source_urls','review_history','provenance','source_date','proposed_class_qid']);
+const fields=['id','qid','institution_name','external_id','property','current_value','proposed_value','source_urls','evidence','justification','status','reviewer','reviewed_at','identity_confirmed','independent_source_confirmed','source_content_checked','review_history','provenance','source_date','proposed_class_qid','source_family','match_id','contributions','missing_evidence'] as const;
+const structured=new Set(['current_value','proposed_value','source_urls','review_history','provenance','source_date','proposed_class_qid','contributions','missing_evidence']);
 export function proposalCSV(proposals:ResearchProposal[]):string {
   const cell=(v:unknown)=>`"${String(v??'').replaceAll('"','""')}"`;
   // Prefix formula-bearing scalar cells; importer removes only this protective prefix.
@@ -89,7 +91,7 @@ export function proposalCSV(proposals:ResearchProposal[]):string {
 }
 export function importProposals(text:string,csv=false):ResearchProposal[] {
   let records:unknown[];
-  if(csv){const [headers,...rows]=parseCSV(text);if(!headers)throw Error('CSV vacío.');records=rows.map(row=>{const record:Record<string,unknown>={};headers.forEach((h,i)=>{let v:unknown=row[i]??'';if(['provenance','source_date','proposed_class_qid','source_family','match_id'].includes(h)&&v==='')return;if(structured.has(h))v=JSON.parse(String(v)||'null');else if(['identity_confirmed','independent_source_confirmed','source_content_checked'].includes(h))v=v==='true';else if(['qid','external_id','reviewed_at'].includes(h)&&v==='')v=null;else if(typeof v==='string'&&/^'[=+\-@\t\r\n]/.test(v))v=v.slice(1);record[h]=v;});return record;});}
+  if(csv){const [headers,...rows]=parseCSV(text);if(!headers)throw Error('CSV vacío.');records=rows.map(row=>{const record:Record<string,unknown>={};headers.forEach((h,i)=>{let v:unknown=row[i]??'';if(['provenance','source_date','proposed_class_qid','source_family','match_id','contributions','missing_evidence'].includes(h)&&v==='')return;if(structured.has(h))v=JSON.parse(String(v)||'null');else if(['identity_confirmed','independent_source_confirmed','source_content_checked'].includes(h))v=v==='true';else if(['qid','external_id','reviewed_at'].includes(h)&&v==='')v=null;else if(typeof v==='string'&&/^'[=+\-@\t\r\n]/.test(v))v=v.slice(1);record[h]=v;});return record;});}
   else {const data=JSON.parse(text);records=Array.isArray(data)?data:data.proposals;}
   if(!Array.isArray(records))throw Error('Se esperaba una lista de propuestas.');
   const parsed=records.map(validateProposal);if(new Set(parsed.map(p=>p.id)).size!==parsed.length)throw Error('Identificadores de propuesta duplicados.');return parsed;

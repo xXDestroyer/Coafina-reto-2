@@ -1,3 +1,5 @@
+import {loadIntegration,opportunityRecords,type IntegratedCountry} from './repositories/integration';
+import {mountIntegration,comparisonHTML} from './ui/integration';
 import {homeHTML,countryNumbers,homeStatsHTML,animateHome} from './ui/home';
 import teamConfig from '../config/team.json';
 import {branchIds,taxonomy,disciplineLabels,matchesTaxonomy,emptyTaxonomyFilters,markerIdentity,taxonomyIcon,mapLocations,classificationOf,type TaxonomyFilters} from './domain/taxonomy';
@@ -50,6 +52,8 @@ let activeLoad: LoadResult | undefined;
 let map: L.Map | undefined;
 let markers: L.MarkerClusterGroup | undefined;
 let research:ResearchWorkspace|null=null;
+let integrated:IntegratedCountry|undefined;
+let opportunities=false;
 let supplemental:Institution[]=[];
 let markerIndex=new Map<string,L.Marker[]>();
 let areaOnly=false;
@@ -86,8 +90,10 @@ function updateURL() {
   for (const [key, value] of Object.entries(filters)) if (value && !(key === 'scope' && value === 'science')) p.set(key, value);
   if(thematic.selected.length)p.set('disciplines',thematic.selected.join(','));
   if(thematic.mode==='AND')p.set('match','AND');
+  if(thematic.pending)p.set('taxonomyPending','1');
   if(thematic.planetarium)p.set('planetarium','1');
   if(thematic.multidisciplinary)p.set('multidisciplinary','1');
+  if(opportunities)p.set('opportunities','1');
   if (selected) p.set('institution', selected);
   p.set('layers',Object.entries(layers).filter(([,enabled])=>enabled).map(([key])=>key).join(','));
   if(areaOnly)p.set('area','1');
@@ -123,6 +129,8 @@ async function openCountry(code: string) {
   const [load,workspace,extra,checks] = await Promise.all([allLoads[code] || loadCountry(country),loadResearch(code),loadSupplemental(code),loadValidation(code)]);
   if (sequence !== token) return;
   allLoads[code] = load; activeLoad = load; research=workspace;supplemental=extra;validation=checks;if(code==='ec')homeWorkspace=workspace;
+  integrated=(await loadIntegration())[code];
+  if(sequence!==token)return;
   renderShell();
 }
 
@@ -185,6 +193,8 @@ function renderExplorer() {
 
 function syncTaxonomyControls(){
   document.querySelectorAll<HTMLInputElement>('[data-taxonomy]').forEach(el=>el.checked=thematic.selected.includes(el.dataset.taxonomy!));
+  document.querySelectorAll<HTMLInputElement>('[data-taxonomy]').forEach(el=>{const id=el.dataset.taxonomy!;if(id.length===2)el.indeterminate=!el.checked&&thematic.selected.some(d=>d.length>2&&d.startsWith(id));});
+  const pending=document.querySelector<HTMLInputElement>('#taxonomy-pending');if(pending)pending.checked=!!thematic.pending;
   const count=document.querySelector('#taxonomy-selected-count');if(count)count.textContent=`· ${thematic.selected.length} seleccionadas`;
   const pl=document.querySelector<HTMLInputElement>('#taxonomy-planetarium');if(pl)pl.checked=thematic.planetarium;
   const md=document.querySelector<HTMLInputElement>('#taxonomy-multi');if(md)md.checked=thematic.multidisciplinary;
@@ -200,6 +210,7 @@ function bindTaxonomyControls(){
   document.querySelector<HTMLSelectElement>('#taxonomy-mode')!.onchange=e=>{thematic.mode=(e.target as HTMLSelectElement).value as 'OR'|'AND';updateResults();};
   document.querySelector<HTMLInputElement>('#taxonomy-planetarium')!.onchange=e=>{thematic.planetarium=(e.target as HTMLInputElement).checked;broadenEducationalScope();updateResults();};
   document.querySelector<HTMLInputElement>('#taxonomy-multi')!.onchange=e=>{thematic.multidisciplinary=(e.target as HTMLInputElement).checked;broadenEducationalScope();updateResults();};
+  document.querySelector<HTMLInputElement>('#taxonomy-pending')!.onchange=e=>{thematic.pending=(e.target as HTMLInputElement).checked;updateResults();};
   document.querySelector<HTMLButtonElement>('#taxonomy-clear')!.onclick=()=>{thematic=emptyTaxonomyFilters();document.querySelector<HTMLSelectElement>('#taxonomy-mode')!.value='OR';syncTaxonomyControls();updateResults();};
   syncTaxonomyControls();
 }
@@ -239,6 +250,8 @@ function enhanceExplorer(){
   for(const field of ['theme','source','review'] as const){const el=document.querySelector<HTMLSelectElement>('#'+field)!;el.value=filters[field]||'';el.onchange=()=>{filters[field]=el.value;updateResults();};}
   document.querySelector('.filters>label')!.insertAdjacentHTML('afterend',taxonomyControls(thematic));
   bindTaxonomyControls();
+  document.querySelector('.filters')!.insertAdjacentHTML('beforeend',`<label class="checkbox-label"><input id="opportunities" type="checkbox" ${opportunities?'checked':''}>Oportunidades de mejora en Wikidata</label>`);
+  document.querySelector<HTMLInputElement>('#opportunities')!.onchange=e=>{opportunities=(e.target as HTMLInputElement).checked;if(opportunities){filters.scope='all';document.querySelector<HTMLSelectElement>('#scope')!.value='all';}updateResults();};
   const canvas=document.querySelector('.explorer-canvas')!;
   canvas.insertAdjacentHTML('beforeend',`<details class="map-layers"><summary>Capas y procedencia</summary><div>${Object.entries({science:'Ciencia según Wikidata',external:'Selección externa · por revisar',generic:'Genéricos · posibles omisiones',verified:'Propuestas verificadas localmente',inventory:'Inventario general de investigación'}).map(([id,label])=>`<label class="checkbox-label"><input type="checkbox" data-layer="${id}" ${layers[id as keyof typeof layers]?'checked':''}>${label}</label>`).join('')}<p>${research?'Contenido externo solo en este entorno local.':'Sin directorio externo cargado para este entorno.'} Identidades no confirmadas se mantienen separadas.</p></div></details><div class="map-tools"><button id="country-frame" title="Regresar al encuadre del país" aria-label="Regresar al encuadre del país">⌖</button><button id="toggle-panel" title="Ampliar o contraer panel" aria-label="Ampliar o contraer panel" aria-expanded="${!panelCollapsed}">☰</button><button id="fullscreen" title="Pantalla completa" aria-label="Pantalla completa">⛶</button><button id="geolocate" title="Compartir mi ubicación (opcional)" aria-label="Compartir mi ubicación (opcional)">◎</button></div><div class="area-controls"><label class="checkbox-label"><input type="checkbox" id="search-area" ${areaOnly?'checked':''}>Buscar solo en esta área</label><label class="checkbox-label"><input type="checkbox" id="distance-sort" ${sortByDistance?'checked':''} ${!userLocation?'disabled':''}>Ordenar por distancia</label></div><div class="map-legend taxonomy-legend" id="taxonomy-legend" aria-label="Leyenda de ramas y disciplinas"></div><div id="map-tool-message" class="map-tool-message" role="status" hidden></div>`);
   if(matchMedia('(max-width:760px)').matches)document.querySelector<HTMLDetailsElement>('.map-layers')!.open=false;
@@ -286,12 +299,13 @@ function allRecords():CatalogRecord[] {
     if(ids.size===1){const qid=[...ids][0];if(records.some(x=>x.qid===qid))continue;const extra=supplemental.find(x=>x.qid===qid);if(extra){records.push(extra);continue;}}
     records.push(r);
   }
-  return records;
+  return opportunities?opportunityRecords(integrated,records):records;
 }
 function filtered():CatalogRecord[] {
   const verified=new Set(mergeProposals(research?.proposals||[],activeCountry?.code).filter(isVerified).map(p=>p.qid));
-  let records=applyLayers(allRecords(),layers,verified);
-  records=filterRecords(records,{...filters,scope:filters.scope==='science'&&layers.generic?'all':filters.scope});
+  let records=opportunities?allRecords():applyLayers(allRecords(),layers,verified);
+  records=filterRecords(records,{...filters,scope:opportunities&&filters.scope!=='official'?'all':filters.scope==='science'&&layers.generic?'all':filters.scope});
+  if(opportunities&&integrated)records=records.filter(r=>integrated!.matrix.some(m=>m.qid===r.qid&&Boolean(r.qid)||m.id===keyOf(r)||!m.qid&&keyOf(r).endsWith(':'+String(m.original['ID fuente externa']))));
   records=records.filter(r=>matchesTaxonomy(r,thematic));
   records=[...new Map(records.map(r=>[keyOf(r),r])).values()];
   if(filters.review==='verified')records=records.filter(r=>verified.has(r.qid));
@@ -314,7 +328,7 @@ function updateResults(fit = false) {
   const points: L.LatLngExpression[] = [];
   for (const {record,coord} of mapLocations(records)) {
     const point: L.LatLngExpression = [coord.latitude, coord.longitude]; points.push(point);
-    const marker = L.marker(point, {title:nameOf(record), alt:nameOf(record), keyboard:true, icon:L.divIcon({className:`museum-marker taxonomy-marker ${selected===keyOf(record)?'selected-marker':''}`, html:markerHTML(record), iconSize:[36,42],iconAnchor:[18,40]})})
+    const marker = L.marker(point, {title:nameOf(record), alt:nameOf(record), keyboard:true, icon:L.divIcon({className:`museum-marker taxonomy-marker ${opportunities?'opportunity-marker':''} ${selected===keyOf(record)?'selected-marker':''}`, html:markerHTML(record), iconSize:[36,42],iconAnchor:[18,40]})})
       .on('click', () => openDetail(keyOf(record))).bindTooltip(esc(nameOf(record)),{direction:'top',offset:[0,-35]}).addTo(markers!);
     const group=markerIndex.get(keyOf(record))||[];group.push(marker);markerIndex.set(keyOf(record),group);
     marker.on('add',()=>bindMarkerKey(marker,record));
@@ -336,6 +350,7 @@ function openDetail(qid: string, focus = true) {
   const node=document.querySelector<HTMLElement>('#detail')!;node.hidden=false;
   const saved=favorites();
   node.innerHTML=detailHTML(r,(!r.qid&&research?research.generated_at:activeLoad!.dataset!.generated_at),mergeProposals(research?.proposals||[],activeCountry?.code),saved.has(qid));
+  node.querySelector('.detail-content')?.insertAdjacentHTML('beforeend',comparisonHTML(integrated,qid));
   document.querySelector<HTMLButtonElement>('#favorite-detail')!.onclick=()=>{try{if(saved.has(qid))saved.delete(qid);else saved.add(qid);localStorage.setItem('mapa-vivo-favorites',JSON.stringify([...saved]));openDetail(qid,false);}catch{document.querySelector('#detail-message')!.textContent='No se pudo guardar el favorito en este navegador.';}};
   document.querySelector<HTMLButtonElement>('#share-detail')!.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);document.querySelector('#detail-message')!.textContent='Enlace copiado con institución y filtros.';}catch{document.querySelector('#detail-message')!.textContent=location.href;}};
   document.querySelector<HTMLButtonElement>('#correct-detail')!.onclick=()=>{contributionTarget=r.qid;contributionName=nameOf(r);section='community';renderShell();};
@@ -369,20 +384,21 @@ function exportCSV() {
 function renderSection(){
   const target=document.querySelector('#main')!;
   target.innerHTML='<section class="content-page research-page"></section>';
-  mountResearch(target.querySelector<HTMLElement>('section')!,{section,countryCode:activeCountry!.code,countryName:activeCountry!.name,workspace:research,dataset:activeLoad?.dataset||null,wikiRecords:[...(activeLoad?.dataset?.records||[]),...supplemental],openInstitution:id=>{selected=id;section='explore';renderShell();},filterMissing:value=>{filters={search:'',scope:'all',type:'',info:value};layers.inventory=true;selected=null;section='explore';renderShell();},contributionInstitution:contributionTarget,contributionName,validation});
+  mountResearch(target.querySelector<HTMLElement>('section')!,{integrated,opportunityCatalog:opportunityRecords(integrated,allRecords()),section,countryCode:activeCountry!.code,countryName:activeCountry!.name,workspace:research,dataset:activeLoad?.dataset||null,wikiRecords:[...(activeLoad?.dataset?.records||[]),...supplemental],openInstitution:id=>{opportunities=true;filters={search:'',scope:'all',type:'',info:''};selected=id;section='explore';renderShell();},filterMissing:value=>{filters={search:'',scope:'all',type:'',info:value};layers.inventory=true;selected=null;section='explore';renderShell();},contributionInstitution:contributionTarget,contributionName,validation});
 }
 
 async function boot() {
   (window as Window & {L:typeof L}).L=L;
   await import('leaflet.markercluster');
   const p = new URLSearchParams(location.search);
-  thematic={selected:(p.get('disciplines')||'').split(',').filter(id=>branchIds.includes(id as keyof typeof taxonomy)||Object.hasOwn(disciplineLabels,id)),mode:p.get('match')==='AND'?'AND':'OR',planetarium:p.get('planetarium')==='1',multidisciplinary:p.get('multidisciplinary')==='1'};
+  thematic={selected:(p.get('disciplines')||'').split(',').filter(id=>branchIds.includes(id as keyof typeof taxonomy)||Object.hasOwn(disciplineLabels,id)),mode:p.get('match')==='AND'?'AND':'OR',pending:p.get('taxonomyPending')==='1',planetarium:p.get('planetarium')==='1',multidisciplinary:p.get('multidisciplinary')==='1'};
   section = sections.some(s => s[0] === p.get('section')) ? p.get('section')! : 'explore';
   tableView = p.get('view') === 'table'; selected = p.get('institution')||p.get('qid');
   filters = {search:p.get('search') || '', scope:['science','official','all','research','external'].includes(p.get('scope') || '') ? p.get('scope')! : 'science',type:p.get('type') || '',info:p.get('info') || '',theme:p.get('theme')||'',source:p.get('source')||'',review:p.get('review')||''};
   if(p.has('layers')){const enabled=new Set(p.get('layers')!.split(','));for(const key of Object.keys(layers) as (keyof typeof layers)[])layers[key]=enabled.has(key);}
   areaOnly=p.get('area')==='1';
   const bounds=p.get('bbox')?.split(',').map(Number);if(bounds?.length===4&&bounds.every(Number.isFinite)&&Math.abs(bounds[0])<=90&&Math.abs(bounds[2])<=90&&Math.abs(bounds[1])<=180&&Math.abs(bounds[3])<=180)initialBounds=[[bounds[0],bounds[1]],[bounds[2],bounds[3]]];
+  opportunities=p.get('opportunities')==='1';
   const code = p.get('country');
   if (code) void openCountry(code); else home();
   void loadResearch('ec').then(w=>{homeWorkspace=w;refreshHomeData();});
