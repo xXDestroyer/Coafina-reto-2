@@ -106,11 +106,16 @@ def import_master(path, config=None):
             'provenance': {'file': path.name, 'sha256': digest, 'sheet': config['sheet'], 'row': index, 'page': v['page']},
             'original': original})
     duplicates = [{'name': k, 'ids': v} for k, v in names.items() if len(v) > 1]
+    candidate_groups={}
+    for r in records:
+        if r['qidCandidate']: candidate_groups.setdefault(r['qidCandidate'],[]).append(r['id'])
     return {'version': 'zona9-1.0', 'generated_at': now, 'territory': 'zona9', 'license': config['license'],
         'records': records, 'proposalsOriginal': sheets.get(config['proposalsSheet'], []),
         'originalSheets': sheets, 'report': {'rows': len(records), 'included': sum(r['inclusion']=='provisional-included' for r in records),
         'excluded': sum(r['inclusion']=='provisional-excluded' for r in records), 'nationalRows': len(sheets.get(config['nationalSheet'], [])),
-        'qidCandidates': sum(bool(r['qidCandidate']) for r in records), 'duplicates': duplicates, 'errors': errors}}
+        'qidCandidates': sum(bool(r['qidCandidate']) for r in records), 'duplicates': duplicates,
+        'possibleDuplicateQids': [{'qid':k,'ids':v,'state':'needs-identity-review'} for k,v in candidate_groups.items() if len(v)>1],
+        'historicalContactsWithSyntacticCandidate':sum(bool(r['phones']) for r in records), 'verifiedContacts':0,'errors': errors}}
 
 
 def build(path):
@@ -138,10 +143,14 @@ def build(path):
             unique.setdefault(r['qid'], r)
     data = copy.deepcopy(base); data['records'] = list(unique.values()); data['dataset_id'] = 'zona9-local-subset'
     data['territorial_scope'] = config['qid']; data['territorial_method'] = 'P131 captured Quito/DMQ OR municipal polygon; subset of historical country snapshot, not exhaustive'
-    data['counts'] = {'total': len(unique), 'scientific': sum(bool(r['scope_roots']) for r in unique.values()), 'with_coordinates': sum(bool(r['coordinates']) for r in unique.values()), 'without_coordinates': sum(not r['coordinates'] for r in unique.values()), 'generic_candidates': sum(not r['scope_roots'] for r in unique.values())}
+    data['counts'] = {'total': len(unique), 'scientific': sum(bool(r['scope_roots']) for r in unique.values()), 'with_coordinates': sum(bool(r['coordinates']) for r in unique.values()), 'without_coordinates': sum(not r['coordinates'] for r in unique.values()), 'generic_candidates': sum(not r['scope_roots'] and len(r['types'])==1 and r['types'][0]['qid']=='Q33506' for r in unique.values())}
     from urllib.parse import quote
     data['wdqs_links'] = {kind:'https://query.wikidata.org/#'+quote((ROOT/f'queries/zona9/{kind}.rq').read_text(encoding='utf-8'),safe='') for kind in ['map','table']}
-    data['type_counts'] = []
+    counts,labels={},{}
+    for r in unique.values():
+        for t in {t['qid']:t for t in r['types']}.values():
+            counts[t['qid']]=counts.get(t['qid'],0)+1;labels[t['qid']]=t['label']
+    data['type_counts'] = [{'qid':qid,'label':labels[qid],'count':count} for qid,count in sorted(counts.items())]
     (ROOT/'public/data/zona9.json').write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding='utf-8')
     print(json.dumps({'import': master['report'], 'wikidata_subset': data['counts']}, ensure_ascii=False))
 

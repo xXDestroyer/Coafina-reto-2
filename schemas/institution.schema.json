@@ -18,7 +18,7 @@
     "claim_states": {"type":"object", "additionalProperties":{"type":"array","items":{"enum":["no_statement","value","somevalue","novalue","unknown"]}}},
     "review_status": {"const":"unreviewed"},
     "revision_id": {"type":["integer","null"]},
-    "country_membership": {"enum":["declared","territorial-query"]}
+    "country_membership": {"enum":["declared","territorial-query","search-unconfirmed"]}
   },
   "$defs": {
     "texts": {"type":"object","required":["es","en"],"properties":{"es":{"type":["string","null"]},"en":{"type":["string","null"]}}},

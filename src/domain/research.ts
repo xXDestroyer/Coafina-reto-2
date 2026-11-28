@@ -14,6 +14,10 @@ export interface Match {
   status:string; identity_confirmed:boolean;
 }
 export const reviewStates = {
+  'draft':'Borrador',
+  'pending-review':'Pendiente de revisión',
+  'uncertain':'Caso dudoso',
+  'edited-unchecked':'Edición realizada · comprobación pendiente',
   'automatic-candidate':'Candidato automático',
   'pending-investigation':'Pendiente de investigación',
   'needs-evidence':'Necesita evidencia',
@@ -58,7 +62,7 @@ export function validReview(p:ResearchProposal):boolean {
 export function validateProposal(p:unknown):ResearchProposal {
   const x=p as ResearchProposal;
   if (!x || typeof x.id!=='string' || !x.id || typeof x.institution_name!=='string' || !x.institution_name.trim() || !Object.hasOwn(reviewStates,x.status) || !Array.isArray(x.source_urls) || !x.source_urls.every(s=>typeof s==='string') || !Array.isArray(x.review_history) || typeof x.evidence!=='string' || typeof x.justification!=='string' || typeof x.reviewer!=='string' || (x.qid!==null && !/^Q[1-9]\d*$/.test(x.qid))) throw Error('Propuesta inválida: revisa identificador, QID, estado y campos de evidencia.');
-  if (['team-verified','ready-manual','edited-manual'].includes(x.status) && !validReview(x)) throw Error('No se admite una verificación sin decisión humana documentada, identidad, evidencia y fuente independiente comprobadas.');
+  if (['team-verified','ready-manual','edited-manual','edited-unchecked'].includes(x.status) && !validReview(x)) throw Error('No se admite una verificación o edición sin decisión humana documentada, identidad, evidencia y fuente independiente comprobadas.');
   if(x.photographs&&(!Array.isArray(x.photographs)||x.photographs.some(photo=>!['image/jpeg','image/png','image/webp'].includes(photo.mime)||!/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(photo.data_url)||photo.data_url.length>7_000_000||!['CC BY 4.0','CC BY-SA 4.0','CC0 1.0'].includes(photo.license)||!photo.author.trim())))throw Error('Fotografía local con formato, tamaño, licencia o autoría inválidos.');
   return x;
 }

@@ -15,7 +15,7 @@ def retry_delay(value,attempt,now=None):
             try:delay=max(delay,parsedate_to_datetime(value).timestamp()-(now or time.time()))
             except (ValueError,TypeError,OverflowError):pass
     return max(0,delay)
-def run(refresh=False,limit=1):
+def run(refresh=False,limit=1,query_dir=None,query_name='*.rq'):
     folder=ROOT/'data/research/wdqs-audit';folder.mkdir(parents=True,exist_ok=True)
     statefile=folder/'state.json';state=json.loads(statefile.read_text()) if statefile.exists() else {'next_allowed':0,'queries':{}}
     if time.time()<state['next_allowed']:print('Cooldown active; no request sent.');return state
@@ -24,7 +24,7 @@ def run(refresh=False,limit=1):
     except FileExistsError:raise RuntimeError('Another audit is active. Check the owner before removing a stale lock.')
     try:
         sent=0
-        for queryfile in sorted((ROOT/'queries/audit').glob('*.rq')):
+        for queryfile in sorted((query_dir or ROOT/'queries/audit').glob(query_name)):
             query=queryfile.read_text(encoding='utf-8');digest=hashlib.sha256(query.encode()).hexdigest();key=queryfile.name
             previous=state['queries'].get(key,{})
             if not refresh and previous.get('status')=='reproduced' and previous.get('query_sha256')==digest:continue
@@ -51,4 +51,4 @@ def run(refresh=False,limit=1):
     finally:
         statefile.write_text(json.dumps(state,indent=2),encoding='utf-8');lock.unlink()
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--refresh',action='store_true');p.add_argument('--limit',type=int,default=1);args=p.parse_args();print(json.dumps(run(args.refresh,max(1,args.limit)),indent=2))
+    p=argparse.ArgumentParser();p.add_argument('--refresh',action='store_true');p.add_argument('--limit',type=int,default=1);p.add_argument('--query-dir',type=Path);p.add_argument('--query-name',default='*.rq');args=p.parse_args();print(json.dumps(run(args.refresh,max(1,args.limit),args.query_dir,args.query_name),indent=2))

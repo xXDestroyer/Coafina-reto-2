@@ -3,10 +3,13 @@
   "event": "Hackatón CoAfina",
   "challenge": "Reto 02 · Mapa Vivo",
   "members": [
+    {"name":"Ariel","role":"Arquitectura, desarrollo e integración","contribution":"Aplicación y prototipo del asistente telefónico."},
+    {"name":"Cynthia","role":"Investigación documental","contribution":"Fuentes independientes y validación institucional; nuevas verificaciones pendientes."},
+    {"name":"Vicky","role":"Mantenimiento e inclusión lingüística","contribution":"Protocolo, pruebas de usuario y documentación comunitaria; resultados pendientes."},
     {
-      "name": "Jokabel Rojas",
-      "role": "Investigación y clasificación temática",
-      "contribution": "Matriz comparativa, candidatos y propuestas, consultas SPARQL de auditoría e interacción temática (commit 78f53ab)."
+      "name": "Jokabel",
+      "role": "Ingeniería de datos y auditoría de Wikidata",
+      "contribution": "Matriz comparativa, candidatos y propuestas, SPARQL, conciliación y estadísticas (commit 78f53ab); validación DMQ pendiente."
     }
   ],
   "repository": "https://github.com/xXDestroyer/Coafina-reto-2"

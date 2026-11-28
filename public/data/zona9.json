@@ -1905,13 +1905,69 @@
     "scientific": 0,
     "with_coordinates": 18,
     "without_coordinates": 2,
-    "generic_candidates": 20
+    "generic_candidates": 12
   },
   "wdqs_links": {
     "map": "https://query.wikidata.org/#%23defaultView%3AMap%0A%23%20Las%20coordenadas%20son%20opcionales%3B%20las%20filas%20sin%20ellas%20se%20consultan%20en%20table.rq.%0ASELECT%20DISTINCT%20%3Fitem%20%3FitemLabel%20%3Fcoord%20WHERE%20%7B%0A%20%20VALUES%20%3Froot%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%0A%20%20%3Fitem%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Froot%20.%0A%20%20VALUES%20%3Farea%20%7B%20wd%3AQ2466472%20wd%3AQ2900%20%7D%0A%20%20%7B%20%3Fitem%20wdt%3AP131%2A%20%3Farea%20%7D%20UNION%20%7B%20%3Fitem%20wdt%3AP276%2Fwdt%3AP131%2A%20%3Farea%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fcoord%20%7D%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%7D%0A%7D%0A",
     "table": "https://query.wikidata.org/#%23%20DMQ%20Q2466472%3B%20Quito%20urbano%20Q2900%20como%20alternativa%20territorial%20expl%C3%ADcita.%0A%23%20No%20requiere%20P17%3B%20no%20demuestra%20exhaustividad%20cuando%20falta%20toda%20relaci%C3%B3n%20territorial.%0A%23%20Coordenadas%20opcionales%3A%20esta%20tabla%20conserva%20instituciones%20sin%20ubicaci%C3%B3n.%0ASELECT%20DISTINCT%20%3Fitem%20%3FitemLabel%20%3FitemDescription%20%3Ftype%20%3FtypeLabel%20%3Fcoord%20WHERE%20%7B%0A%20%20VALUES%20%3Froot%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%0A%20%20%3Fitem%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Froot%20.%0A%20%20VALUES%20%3Farea%20%7B%20wd%3AQ2466472%20wd%3AQ2900%20%7D%0A%20%20%7B%20%3Fitem%20wdt%3AP131%2A%20%3Farea%20%7D%20UNION%20%7B%20%3Fitem%20wdt%3AP276%2Fwdt%3AP131%2A%20%3Farea%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP31%20%3Ftype%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fcoord%20%7D%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%7D%0A%7D%0A"
   },
-  "type_counts": [],
+  "type_counts": [
+    {
+      "qid": "Q1352795",
+      "label": "filmoteca",
+      "count": 1
+    },
+    {
+      "qid": "Q16560",
+      "label": "palacio",
+      "count": 1
+    },
+    {
+      "qid": "Q16970",
+      "label": "iglesia",
+      "count": 1
+    },
+    {
+      "qid": "Q207694",
+      "label": "museo de arte",
+      "count": 1
+    },
+    {
+      "qid": "Q2085381",
+      "label": "editorial",
+      "count": 1
+    },
+    {
+      "qid": "Q3329412",
+      "label": "museo arqueológico",
+      "count": 1
+    },
+    {
+      "qid": "Q33506",
+      "label": "museo",
+      "count": 18
+    },
+    {
+      "qid": "Q40357",
+      "label": "prisión",
+      "count": 1
+    },
+    {
+      "qid": "Q43229",
+      "label": "organización",
+      "count": 1
+    },
+    {
+      "qid": "Q44613",
+      "label": "monasterio",
+      "count": 1
+    },
+    {
+      "qid": "Q98116669",
+      "label": "complejo religioso",
+      "count": 1
+    }
+  ],
   "territorial_scope": "Q2466472",
   "territorial_method": "P131 captured Quito/DMQ OR municipal polygon; subset of historical country snapshot, not exhaustive"
 }

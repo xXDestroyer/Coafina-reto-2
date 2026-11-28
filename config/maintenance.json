@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "realCallsEnabled": false,
+  "recordingEnabled": false,
+  "reviewIntervalsMonths": {"hours":3,"prices":3,"phone":6,"languages":6,"address":12,"collections":12},
+  "introduction": "Soy el asistente de inteligencia artificial de Mapa Vivo, del equipo Eternal Horizon. Queremos confirmar información institucional pública. Puede terminar en cualquier momento. No grabamos esta demostración.",
+  "questions": [
+    {"field":"name","label":"Nombre oficial","question":"¿Cuál es el nombre oficial de la institución?"},
+    {"field":"operatingStatus","label":"Funcionamiento","question":"¿Cuál es su estado de funcionamiento actual?"},
+    {"field":"address","label":"Dirección","question":"¿Cuál es la dirección pública de atención?"},
+    {"field":"hours","label":"Horarios","question":"¿Qué horarios están vigentes?"},
+    {"field":"prices","label":"Tarifas","question":"¿Qué tarifas de entrada están vigentes?"},
+    {"field":"phone","label":"Teléfono institucional","question":"¿Cuál es el teléfono institucional público?"},
+    {"field":"website","label":"Sitio web","question":"¿Cuál es el sitio web institucional?"},
+    {"field":"collections","label":"Temáticas y colecciones","question":"¿Qué temáticas y colecciones ofrece?"},
+    {"field":"activities","label":"Actividades educativas","question":"¿Qué actividades educativas están disponibles?"},
+    {"field":"guidedVisits","label":"Visitas guiadas","question":"¿Ofrecen visitas guiadas y bajo qué condiciones?"},
+    {"field":"languages","label":"Lenguas de atención","question":"¿Qué lenguas se utilizan en atención, visitas, materiales y señalética? Indique cada servicio por separado."},
+    {"field":"accessibility","label":"Accesibilidad","question":"¿Qué servicios de accesibilidad física y de atención están confirmados?"},
+    {"field":"source","label":"Fuente pública","question":"¿En qué URL pública podemos contrastar estos datos?"}
+  ],
+  "closing": "Revise los datos entendidos antes de confirmar. Todo cambio queda pendiente de revisión humana. Gracias por colaborar."
+}

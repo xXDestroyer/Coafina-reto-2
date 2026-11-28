@@ -1,0 +1,8 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"Maintenance draft, local prototype",
+ "type":"object","required":["version","id","institutionId","mode","simulation","consent","authorized","confirmedSummary","source","facts","history"],
+ "properties":{"version":{"const":"1.0"},"id":{"type":"string","minLength":1},"institutionId":{"type":"string","minLength":1},"mode":{"enum":["simulation","institutional-form"]},"simulation":{"type":"boolean"},"consent":{"const":true},"authorized":{"const":true},"confirmedSummary":{"const":true},"source":{"type":"string","pattern":"^https?://"},"facts":{"type":"array","minItems":1,"items":{"type":"object","required":["field","previous","reported","at","source","status","observations","needsHumanReview"],"properties":{"status":{"const":"pending-human-review"},"needsHumanReview":{"const":true},"reported":{"type":"string","minLength":1}}}},"history":{"type":"array"}},
+ "allOf":[{"if":{"properties":{"simulation":{"const":true}}},"then":{"properties":{"mode":{"const":"simulation"},"institutionId":{"pattern":"^demo:"}}},"else":{"properties":{"mode":{"const":"institutional-form"},"institutionId":{"not":{"pattern":"^demo:"}}}}}],
+ "$comment":"Runtime additionally verifies source equality, ISO dates, unique fields and documented decisions. No real telephony is enabled by this contract."
+}

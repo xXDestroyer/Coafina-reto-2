@@ -5,7 +5,7 @@ export interface Filters { search:string;scope:string;type:string;info:string;th
 export const keyOf=(r:CatalogRecord):string=>r.qid||('id'in r?r.id:'');
 export const nameOf = (r: CatalogRecord): string => r.labels.es || r.labels.en || keyOf(r);
 export const isScientific = (r: CatalogRecord): boolean => r.scope_roots.length > 0;
-export const isGeneric = (r: CatalogRecord): boolean => Boolean(r.qid) && !isScientific(r) && r.types.some(t => t.qid === 'Q33506');
+export const isGeneric = (r: CatalogRecord): boolean => Boolean(r.qid) && !isScientific(r) && r.types.length===1 && r.types[0].qid==='Q33506';
 export const fold = (s: string): string => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es');
 export const missingFields = (r: CatalogRecord): string[] => [
   !r.coordinates.length && 'coordenadas', !r.countries.length && 'país declarado',

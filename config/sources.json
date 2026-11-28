@@ -1,4 +1,7 @@
 [
+  {"name":"Zona 9 · inventario de investigación","url":null,"note":"Mapa_Vivo_Zona_9_Quito.xlsx, aportado por el equipo: directorio 2019, inclusiones y QID candidatos; uso local, licencia pendiente."},
+  {"name":"Municipio de Quito · geometrías","url":"https://geoquito.quito.gob.ec/observatorio_habitat/Descargas.html","note":"Límite DMQ PUGS 2024 y parroquias rurales CONALI desde servicios municipales. Originales locales, permiso de redistribución pendiente."},
+  {"name":"eCH-0205 Linked Open Data · 1.0","url":null,"note":"eCH, 2018, autor principal Beat Estermann. Documento adjunto revisado; CC BY 4.0 indicado en página 2. Orientación sobre publicación, ontologías, mantenimiento y colaboración."},
   {
     "name": "Wikidata",
     "url": "https://www.wikidata.org/",

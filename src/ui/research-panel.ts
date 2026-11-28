@@ -18,6 +18,7 @@ const privateNotice='<div class="notice warning"><strong>Investigación local no
 export function mountResearch(container:HTMLElement,ctx:ResearchContext):void {
   const w=ctx.workspace;
   let proposals=mergeProposals(w?.proposals||[],ctx.countryCode);
+  const exportSelection=new Set<string>();
   let search='';let state='';let selectedSource=ctx.countryCode==='ec'?'science-selection':'jokabel-matrix';let selectedRecord='';
   function render(){
     if(ctx.section==='audit')renderAudit();
@@ -62,8 +63,14 @@ export function mountResearch(container:HTMLElement,ctx:ResearchContext):void {
     };
     container.querySelector<HTMLInputElement>('#proposal-search')!.onchange=e=>{search=(e.target as HTMLInputElement).value;renderProposals();};
     container.querySelector<HTMLSelectElement>('#proposal-state')!.onchange=e=>{state=(e.target as HTMLSelectElement).value;renderProposals();};
-    container.querySelector<HTMLButtonElement>('#export-proposals')!.onclick=()=>download(`mapa-vivo-propuestas-${ctx.countryCode}.json`,JSON.stringify({schema_version:'2.0',country_code:ctx.countryCode,exported_at:new Date().toISOString(),scope:'local-review; not uploaded',proposals},null,2));
-    container.querySelector<HTMLButtonElement>('#export-proposals-csv')!.onclick=()=>download(`mapa-vivo-propuestas-${ctx.countryCode}.csv`,proposalCSV(proposals),'text/csv;charset=utf-8');
+    const exporting=()=>exportSelection.size?proposals.filter(p=>exportSelection.has(p.id)):filtered;
+    container.querySelectorAll<HTMLElement>('.proposal-card').forEach((card,i)=>{card.insertAdjacentHTML('beforeend',`<label class="checkbox-label"><input data-export-proposal="${esc(filtered[i].id)}" type="checkbox" ${exportSelection.has(filtered[i].id)?'checked':''}>Seleccionar para exportación</label>`);});
+    container.querySelectorAll<HTMLInputElement>('[data-export-proposal]').forEach(input=>input.onchange=()=>{if(input.checked)exportSelection.add(input.dataset.exportProposal!);else exportSelection.delete(input.dataset.exportProposal!);});
+    container.querySelector('#export-proposals-csv')!.insertAdjacentHTML('afterend','<button class="secondary-button" id="export-proposals-markdown">Exportar Markdown</button>');
+    container.querySelector('#proposal-message')!.insertAdjacentHTML('beforebegin','<p class="source-note">La exportación utiliza las propuestas seleccionadas; sin selección, utiliza los resultados filtrados. No se envían a Wikidata.</p>');
+    container.querySelector<HTMLButtonElement>('#export-proposals')!.onclick=()=>download(`mapa-vivo-propuestas-${ctx.countryCode}.json`,JSON.stringify({schema_version:'2.0',country_code:ctx.countryCode,exported_at:new Date().toISOString(),scope:'local-review; not uploaded',proposals:exporting()},null,2));
+    container.querySelector<HTMLButtonElement>('#export-proposals-csv')!.onclick=()=>download(`mapa-vivo-propuestas-${ctx.countryCode}.csv`,proposalCSV(exporting()),'text/csv;charset=utf-8');
+    container.querySelector<HTMLButtonElement>('#export-proposals-markdown')!.onclick=()=>download(`mapa-vivo-propuestas-${ctx.countryCode}.md`,'# Propuestas · exportación local\n\n'+exporting().map(p=>`## ${p.id} · ${p.institution_name}\n\nQID: ${p.qid||'sin confirmar'}\nPropiedad: ${p.property}\nActual: ${JSON.stringify(p.current_value)}\nPropuesto: ${JSON.stringify(p.proposed_value)}\nEstado: ${reviewStates[p.status]}\nFuentes: ${p.source_urls.join('; ')}\nEvidencia: ${p.evidence}\nJustificación: ${p.justification}\nRevisión: ${p.reviewer||'pendiente'} · ${p.reviewed_at||'pendiente'}\n`).join('\n'),'text/markdown;charset=utf-8');
     container.querySelector<HTMLInputElement>('#import-proposals')!.onchange=async e=>{try{const file=(e.target as HTMLInputElement).files?.[0];if(!file)return;const imported=importProposals(await file.text(),file.name.toLowerCase().endsWith('.csv'));const existing=new Map(proposals.map(p=>[p.id,p]));for(const p of imported){const old=existing.get(p.id);if(old&&old.reviewed_at&&(!p.reviewed_at||p.reviewed_at<old.reviewed_at))throw Error('La importación intentaría reemplazar una revisión más reciente.');existing.set(p.id,p);}proposals=[...existing.values()];saveLocalProposals(proposals,ctx.countryCode);renderProposals();container.querySelector('#proposal-message')!.textContent=`${imported.length} propuestas importadas localmente. No se enviaron a un servidor.`;}catch(error){container.querySelector('#proposal-message')!.textContent=String(error);}};
     container.querySelectorAll<HTMLButtonElement>('[data-review]').forEach(b=>b.onclick=()=>review(proposals.find(p=>p.id===b.dataset.review)!));
   }
