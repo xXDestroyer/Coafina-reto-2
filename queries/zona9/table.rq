@@ -2,10 +2,14 @@
 # No requiere P17; no demuestra exhaustividad cuando falta toda relación territorial.
 # Coordenadas opcionales: esta tabla conserva instituciones sin ubicación.
 SELECT DISTINCT ?item ?itemLabel ?itemDescription ?type ?typeLabel ?coord WHERE {
+  # Materialize the smaller territorial candidate set before classification and OPTIONAL fields.
+  { SELECT DISTINCT ?item WHERE {
+      VALUES ?area { wd:Q2466472 wd:Q2900 }
+      { ?item wdt:P131+ ?area } UNION { ?item wdt:P276/wdt:P131* ?area }
+  } }
   VALUES ?root { wd:Q588140 wd:Q148319 }
   ?item wdt:P31/wdt:P279* ?root .
-  VALUES ?area { wd:Q2466472 wd:Q2900 }
-  { ?item wdt:P131* ?area } UNION { ?item wdt:P276/wdt:P131* ?area }
+
   OPTIONAL { ?item wdt:P31 ?type }
   OPTIONAL { ?item wdt:P625 ?coord }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }

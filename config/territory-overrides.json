@@ -1,0 +1,19 @@
+{
+  "version":"1.0",
+  "decisions":[{
+    "id":"EC154",
+    "inclusion":"provisional-included",
+    "disciplines":["CS06"],
+    "primaryDiscipline":"CS06",
+    "tags":["patrimonio-cultural","arte"],
+    "multidisciplinary":true,
+    "institutionalTypeProposed":"Centro cultural interdisciplinario",
+    "status":"preliminary-team-decision",
+    "evidence":"Decisión explícita del equipo: historia, patrimonio, memoria colectiva y arte; naturaleza institucional y cobertura sustantiva pendientes de validación documental.",
+    "source":"Directorio Nacional de Museos 2019, p. 194; decisión del equipo en esta etapa",
+    "reference":"config/territory-overrides.json#EC154",
+    "historicalNote":"El año 2002 registrado no se interpreta automáticamente como fundación o inauguración.",
+    "qid":null,
+    "coordinates":null
+  }]
+}

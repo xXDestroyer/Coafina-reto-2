@@ -105,6 +105,16 @@ def import_master(path, config=None):
             'sourceDate': config['sourceDate'], 'reviewState': 'pending-investigation',
             'provenance': {'file': path.name, 'sha256': digest, 'sheet': config['sheet'], 'row': index, 'page': v['page']},
             'original': original})
+    # Explicit team decisions are an overlay. Historical values are never rewritten.
+    decisions_path=ROOT/'config/territory-overrides.json'
+    decisions=json.loads(decisions_path.read_text(encoding='utf-8'))['decisions'] if decisions_path.exists() else []
+    for decision in decisions:
+        row=next((r for r in records if r['id']==decision['id']),None)
+        if row is not None:
+            row['educationalDecision']=decision
+            row['inclusion']=decision['inclusion']
+            row['disciplines']=decision['disciplines']
+            row['primaryDiscipline']=decision['primaryDiscipline']
     duplicates = [{'name': k, 'ids': v} for k, v in names.items() if len(v) > 1]
     candidate_groups={}
     for r in records:
@@ -126,7 +136,11 @@ def build(path):
         if original.exists() and original.read_bytes() != path.read_bytes():
             original = folder/(hashlib.sha256(path.read_bytes()).hexdigest()[:12]+'-'+path.name)
         shutil.copy2(path, original)
-    (folder/'master.json').write_text(json.dumps(master, ensure_ascii=False, indent=2, default=str), encoding='utf-8')
+    target=folder/'master.json'
+    if target.exists():
+        history=folder/'versions';history.mkdir(exist_ok=True)
+        (history/(hashlib.sha256(target.read_bytes()).hexdigest()+'-master.json')).write_bytes(target.read_bytes())
+    target.write_text(json.dumps(master, ensure_ascii=False, indent=2, default=str), encoding='utf-8')
     # Subset only CC0 snapshots. The official set is determined by captured roots, never Excel flags.
     config = json.loads((ROOT/'config/territory.json').read_text(encoding='utf-8'))
     boundarypath = folder/'boundary-exact.geojson' if (folder/'boundary-exact.geojson').exists() else folder/'boundary.geojson'

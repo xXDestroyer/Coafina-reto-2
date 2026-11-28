@@ -11,6 +11,6 @@
   "officialRoots": ["Q588140", "Q148319"],
   "archivedCountries": ["ec", "pe", "ve"],
   "boundarySource": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/limite_dmq_pugs_a_2024/FeatureServer/0",
-  "boundaryLicense": "unverified-local-only",
+  "boundaryLicense": "CC-BY-4.0",
   "territoryIdentitySource": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=eswiki&titles=Distrito%20metropolitano%20de%20Quito&format=json"
 }

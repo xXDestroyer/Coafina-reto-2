@@ -2,7 +2,7 @@
 name = "mapa-vivo-pipeline"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = ["pandas>=2.2,<3", "openpyxl>=3.1,<4", "rapidfuzz>=3.10,<4"]
+dependencies = ["pandas>=2.2,<3", "openpyxl>=3.1,<4", "rapidfuzz>=3.10,<4", "python-docx==1.2.0"]
 
 [build-system]
 requires = ["setuptools>=75"]

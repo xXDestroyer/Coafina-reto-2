@@ -1,7 +1,12 @@
 import {loadIntegration,opportunityRecords,type IntegratedCountry} from './repositories/integration';
+import {enrichResearchRecord,validateWordPreview,validateWordResearch,wordProposals,type WordResearch,type WordPreview} from './domain/word-research';
+import {researchDetail} from './ui/research-detail';
+import {localizeInterface,locale,copy,headlineForLocale} from './ui/i18n';
+import {createTerritoryMap} from './ui/territory-map';
+import {coordinateAssessment,inTerritory,parishName,parishKind,type ContextMode} from './domain/geography';
 import territory from '../config/territory.json';
 import {territorialCatalog,territorialView,zonaWorkspace,insideGeometry,type TerritorialMaster} from './domain/zona9';
-import {loadMaster,localResource,type Geography} from './repositories/zona9';
+import {loadMaster,loadBoundary,localResource,type Geography} from './repositories/zona9';
 import {zonaHome,zonaStats,zonaDetail,sourceComparison,mountZonaAudit,mountZonaDeliverables,zonaHeadline} from './ui/zona9';
 import {mountMaintenance,maintenanceDrafts} from './ui/maintenance';
 import {approvedOverlay,validateProtocol,type Protocol} from './domain/maintenance';
@@ -42,10 +47,17 @@ let territorialMaster:TerritorialMaster|null=null;
 let boundary:Geography|null=null;
 let parishes:Geography|null=null;
 let parishFilter='';
+let contextMode:ContextMode='clip';
+let territoryMap:ReturnType<typeof createTerritoryMap>|undefined;
 let languageFilter='';
 let languageResearch:LanguageResearch|null=null;
 let maintenanceProtocol:Protocol|null=null;
-function parishOf(r:CatalogRecord){const documented=territorialMaster?.records.find(m=>'zona9:'+m.id===keyOf(r))?.parish;if(documented)return documented;const c=r.coordinates[0];if(!c)return null;const feature=parishes?.features.find(f=>insideGeometry([c.longitude,c.latitude],f.geometry));return feature?String(feature.properties.dpa_despar||''):null;}
+let wordResearch:WordResearch|null=null;
+let wordPreview:WordPreview|null=null;
+const importWarnings:string[]=[];
+function showImportWarnings(){if(importWarnings.length)app.insertAdjacentHTML('beforeend',`<aside class="import-warning" role="alert">${importWarnings.map(esc).join(" · ")}</aside>`);}
+let cleanupMaintenance:(()=>void)|undefined;
+function parishOf(r:CatalogRecord){const documented=territorialMaster?.records.find(m=>'zona9:'+m.id===keyOf(r))?.parish;if(documented){const canonical=parishes?.features.find(f=>parishName(f).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()===documented.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase());return canonical?parishName(canonical):documented;}const c=r.coordinates[0];if(!c)return null;const feature=parishes?.features.find(f=>insideGeometry([c.longitude,c.latitude],f.geometry));return feature?parishName(feature):null;}
 const isZona=()=>activeCountry?.code===territory.id;
 const zonaQueries=import.meta.glob('../queries/zona9/*.rq',{query:'?raw',import:'default',eager:true}) as Record<string,string>;
 const app = document.querySelector<HTMLDivElement>('#app')!;
@@ -99,10 +111,11 @@ let sequence = 0;
 let filters:Filters = { search: '', scope: 'science', type: '', info: '' };
 
 function brand() { return `<span class="brand-symbol">${icon('globe')}</span><span>mapa<span class="brand-light">vivo</span></span>`; }
-function destroyMap() { map?.remove(); map = undefined; markers = undefined; }
+function destroyMap() { map?.remove(); map = undefined; markers = undefined;territoryMap=undefined; }
 function updateURL() {
   const p = new URLSearchParams();
   if (activeCountry) p.set('country', activeCountry.code);
+  if(locale()==='en')p.set('lang','en');
   if (section !== 'explore') p.set('section', section);
   if (tableView) p.set('view', 'table');
   for (const [key, value] of Object.entries(filters)) if (value && !(key === 'scope' && value === 'science')) p.set(key, value);
@@ -113,6 +126,7 @@ function updateURL() {
   if(thematic.multidisciplinary)p.set('multidisciplinary','1');
   if(opportunities)p.set('opportunities','1');
   if(parishFilter)p.set('parish',parishFilter);
+  if(contextMode!=='clip')p.set('context',contextMode);
   if(languageFilter)p.set('languageService',languageFilter);
   if (selected) p.set('institution', selected);
   p.set('layers',Object.entries(layers).filter(([,enabled])=>enabled).map(([key])=>key).join(','));
@@ -128,16 +142,18 @@ function refreshHomeData(){
   return;
 }
 function home() {
+  cleanupMaintenance?.();cleanupMaintenance=undefined;
   sequence++;cleanupHome?.();
   destroyMap();activeCountry=undefined;selected=null;initialBounds=null;areaOnly=false;mobileView='map';
-  history.replaceState(null,'',location.pathname);
+  history.replaceState(null,'',location.pathname+(locale()==='en'?'?lang=en':''));
   app.innerHTML=zonaHome(territorialMaster,allLoads.zona9?.dataset?.records||[],zonaWorkspace(territorialMaster,homeWorkspace,allLoads.zona9?.dataset?.records||[])?.proposals||[],brand(),boundary);
   document.querySelectorAll<HTMLButtonElement>('[data-z9-section]').forEach(b=>b.onclick=()=>{thematic=emptyTaxonomyFilters();filters={search:'',scope:'science',type:'',info:''};layers.inventory=true;opportunities=false;tableView=false;section=b.dataset.z9Section!;void openCountry(territory.id);});
   document.querySelectorAll<HTMLButtonElement>('[data-country]').forEach(b=>b.onclick=()=>{
     thematic=emptyTaxonomyFilters();filters={search:'',scope:'science',type:'',info:''};tableView=false;section='explore';void openCountry(b.dataset.country!);
   });
   document.querySelectorAll<HTMLButtonElement>('[data-home-section]').forEach(b=>b.onclick=()=>{section=b.dataset.homeSection!;void openCountry(territory.id);});
-  cleanupHome=animateHome(app.querySelector<HTMLElement>('.horizon-home')!,zonaHeadline);
+  localizeInterface(app,home);showImportWarnings();
+  cleanupHome=animateHome(app.querySelector<HTMLElement>('.horizon-home')!,headlineForLocale());
 }
 
 async function openCountry(code: string) {
@@ -151,6 +167,7 @@ async function openCountry(code: string) {
   const [load,workspace,extra,checks] = await Promise.all([allLoads[code] || loadCountry(country),loadResearch(code===territory.id?'ec':code),loadSupplemental(code),loadValidation(code)]);
   if (sequence !== token) return;
   allLoads[code] = load; activeLoad = load; research=code===territory.id?zonaWorkspace(territorialMaster,workspace,load.dataset?.records||[]):workspace;supplemental=extra;validation=checks;if(code==='ec')homeWorkspace=workspace;
+  if(code===territory.id&&research)research={...research,proposals:[...research.proposals,...wordProposals(wordResearch,territorialMaster,load.dataset?.records||[])]};
   if(code===territory.id&&!territorialMaster&&filters.scope==='science')filters.scope='all';
   integrated=(await loadIntegration())[code===territory.id?'ec':code];
   if(code===territory.id&&integrated){const ids=new Set([...(load.dataset?.records.map(r=>r.qid)||[]),...(territorialMaster?.records.flatMap(r=>r.qidCandidate?[r.qidCandidate]:[])||[])]);const externalIds=new Set(territorialMaster?.records.map(r=>r.id));integrated={...integrated,matrix:integrated.matrix.filter(r=>!!r.qid&&ids.has(r.qid)||externalIds.has(String(r.original['ID fuente externa']))),omissions:integrated.omissions.filter(r=>externalIds.has(r.id)),outside:integrated.outside.filter(r=>ids.has(r.qid))};layers.inventory=true;}
@@ -163,6 +180,7 @@ const sections = [
   ['explore','map','Explorar'], ['audit','audit','Investigar'], ['maintenance','community','Actualizar'], ['proposals','proposals','Propuestas de mejora'], ['community','community','Participación ciudadana'], ['review','audit','Revisión local'], ['method','book','CoAfina 2026 — Reto 02'],
 ];
 function renderShell() {
+  cleanupMaintenance?.();cleanupMaintenance=undefined;
   destroyMap();
   const c = activeCountry!;
   app.innerHTML = `<div class="workspace"><header class="app-header"><button class="brand brand-button" id="home" aria-label="Volver a selección de país">${brand()}</button><span class="header-divider"></span><span class="team-wordmark workspace-team">${esc(teamConfig.name)}</span><label class="country-switch">${icon('globe')}<span class="sr-only">Seleccionar país</span><select id="country-switch">${countries.map(x => `<option value="${x.code}" ${x.code === c.code ? 'selected' : ''}>${x.name}</option>`).join('')}</select></label><button class="workspace-home" id="workspace-home" aria-label="Home, volver al inicio">Home</button></header>
@@ -172,6 +190,7 @@ function renderShell() {
   document.querySelector<HTMLSelectElement>('#country-switch')!.onchange = e => {selected = null; thematic=emptyTaxonomyFilters(); filters = {search:'',scope:'science',type:'',info:''};initialBounds=null;areaOnly=false; void openCountry((e.target as HTMLSelectElement).value);};
   document.querySelectorAll<HTMLButtonElement>('[data-section]').forEach(b => b.onclick = () => { section = b.dataset.section!; renderShell(); });
   if (section === 'explore') renderExplorer(); else renderSection();
+  localizeInterface(app,renderShell);showImportWarnings();
   updateURL();
 }
 
@@ -189,7 +208,7 @@ function renderExplorer() {
   document.querySelector('#main')!.innerHTML = `<div class="explorer ${tableView ? 'is-table' : ''}">
     <aside class="results-panel" aria-label="Búsqueda e instituciones"><div class="panel-heading"><div class="eyebrow">EXPLORAR ${esc(activeCountry!.name.toUpperCase())}</div><h1>Espacios para descubrir</h1><p class="muted">Museos, ciencia y nuevas perspectivas.</p></div>
     <label class="search-box">${icon('search')}<span class="sr-only">Buscar por nombre o QID</span><input id="search" type="search" placeholder="Busca una institución o QID" value="${esc(filters.search)}" autocomplete="off"></label>
-    <div class="filters"><label>Alcance<select id="scope"><option value="science">Ciencia Wikidata + selección externa</option><option value="official">Alcance oficial del reto</option><option value="all">Todo el inventario de museos</option><option value="research">Otros museos para investigar</option></select></label><label>Clasificación<select id="type"><option value="">Todas las clasificaciones</option>${[...types.entries()].sort((a,b) => a[1].localeCompare(b[1],'es')).map(([id,label]) => `<option value="${id}">${esc(label)}</option>`).join('')}</select></label><label>Disponibilidad de información<select id="info"><option value="">Todos los registros</option><option value="no-coordinates">Sin coordenadas</option><option value="no-description">Sin descripción en español</option><option value="no-address">Sin dirección</option><option value="no-country">Sin país declarado</option><option value="generic">Clasificación genérica, por revisar</option></select></label></div>
+    <div class="filters"><label>Alcance<select id="scope"><option value="science">Ciencia Wikidata + selección externa</option><option value="official">Alcance oficial del reto</option><option value="all">Todo el inventario de museos</option><option value="research">Otros museos para investigar</option></select></label><label>Clasificación<select id="type"><option value="">Todas las clasificaciones</option>${[...types.entries()].sort((a,b) => a[1].localeCompare(b[1],'es')).map(([id,label]) => `<option value="${id}">${esc(label)}</option>`).join('')}</select></label><label>Disponibilidad de información<select id="info"><option value="">Todos los registros</option><option value="no-coordinates">Sin coordenadas</option><option value="no-description">Sin descripción en español</option><option value="no-address">Sin dirección</option><option value="no-country">Sin país declarado</option><option value="generic">Clasificación genérica, por revisar</option>${isZona()?'<option value="territorial-discrepancy">Discrepancia territorial · revisar coordenadas</option>':''}</select></label></div>
     <div class="results-heading"><span id="result-count" role="status" aria-live="polite"></span><button id="reset" class="text-button">Limpiar filtros</button></div><div id="results-list" class="results-list"></div>
     <div class="data-credit">${icon('globe')}<span>${d ? `Wikidata · CC0<br>Captura: ${esc(date(d.generated_at))} (Quito)` : 'Sin captura válida disponible'}</span></div></aside>
     <section class="explorer-canvas" aria-label="Mapa y tabla de instituciones"><div class="canvas-toolbar"><div class="view-switch" role="group" aria-label="Vista de resultados"><button id="map-view" class="${!tableView ? 'selected' : ''}">${icon('map')} Mapa</button><button id="table-view" class="${tableView ? 'selected' : ''}">${icon('table')} Tabla</button></div><button class="secondary-button" id="export">Descargar CSV</button></div>
@@ -212,7 +231,7 @@ function renderExplorer() {
     map?.invalidateSize();
   };
   if (mobileView === 'list') { document.querySelector('.explorer')!.classList.add('show-list'); document.querySelector('#mobile-toggle')!.textContent = 'Ver mapa / tabla'; }
-  initMap(); enhanceExplorer(); updateResults(true);
+  initMap(); enhanceExplorer();territoryMap?.mountControls(); updateResults(true);
   if (selected && allRecords().some(r => keyOf(r) === selected)) openDetail(selected, false);
 }
 
@@ -242,7 +261,7 @@ function bindTaxonomyControls(){
 }
 function updateTaxonomyLegend(records:CatalogRecord[]){
   const el=document.querySelector('#taxonomy-legend');if(!el)return;
-  const wasClosed=el.querySelector('details')?.open===false||!el.children.length&&matchMedia('(max-width:760px)').matches;
+  const wasClosed=el.querySelector('details')?.open===false||!el.children.length&&(isZona()||matchMedia('(max-width:760px)').matches);
   el.innerHTML=taxonomyLegend(thematic,records);
   if(wasClosed)el.querySelector('details')!.open=false;
   el.querySelectorAll<HTMLButtonElement>('[data-taxonomy-legend]').forEach(b=>b.onclick=()=>{const id=b.dataset.taxonomyLegend!;thematic.selected=thematic.selected.includes(id)?thematic.selected.filter(x=>x!==id):[...thematic.selected,id];broadenEducationalScope();syncTaxonomyControls();updateResults();});
@@ -269,8 +288,8 @@ function enhanceExplorer(){
     const scope=document.querySelector<HTMLSelectElement>('#scope')!;
     scope.options[0].textContent='Alcance educativo ampliado · provisional';scope.options[2].textContent='Inventario territorial · todas las fuentes';
     document.querySelector('.data-credit span')!.textContent=`DMQ · Wikidata CC0. Captura: ${activeLoad?.dataset?date(activeLoad.dataset.generated_at):'no disponible'}. Directorio 2019 local: ${territorialMaster?.records.length??'—'} filas históricas; identidad y vigencia pendientes.`;
-    const names=[...new Set(parishes?.features.map(f=>String(f.properties.dpa_despar||f.properties.DPA_DESPAR||f.properties.NOMBRE||f.properties.nombre||'')).filter(Boolean)||[])].sort();
-    document.querySelector('.filters')!.insertAdjacentHTML('beforeend',`<label>Parroquia documentada<select id="z9-parish"><option value="">Todas · urbanas y rurales</option><option value="pending">Sin parroquia documentada</option>${names.map(n=>`<option value="${esc(n)}">${esc(n)} · rural</option>`).join('')}</select></label><label>Servicios lingüísticos confirmados<select id="z9-language"><option value="">Todos · sin inferir servicios</option><option value="pending">Pendiente de investigación</option></select></label><p class="source-note">La fuente disponible aporta geometrías rurales; las parroquias urbanas aún necesitan una capa fiable. No se asignan por el nombre del museo.</p>`);
+    const names=[...new Set(parishes?.features.map(parishName).filter(Boolean)||[])].sort();
+    document.querySelector('.filters')!.insertAdjacentHTML('beforeend',`<label>Parroquia documentada<select id="z9-parish"><option value="">Todas · urbanas y rurales</option><option value="pending">Sin parroquia documentada</option>${names.map(n=>`<option value="${esc(n)}">${esc(n)} · ${parishKind(parishes!.features.find(f=>parishName(f)===n)!)}</option>`).join('')}</select></label><label>Servicios lingüísticos confirmados<select id="z9-language"><option value="">Todos · sin inferir servicios</option><option value="pending">Pendiente de investigación</option></select></label><p class="source-note">Límites urbanos y rurales de referencia municipal; clasificación por códigos DPA. No se asignan parroquias por el nombre del museo.</p>`);
     for(const [id,value,set] of [['z9-parish',parishFilter,(v:string)=>parishFilter=v],['z9-language',languageFilter,(v:string)=>languageFilter=v]] as const){const select=document.getElementById(id) as HTMLSelectElement;select.value=value;select.onchange=()=>{set(select.value);updateResults();};}
     const languageSelect=document.querySelector<HTMLSelectElement>('#z9-language')!;languageSelect.insertAdjacentHTML('beforeend',[...new Set(languageResearch?.services.filter(s=>s.status==='confirmed').map(s=>s.language)||[])].map(language=>`<option value="${esc(language)}">${esc(language)} · servicio confirmado</option>`).join(''));languageSelect.value=languageFilter;
   }
@@ -293,7 +312,7 @@ function enhanceExplorer(){
   document.querySelector('.explorer')!.classList.toggle('panel-collapsed',panelCollapsed);
   document.querySelectorAll<HTMLInputElement>('[data-layer]').forEach(el=>el.onchange=()=>{layers[el.dataset.layer as keyof typeof layers]=el.checked;if(filters.scope!=='official'&&['generic','inventory'].includes(el.dataset.layer!)){filters.scope='all';document.querySelector<HTMLSelectElement>('#scope')!.value='all';}updateResults();});
   const message=(text:string)=>{const n=document.querySelector<HTMLElement>('#map-tool-message')!;n.hidden=false;n.textContent=text;};
-  document.querySelector<HTMLButtonElement>('#country-frame')!.onclick=()=>{initialBounds=null;map?.setView(activeCountry!.center as [number,number],activeCountry!.zoom,{animate:!reducedMotion()});};
+  document.querySelector<HTMLButtonElement>('#country-frame')!.onclick=()=>{if(territoryMap){territoryMap.recenter();return;}initialBounds=null;map?.setView(activeCountry!.center as [number,number],activeCountry!.zoom,{animate:!reducedMotion()});};
   document.querySelector<HTMLButtonElement>('#toggle-panel')!.onclick=e=>{panelCollapsed=!panelCollapsed;document.querySelector('.explorer')!.classList.toggle('panel-collapsed',panelCollapsed);(e.currentTarget as HTMLElement).setAttribute('aria-expanded',String(!panelCollapsed));setTimeout(()=>map?.invalidateSize(),200);};
   document.querySelector<HTMLButtonElement>('#fullscreen')!.onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.querySelector('.explorer')!.requestFullscreen();setTimeout(()=>map?.invalidateSize(),100);}catch{message('Este navegador no habilitó la pantalla completa.');}};
   document.querySelector<HTMLInputElement>('#search-area')!.onchange=e=>{areaOnly=(e.target as HTMLInputElement).checked;updateResults();};
@@ -306,14 +325,14 @@ function initMap() {
   map = L.map('map', {zoomControl:false}).setView(country.center as [number,number], country.zoom);
   L.control.zoom({position:'bottomright'}).addTo(map);
   L.control.scale({imperial:false,position:'bottomleft'}).addTo(map);
-  L.tileLayer(scopeConfig.tileUrl, {attribution:scopeConfig.tileAttribution, maxZoom:19}).on('tileerror', () => {
+  L.tileLayer(scopeConfig.tileUrl, {attribution:scopeConfig.tileAttribution, maxZoom:19,noWrap:isZona()}).on('tileerror', () => {
     const node = document.querySelector<HTMLElement>('#tile-error'); if (node) node.hidden = false;
   }).addTo(map);
-  if(isZona()&&boundary){const outline=L.geoJSON(boundary as any,{style:{color:'#9E2A2B',weight:2,fillOpacity:.025},interactive:false}).addTo(map);outline.bindTooltip('Límite DMQ · Municipio de Quito · PUGS 2024');if(!initialBounds){const bounds=outline.getBounds();initialBounds=[[bounds.getSouth(),bounds.getWest()],[bounds.getNorth(),bounds.getEast()]];}}
+  if(isZona()&&boundary){territoryMap=createTerritoryMap(map,boundary,parishes,{mode:contextMode,getParish:()=>parishFilter,selectParish:name=>{parishFilter=name;const input=document.querySelector<HTMLSelectElement>('#z9-parish');if(input)input.value=name;updateResults();},changeMode:mode=>{contextMode=mode;updateResults();},parishCount:name=>allRecords().filter(r=>parishOf(r)===name).length});if(isZona()){const bounds=territoryMap.bounds;initialBounds=[[bounds.getSouth(),bounds.getWest()],[bounds.getNorth(),bounds.getEast()]];}}
   if(isZona()&&boundary)map.attributionControl.addAttribution(`<a href="${territory.boundarySource}" target="_blank" rel="noopener noreferrer">Límite DMQ · Municipio de Quito · PUGS 2024</a>`);
   markers = L.markerClusterGroup({showCoverageOnHover:false,spiderfyOnMaxZoom:true,zoomToBoundsOnClick:true,maxClusterRadius:45,animate:!reducedMotion(),iconCreateFunction:cluster=>L.divIcon({html:`<span>${cluster.getChildCount()}</span>`,className:'science-cluster',iconSize:[44,44]})}).addTo(map);
   map.on('moveend',()=>{if(areaOnly&&!selecting&&!tableView)updateResults();});
-  if(initialBounds)map.fitBounds(initialBounds,{animate:false});
+  if(initialBounds)map.fitBounds(initialBounds,{animate:false,padding:isZona()?[20,20]:[0,0]});
 }
 
 function setView(table: boolean) {
@@ -328,7 +347,7 @@ function setView(table: boolean) {
 }
 
 function allRecords():CatalogRecord[] {
-  if(isZona())return [...(activeLoad?.dataset?.records||[]),...(territorialMaster?territorialCatalog(territorialMaster):[])];
+  if(isZona())return [...(activeLoad?.dataset?.records||[]),...(territorialMaster?territorialCatalog(territorialMaster).map(r=>enrichResearchRecord(r,wordResearch)):[])];
   const records:CatalogRecord[]=[...(activeLoad?.dataset?.records||[])];
   const decisions=mergeProposals(research?.proposals||[],activeCountry?.code).filter(isVerified);
   const external=externalCatalog(research);
@@ -348,6 +367,7 @@ function filtered():CatalogRecord[] {
   else if(opportunities&&integrated)records=records.filter(r=>integrated!.matrix.some(m=>m.qid===r.qid&&Boolean(r.qid)||m.id===keyOf(r)||!m.qid&&keyOf(r).endsWith(':'+String(m.original['ID fuente externa']))));
   if(isZona()&&parishFilter)records=records.filter(r=>{const parish=parishOf(r);return parishFilter==='pending'?!parish:parish===parishFilter;});
   if(isZona()&&languageFilter)records=records.filter(r=>{const services=confirmedServices(languageResearch,keyOf(r).replace('zona9:',''));return languageFilter==='pending'?!services.length:services.some(s=>s.language===languageFilter);});
+  if(isZona()&&filters.info==='territorial-discrepancy')records=records.filter(r=>['outside','mixed'].includes(coordinateAssessment(r,boundary)));
   records=records.filter(r=>matchesTaxonomy(r,thematic));
   records=[...new Map(records.map(r=>[keyOf(r),r])).values()];
   if(filters.review==='verified')records=records.filter(r=>verified.has(r.qid));
@@ -363,12 +383,13 @@ function updateResults(fit = false) {
   const data = activeLoad?.dataset;
   const count = document.querySelector('#result-count')!;
   count.textContent = data ? (records.some(r=>!r.qid)?`${records.length} registros · ${records.filter(r=>r.qid).length} QID`:`${records.length} ${records.length === 1 ? 'institución' : 'instituciones'}`) : 'Datos no disponibles';
-  document.querySelector('#results-list')!.innerHTML = records.length ? records.map(r => `<button class="institution-card ${selected === keyOf(r) ? 'active' : ''}" data-qid="${esc(keyOf(r))}"><span class="institution-icon taxonomy-institution-icon" style="--category:${markerIdentity(r).color}">${taxonomyIcon(markerIdentity(r).icon)}</span><span class="institution-card-content"><strong>${esc(nameOf(r))}</strong><span class="institution-type">${esc(r.types.map(t => t.label).join(' · ') || ('external_theme' in r ? r.external_theme+' · selección externa pendiente' : 'Sin clasificación'))}</span>${classificationBadges(r)}<span class="institution-location">${esc(r.territories.map(t => t.label).join(' · ') || ('external_city'in r?r.external_city:'Entidad territorial no indicada'))}</span><span class="record-status ${r.coordinates.length ? 'located' : 'missing'}">${r.coordinates.length ? 'Con ubicación' : 'Sin coordenadas · visible en tabla'}</span></span></button>`).join('') : `<div class="empty-state">${icon('search')}<h2>${data ? 'Sin resultados para estos filtros' : 'Aún no hay una captura disponible'}</h2><p>${data ? 'Prueba con otro nombre o amplía el alcance. Los registros sin coordenadas permanecen en el listado.' : 'Consulta el aviso de extracción. Esto no significa que no existan instituciones.'}</p></div>`;
+  document.querySelector('#results-list')!.innerHTML = records.length ? records.map(r => `<button class="institution-card ${selected === keyOf(r) ? 'active' : ''}" data-qid="${esc(keyOf(r))}"><span class="institution-icon taxonomy-institution-icon" style="--category:${markerIdentity(r).color}">${taxonomyIcon(markerIdentity(r).icon)}</span><span class="institution-card-content"><strong>${esc(nameOf(r))}</strong><span class="institution-type">${esc(r.types.map(t => t.label).join(' · ') || ('external_theme' in r ? r.external_theme+' · selección externa pendiente' : 'Sin clasificación'))}</span>${classificationBadges(r)}<span class="institution-location">${esc(r.territories.map(t => t.label).join(' · ') || ('external_city'in r?r.external_city:'Entidad territorial no indicada'))}</span><span class="record-status ${r.coordinates.length ? 'located' : 'missing'}">${r.coordinates.length ? (isZona()&&['outside','mixed'].includes(coordinateAssessment(r,boundary))?'⚠ Discrepancia territorial':'Con ubicación') : 'Sin coordenadas · visible en tabla'}</span></span></button>`).join('') : `<div class="empty-state">${icon('search')}<h2>${data ? 'Sin resultados para estos filtros' : 'Aún no hay una captura disponible'}</h2><p>${data ? 'Prueba con otro nombre o amplía el alcance. Los registros sin coordenadas permanecen en el listado.' : 'Consulta el aviso de extracción. Esto no significa que no existan instituciones.'}</p></div>`;
   document.querySelector('#table-container')!.innerHTML = `<div class="table-intro"><h2>El inventario, sin puntos ciegos</h2><p>Esta tabla conserva también las instituciones sin coordenadas. Los tipos científicos se distinguen del inventario de investigación.</p><p class="table-result-count"><strong>${records.length}</strong> registros · ${records.filter(r=>r.coordinates.length).length} con ubicación · ${records.filter(r=>!r.coordinates.length).length} sin coordenadas.</p></div><table><caption class="sr-only">Instituciones filtradas de ${esc(activeCountry!.name)}</caption><thead><tr><th scope="col">Institución</th><th scope="col">Clasificación</th><th scope="col">Ubicación</th><th scope="col">Coordenadas</th><th scope="col">Wikidata</th></tr></thead><tbody>${records.map(r => `<tr><td><button class="table-name" data-qid="${esc(keyOf(r))}">${esc(nameOf(r))}</button><span class="table-subtitle">${!r.qid?'Selección externa · sin QID confirmado':isScientific(r)?'Alcance técnico científico':'Para investigar'}</span></td><td>${esc(r.types.map(t => t.label).join('; '))}${classificationBadges(r)}</td><td>${esc(r.territories.map(t => t.label).join('; ') || 'No indicada')}</td><td>${r.coordinates.length ? r.coordinates.map(c => `${c.latitude.toFixed(5)}, ${c.longitude.toFixed(5)}`).join('<br>') : '<span class="record-status missing">Sin coordenadas</span>'}</td><td>${r.qid?`<a href="https://www.wikidata.org/wiki/${r.qid}" target="_blank" rel="noopener noreferrer">${r.qid}</a>`:'Sin QID confirmado'}</td></tr>`).join('')}</tbody></table>${!records.length ? '<p class="table-empty">No hay filas disponibles para la selección actual.</p>' : ''}`;
   document.querySelectorAll<HTMLButtonElement>('[data-qid]').forEach(b => b.onclick = () => openDetail(b.dataset.qid!));
   markers?.clearLayers();markerIndex.clear();
   const points: L.LatLngExpression[] = [];
   for (const {record,coord} of mapLocations(records)) {
+    if(isZona()&&boundary&&contextMode!=='full'&&!inTerritory([coord.longitude,coord.latitude],boundary))continue;
     const point: L.LatLngExpression = [coord.latitude, coord.longitude]; points.push(point);
     const marker = L.marker(point, {title:nameOf(record), alt:nameOf(record), keyboard:true, icon:L.divIcon({className:`museum-marker taxonomy-marker ${opportunities?'opportunity-marker':''} ${selected===keyOf(record)?'selected-marker':''}`, html:markerHTML(record), iconSize:[36,42],iconAnchor:[18,40]})})
       .on('click', () => openDetail(keyOf(record))).bindTooltip(esc(nameOf(record)),{direction:'top',offset:[0,-35]}).addTo(markers!);
@@ -378,9 +399,10 @@ function updateResults(fit = false) {
   }
   if (fit && points.length>1 && !tableView && !initialBounds) map?.fitBounds(L.latLngBounds(points), {padding:[45,45],maxZoom:11});
   const withCoords = records.filter(r => r.coordinates.length).length;
-  document.querySelector('#map-summary')!.innerHTML = `${icon('pin')}<span>${data ? `<strong>${withCoords}</strong> con ubicación <span class="summary-divider">/</span> <strong>${records.length - withCoords}</strong> sin coordenadas` : 'Sin captura válida'}<small>${points.length} marcadores (uno por registro con ubicación) · ${records.filter(r=>r.qid).length} QID · ${records.filter(r=>!r.qid).length} externos sin conciliar. ${areaOnly&&!tableView?'Área visible activa; la tabla general conserva los registros sin ubicación.':'Fuentes y estados diferenciados.'}</small></span>`;
+  document.querySelector('#map-summary')!.innerHTML = `${icon('pin')}<span>${data ? `<strong>${withCoords}</strong> con ubicación <span class="summary-divider">/</span> <strong>${records.length - withCoords}</strong> sin coordenadas` : 'Sin captura válida'}<small>${points.length} marcadores visibles (uno por registro representado) · ${records.filter(r=>r.qid).length} QID · ${records.filter(r=>!r.qid).length} externos sin conciliar. ${areaOnly&&!tableView?'Área visible activa; la tabla general conserva los registros sin ubicación.':'Fuentes y estados diferenciados.'} ${isZona()?records.filter(r=>['outside','mixed'].includes(coordinateAssessment(r,boundary))).length+' registros con coordenadas exteriores o mixtas; conservados para revisión.':''}</small></span>`;
   if (selected && !records.some(r => keyOf(r) === selected)) { selected = null; document.querySelector<HTMLElement>('#detail')!.hidden = true; }
   updateTaxonomyLegend(records);
+  territoryMap?.syncSelection();
   updateURL();
 }
 
@@ -389,18 +411,20 @@ function openDetail(qid: string, focus = true) {
   if (!r) return;
   if (focus) detailTrigger = document.activeElement instanceof HTMLElement ? document.activeElement : null;
   selected=qid;
+  if(matchMedia('(max-width:760px)').matches){mobileView='map';document.querySelector('.explorer')?.classList.remove('show-list');const toggle=document.querySelector('#mobile-toggle');if(toggle)toggle.textContent=copy('Ver listado','Show list');map?.invalidateSize();}
   const node=document.querySelector<HTMLElement>('#detail')!;node.hidden=false;
   const saved=favorites();
-  node.innerHTML=detailHTML(r,(!r.qid&&research?research.generated_at:activeLoad!.dataset!.generated_at),mergeProposals(research?.proposals||[],activeCountry?.code),saved.has(qid));
-  node.querySelector('.detail-content')?.insertAdjacentHTML('beforeend',comparisonHTML(integrated,qid));
-  if(isZona())node.querySelector('.detail-content')?.insertAdjacentHTML('beforeend',sourceComparison(territorialMaster,r));
-  if(isZona()){node.querySelector('.detail-content')?.insertAdjacentHTML('beforeend',zonaDetail(territorialMaster,r));const facts=approvedOverlay(maintenanceDrafts())[keyOf(r).replace('zona9:','')];if(facts)node.querySelector('.detail-content')?.insertAdjacentHTML('beforeend',`<section class="z9-box"><h3>Actualización institucional · capa local revisada</h3>${Object.entries(facts).map(([field,value])=>`<p><strong>${esc(field)}</strong>: ${esc(value.reported)}<br>${esc(value.at)} · ${esc(value.source)}</p>`).join('')}<p>Originales conservados. No modifica Wikidata.</p></section>`);}
-  if(isZona()){const services=confirmedServices(languageResearch,keyOf(r).replace('zona9:',''));if(services.length)node.querySelector('.detail-content')?.insertAdjacentHTML('beforeend',`<section class="z9-box"><h3>Servicios lingüísticos documentados</h3>${services.map(s=>`<p>${esc(s.service)} · ${esc(s.language)} · ${esc(s.consultedAt)}<br>${esc(s.source)} · revisión: ${esc(s.reviewer)}</p>`).join('')}</section>`);const parish=parishOf(r);if(parish)node.querySelector('.detail-content')?.insertAdjacentHTML('beforeend',`<p class="source-note">Parroquia: ${esc(parish)}. Asignación por campo documentado o cruce de la coordenada capturada con la capa rural municipal; no confirma exactitud del punto.</p>`);}
+  node.innerHTML=isZona()?researchDetail(r,territorialMaster,wordResearch,activeLoad!.dataset!.generated_at,mergeProposals(research?.proposals||[],activeCountry?.code),saved.has(qid)):detailHTML(r,(!r.qid&&research?research.generated_at:activeLoad!.dataset!.generated_at),mergeProposals(research?.proposals||[],activeCountry?.code),saved.has(qid));
+  if(isZona())node.querySelector('.detail-content')?.insertAdjacentHTML('beforeend',`<details class="research-drawer"><summary>${copy('Investigar y comparar fuentes','Research and compare sources')}</summary>${comparisonHTML(integrated,qid)}${sourceComparison(territorialMaster,r)}${zonaDetail(territorialMaster,r)}</details>`);
+  else node.querySelector('.detail-content')?.insertAdjacentHTML('beforeend',comparisonHTML(integrated,qid));
+  if(isZona()&&['outside','mixed'].includes(coordinateAssessment(r,boundary)))node.querySelector('.detail-content')?.insertAdjacentHTML('afterbegin','<p class="notice warning"><strong>Discrepancia territorial.</strong> La coordenada capturada queda fuera del límite DMQ utilizado. No se ha decidido si es un error de ubicación o una institución fuera del alcance; revise dirección y fuente. El registro se conserva.</p>');
+  if(isZona()){const facts=approvedOverlay(maintenanceDrafts())[keyOf(r).replace('zona9:','')];if(facts)node.querySelector('.detail-content')?.insertAdjacentHTML('beforeend',`<section class="z9-box"><h3>Actualización institucional · capa local revisada</h3>${Object.entries(facts).map(([field,value])=>`<p><strong>${esc(field)}</strong>: ${esc(value.reported)}<br>${esc(value.at)} · ${esc(value.source)}</p>`).join('')}<p>Originales conservados. No modifica Wikidata.</p></section>`);}
+  if(isZona()){const services=confirmedServices(languageResearch,keyOf(r).replace('zona9:',''));if(services.length)node.querySelector('.detail-content')?.insertAdjacentHTML('beforeend',`<section class="z9-box"><h3>Servicios lingüísticos documentados</h3>${services.map(s=>`<p>${esc(s.service)} · ${esc(s.language)} · ${esc(s.consultedAt)}<br>${esc(s.source)} · revisión: ${esc(s.reviewer)}</p>`).join('')}</section>`);const parish=parishOf(r);if(parish)node.querySelector('.detail-content')?.insertAdjacentHTML('beforeend',`<p class="source-note">Parroquia: ${esc(parish)}. Asignación por campo documentado o cruce de la coordenada capturada con la capa parroquial municipal; no confirma exactitud del punto.</p>`);}
   document.querySelector<HTMLButtonElement>('#favorite-detail')!.onclick=()=>{try{if(saved.has(qid))saved.delete(qid);else saved.add(qid);localStorage.setItem('mapa-vivo-favorites',JSON.stringify([...saved]));openDetail(qid,false);}catch{document.querySelector('#detail-message')!.textContent='No se pudo guardar el favorito en este navegador.';}};
   document.querySelector<HTMLButtonElement>('#share-detail')!.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);document.querySelector('#detail-message')!.textContent='Enlace copiado con institución y filtros.';}catch{document.querySelector('#detail-message')!.textContent=location.href;}};
   document.querySelector<HTMLButtonElement>('#correct-detail')!.onclick=()=>{contributionTarget=r.qid;contributionName=nameOf(r);section='community';renderShell();};
   document.querySelector<HTMLButtonElement>('#locate-detail')?.addEventListener('click',()=>{setView(false);revealMarker(qid);});
-  if(r.images.length){void commonsPhoto(r.images[0]).then(photo=>{if(!photo||selected!==qid||!node.isConnected)return;const element=document.querySelector('#detail-photo')!;element.classList.add('has-photo');element.innerHTML=`<img src="${esc(photo.url)}" alt="Fotografía de ${esc(nameOf(r))}" loading="lazy"><p class="photo-attribution">${esc(photo.author)} · <a href="${esc(photo.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(photo.license)}</a> · <a href="${esc(photo.page)}" target="_blank" rel="noopener noreferrer">Commons</a></p>`;});}
+  if(r.images.length){void commonsPhoto(r.images[0]).then(photo=>{if(!photo||selected!==qid||!node.isConnected)return;const element=document.querySelector('#detail-photo')!;element.classList.add('has-photo');element.innerHTML=`<img src="${esc(photo.url)}" alt="Fotografía de ${esc(nameOf(r))}" loading="lazy" decoding="async"><p class="photo-attribution">${esc(photo.author)} · <a href="${esc(photo.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(photo.license)}</a> · Consulta: ${date(photo.retrievedAt)} · <a href="${esc(photo.page)}" target="_blank" rel="noopener noreferrer">Commons</a></p>`;});}
   document.querySelector<HTMLButtonElement>('#close-detail')!.onclick = closeDetail;
   if (r.coordinates.length && !tableView && focus) revealMarker(qid);
   markerIndex.forEach((group,key)=>group.forEach(m=>{m.getElement()?.classList.toggle('selected-marker',key===qid);m.setZIndexOffset(key===qid?1000:0);}));
@@ -432,7 +456,7 @@ function renderSection(){
   if(isZona()){
     const root=target.querySelector<HTMLElement>('section')!;const open=(id:string)=>{filters={search:'',scope:'all',type:'',info:''};layers.inventory=true;selected=id;section='explore';renderShell();};
     if(section==='audit'){mountZonaAudit(root,territorialMaster,activeLoad?.dataset?.records||[],mergeProposals(research?.proposals||[],territory.id),open,activeLoad?.dataset?.generated_at);if(integrated)mountIntegration(root,integrated,allRecords(),open);return;}
-    if(section==='maintenance'){mountMaintenance(root,territorialMaster,maintenanceProtocol);return;}
+    if(section==='maintenance'){cleanupMaintenance=mountMaintenance(root,territorialMaster,maintenanceProtocol,wordResearch,wordPreview);return;}
     if(section==='method'){mountZonaDeliverables(root,zonaQueries,territorialMaster,activeLoad?.dataset?.records||[],mergeProposals(research?.proposals||[],territory.id));return;}
   }
   mountResearch(target.querySelector<HTMLElement>('section')!,{integrated,opportunityCatalog:opportunityRecords(integrated,allRecords()),section,countryCode:activeCountry!.code,countryName:activeCountry!.name,workspace:research,dataset:activeLoad?.dataset||null,wikiRecords:[...(activeLoad?.dataset?.records||[]),...supplemental],openInstitution:id=>{opportunities=true;filters={search:'',scope:'all',type:'',info:''};selected=id;section='explore';renderShell();},filterMissing:value=>{filters={search:'',scope:'all',type:'',info:value};layers.inventory=true;selected=null;section='explore';renderShell();},contributionInstitution:contributionTarget,contributionName,validation});
@@ -442,8 +466,11 @@ async function boot() {
   (window as Window & {L:typeof L}).L=L;
   await import('leaflet.markercluster');
   app.innerHTML='<main class="loading"><h1>Mapa Vivo · Zona 9</h1><p>Abriendo capturas locales del DMQ…</p></main>';
-  [territorialMaster,boundary,parishes,languageResearch,maintenanceProtocol]=await Promise.all([loadMaster(),localResource<Geography>('boundary.geojson'),localResource<Geography>('parishes.geojson'),localResource<LanguageResearch>('languages.json'),localResource<Protocol>('protocol.json')]);
+  [territorialMaster,boundary,parishes,languageResearch,maintenanceProtocol]=await Promise.all([loadMaster(),loadBoundary(),localResource<Geography>('parishes.geojson'),localResource<LanguageResearch>('languages.json'),localResource<Protocol>('protocol.json')]);
   if(maintenanceProtocol)validateProtocol(maintenanceProtocol);
+  [wordResearch,wordPreview]=await Promise.all([localResource<WordResearch>('word-research.json'),localResource<WordPreview>('word-preview.json')]);
+  if(wordResearch)try{validateWordResearch(wordResearch);}catch(error){wordResearch=null;importWarnings.push('Investigación Word no cargada: '+String(error));}
+  if(wordPreview)try{validateWordPreview(wordPreview);}catch(error){wordPreview=null;importWarnings.push('Previsualización Word no cargada: '+String(error));}
   if(languageResearch)try{validateLanguages(languageResearch);}catch{languageResearch=null;}
   const p = new URLSearchParams(location.search);
   thematic={selected:(p.get('disciplines')||'').split(',').filter(id=>branchIds.includes(id as keyof typeof taxonomy)||Object.hasOwn(disciplineLabels,id)),mode:p.get('match')==='AND'?'AND':'OR',pending:p.get('taxonomyPending')==='1',planetarium:p.get('planetarium')==='1',multidisciplinary:p.get('multidisciplinary')==='1'};
@@ -454,6 +481,7 @@ async function boot() {
   areaOnly=p.get('area')==='1';
   const bounds=p.get('bbox')?.split(',').map(Number);if(bounds?.length===4&&bounds.every(Number.isFinite)&&Math.abs(bounds[0])<=90&&Math.abs(bounds[2])<=90&&Math.abs(bounds[1])<=180&&Math.abs(bounds[3])<=180)initialBounds=[[bounds[0],bounds[1]],[bounds[2],bounds[3]]];
   opportunities=p.get('opportunities')==='1';
+  contextMode=p.get('context')==='dim'?'dim':p.get('context')==='full'?'full':'clip';
   parishFilter=p.get('parish')||'';languageFilter=p.get('languageService')||'';
   const code = p.get('country');
   if (code) void openCountry(code); else home();

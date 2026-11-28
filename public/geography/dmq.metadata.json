@@ -1,0 +1,12 @@
+{
+  "title": "Límite DMQ PUGS 2024",
+  "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/limite_dmq_pugs_a_2024/FeatureServer/0",
+  "item_id": "8ffea4a9a5e54ea7a33ca572b294c112",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": "https://geoquito.quito.gob.ec/observatorio_habitat/Descargas.html",
+  "attribution": "Observatorio del Hábitat de Quito / Municipio del Distrito Metropolitano de Quito; límite PUGS 2024",
+  "changes": "Copia simplificada a 0.00001 grados para visualización; exacto conservado localmente",
+  "sha256": "c3faa2f6007c36951ed43a08d420c661c7bf1dd0a946d452e200d65d9d2cea7f",
+  "processed_at": "2026-11-28T21:32:10.790959+00:00"
+}

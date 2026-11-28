@@ -12,6 +12,7 @@ export interface TerritorialRow {
   capturedAt:string|null;historical:boolean;reviewState:string;officialCandidate:string;
   coordinatesCandidate:{latitude:number;longitude:number;identity_confirmed:boolean}[];
   provenance:SourceRecord['provenance'];original:Record<string,unknown>;
+  educationalDecision?:{tags:string[];multidisciplinary:boolean;evidence:string;reference:string;institutionalTypeProposed:string;historicalNote:string};
 }
 export interface TerritorialMaster {version:'zona9-1.0';generated_at:string;territory:'zona9';license:string;records:TerritorialRow[];proposalsOriginal:Record<string,unknown>[];report:Record<string,unknown>}
 export function validateMaster(d:TerritorialMaster){
@@ -22,7 +23,8 @@ export function validateMaster(d:TerritorialMaster){
 export function sourceRecords(master:TerritorialMaster):SourceRecord[]{return master.records.map(r=>({id:`zona9:${r.id}`,external_id:r.id,source_id:'zona9-master',source_family:'ecuador-museums-institutional',kind:'operational-selection',country_qid:'Q736',name:r.name,aliases:[],source_date:r.sourceDate,obtained_at:master.generated_at,license:master.license,normalized:{...r.original,classification:r.classification,city:r.city,province:r.province,address:r.address,theme:r.classification},source_urls:[r.source,r.additionalSource].filter((s):s is string=>!!s),coordinates:[],provenance:r.provenance,review_status:'pending-investigation'}));}
 export function territorialCatalog(master:TerritorialMaster):CatalogRecord[]{return master.records.map(r=>{
   const codes=r.disciplines.filter(isDiscipline);const primary=codes.includes(r.primaryDiscipline||'')?r.primaryDiscipline:null;
-  const educational=validateClassification({primaryBranch:primary?branchOf(primary):null,primaryDiscipline:primary,branches:[...new Set(codes.map(branchOf))],disciplines:codes,tags:[],institutionalType:null,multidisciplinary:false,evidence:codes.length?[{codes,origin:'document',reference:`${r.source||'local-workbook'}#page=${r.provenance.page}`,value:`Clasificación candidata del Excel, fila ${r.provenance.row}; ${r.classification||'revisión pendiente'}`}]:[]});
+  const decision=r.educationalDecision;const decisionCodes=[...codes,...(decision?.multidisciplinary?['MD']:[]),...(decision?.tags.map(t=>'tag:'+t)||[])];
+  const educational=validateClassification({primaryBranch:primary?branchOf(primary):null,primaryDiscipline:primary,branches:[...new Set(codes.map(branchOf))],disciplines:codes,tags:decision?.tags||[],institutionalType:null,multidisciplinary:!!decision?.multidisciplinary,evidence:codes.length?[{codes:decisionCodes,origin:'document',reference:decision?.reference||`${r.source||'local-workbook'}#page=${r.provenance.page}`,value:decision?.evidence||`Clasificación candidata del Excel, fila ${r.provenance.row}; ${r.classification||'revisión pendiente'}`}]:[]});
   return {id:`zona9:${r.id}`,qid:null,labels:{es:r.name,en:null},descriptions:{es:null,en:null},aliases:{es:[],en:[]},scope_roots:[],types:[],countries:[],territories:[],operators:[],subjects:[],addresses:r.address?[{text:r.address,language:'es'}]:[],websites:[],images:[],inception:[],coordinates:[],claim_states:{},revision_id:null,modified:null,review_status:'pending-investigation',country_membership:'external-source',selection_country_qid:'Q736',external_source_id:'zona9-master',external_theme:r.classification||'',external_urls:[r.source,r.additionalSource].filter((s):s is string=>!!s),external_city:r.city,external_province:r.province,educational};
 });}
 export type TerritorialView='official'|'expanded'|'inventory';

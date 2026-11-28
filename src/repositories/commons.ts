@@ -1,4 +1,4 @@
-export interface CommonsPhoto {url:string;page:string;author:string;license:string;licenseUrl:string;retrievedAt:string}
+export interface CommonsPhoto {url:string;page:string;author:string;license:string;licenseUrl:string;attribution:string;retrievedAt:string}
 const text=(s:string)=>new DOMParser().parseFromString(s,'text/html').body.textContent?.trim()||'';
 export async function commonsPhoto(filename:string):Promise<CommonsPhoto|null> {
   try {
@@ -12,6 +12,6 @@ export async function commonsPhoto(filename:string):Promise<CommonsPhoto|null> {
     const license=text(meta.LicenseShortName?.value||'');const author=text(meta.Artist?.value||'');const licenseUrl=meta.LicenseUrl?.value||'';
     if(!author||!license||!/^https?:\/\//.test(licenseUrl)||!/^https:\/\/upload\.wikimedia\.org\//.test(info.thumburl)||!/^https:\/\/commons\.wikimedia\.org\//.test(info.descriptionurl))return null;
     if(!/^(CC BY(?:-SA)? [1-4]\.0|CC0|Public domain)/i.test(license))return null;
-    return {url:info.thumburl,page:info.descriptionurl,author,license,licenseUrl,retrievedAt:new Date().toISOString()};
+    return {url:info.thumburl,page:info.descriptionurl,author,license,licenseUrl,attribution:author+' · '+license+' · Wikimedia Commons',retrievedAt:new Date().toISOString()};
   }catch{return null;}
 }

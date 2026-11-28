@@ -1,0 +1,11 @@
+# Bounded audit of captured QIDs only; not an exhaustive territory inventory.
+SELECT ?item ?labelEs ?descriptionEs ?country ?territory ?type ?coord ?address WHERE {
+ VALUES ?item { wd:Q111109459 wd:Q122840060 wd:Q126546688 wd:Q130397525 wd:Q17374407 wd:Q18416960 wd:Q18416972 wd:Q19896440 wd:Q21869596 wd:Q22671183 wd:Q23020418 wd:Q23072880 wd:Q23759598 wd:Q23816850 wd:Q2822134 wd:Q56324110 wd:Q5640065 wd:Q56569631 wd:Q6033890 wd:Q6034022 }
+ OPTIONAL { ?item rdfs:label ?labelEs FILTER(LANG(?labelEs)="es") }
+ OPTIONAL { ?item schema:description ?descriptionEs FILTER(LANG(?descriptionEs)="es") }
+ OPTIONAL { ?item wdt:P17 ?country }
+ OPTIONAL { ?item wdt:P131 ?territory }
+ OPTIONAL { ?item wdt:P31 ?type }
+ OPTIONAL { ?item wdt:P625 ?coord }
+ OPTIONAL { ?item wdt:P6375 ?address }
+}

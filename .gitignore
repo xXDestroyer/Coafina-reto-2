@@ -14,3 +14,4 @@ data/private/
 output/research/
 !output/research/.gitkeep
 output/screenshots/
+docs/screenshots/
