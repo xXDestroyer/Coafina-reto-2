@@ -1,5 +1,12 @@
 # Colaboración — Eternal Horizon
 
+Actualización 28/11/2026: la bienvenida muestra únicamente nombres. Se conservan
+los roles documentados. Cynthia: aportar DOCX con ECnnn, ES/EN, fuentes y fechas;
+Vicky: revisar protocolo y probar voz con participantes voluntarios; Jokabel:
+aportar decisiones verificadas con evidencia para las 15 acciones candidatas.
+No se atribuye una revisión humana por el mero hecho de importar un archivo.
+Ver [importador Word](word-import.md) e [informe de refinamiento](refinement-implementation-report.md).
+
 La configuración de personas está en `config/team.json`. Los roles fueron
 declarados por el equipo; no acreditan automáticamente verificaciones realizadas.
 

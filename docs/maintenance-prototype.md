@@ -1,5 +1,13 @@
 # Asistente de Actualización Institucional
 
+Actualización 28/11/2026: selector de institución real, contexto documental e
+histórico, preguntas adaptadas a campos pendientes, modo de turnos de voz mediante
+Web Speech con interrupción y texto. Simulación separada bajo demo:ECnnn; sin
+grabación ni llamadas. El Word incorporado tras revisión puede alimentar el contexto,
+sin convertir una investigación en una ficha verificada. Micrófono/altavoz reales
+pendientes de prueba humana. Ver [informe](refinement-implementation-report.md)
+y [limitaciones de voz/despliegue](deployment-readiness.md).
+
 ## Demostración implementada
 
 Actualizar → Simulación → autorizar continuar y representación simulada → Comenzar →

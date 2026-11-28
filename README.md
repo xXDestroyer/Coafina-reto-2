@@ -236,3 +236,32 @@ Retry-After y detiene el lote ante 429. No se consultan al navegar por la app.
 
 Consulta [el informe de integración](docs/integration-report.md) para resultados,
 fuentes pendientes, licencias, limitaciones y estado real de los entregables.
+
+## Refinamiento del DMQ y Word bilingüe
+
+En `feature/zona9-final`: máscara administrativa con tres modos, parroquias locales,
+EC154 incluido provisionalmente y 61 registros históricos (45 incluidos, 16 excluidos).
+Sin publicación ni merge a main.
+
+```powershell
+npm.cmd ci
+npm.cmd run dev
+npm.cmd test
+npm.cmd run build
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p "test_*.py"
+.\.venv\Scripts\python.exe -m pipeline.word_import preview "C:\Users\Ariel Ramos\Downloads\DATOS_MUSEOS_ZONA9_BILINGUE_45.docx"
+```
+
+Abrir la dirección que indique Vite, normalmente http://127.0.0.1:5173/.
+El DOCX todavía no está disponible: no se importaron fichas reales. En Actualizar
+se podrá revisar el preview y exportar decisiones antes de aplicarlas explícitamente.
+Las fichas soportan ES/EN con fallback identificado; paneles secundarios aún tienen
+localización parcial. La voz depende del navegador y conserva texto; no graba ni llama.
+
+Consultar [resultados](docs/refinement-implementation-report.md),
+[importación Word](docs/word-import.md), [geografía](docs/refinement-geography.md)
+y [preparación pública](docs/deployment-readiness.md).
+Se conservan las responsabilidades de investigación de Cynthia, protocolo de Vicky,
+propuestas de Jokabel y coordinación de Ariel en la guía de colaboración. El software
+de esta etapa se preparó con asistencia de Codex; requiere revisión del equipo y no
+atribuye a las compañeras verificaciones que no hayan documentado.

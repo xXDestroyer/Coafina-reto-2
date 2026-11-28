@@ -1,0 +1,45 @@
+# Preparación pública: sin despliegue realizado
+
+Mapa Vivo compila como sitio estático Vite. `npm.cmd ci`, `npm.cmd run build`,
+`npm.cmd run preview` sirven para instalar, construir y comprobar dist localmente.
+El despliegue definitivo y cualquier publicación en GitHub requieren autorización.
+Un alojamiento bajo subruta necesita configurar base en Vite antes de compilar.
+
+Actualmente no se necesitan claves ni variables de entorno para explorar capturas.
+VITE_* es público: nunca introducir secretos. .env* está excluido de Git.
+El navegador consulta teselas OSM y metadatos Commons según uso; conservar atribución,
+no precargar masivamente, revisar proveedor si aumenta tráfico. WDQS no se ejecuta
+al navegar: una caída no impide consultar las capturas existentes; las fechas no
+se presentan como actualización en vivo.
+
+Distribuible: frontend, consultas, snapshots Wikidata CC0, fuentes tipográficas
+abiertas OFL y recursos cuyo manifiesto tiene licencia compatible; límite DMQ
+CC BY 4.0 con atribución y simplificación documentada. No distribuir ZIP tipográficos
+restringidos, Word/Excel/PDF de investigación, extractos externos o parroquias con
+licencia pendiente. Auditar contenido de dist antes de publicar.
+
+Los endpoints /research/zona9 funcionan únicamente en Vite DEV y con lista blanca
+de archivos. Producción no incluye master61, Word, parroquias ni contactos privados.
+Por tanto, los 45 registros externos y módulos de investigación no están disponibles
+en un build público hasta preparar un dataset derivado autorizado y revisado.
+La máscara DMQ sí tiene fallback público con procedencia y funciona sin backend.
+
+Contribución, revisión y mantenimiento son herramientas locales de navegador y
+exportación. No son un sistema seguro de administración multiusuario. No hay
+persistencia remota ni autenticación, grabación o telefonía real. Estas funciones
+necesitan backend, permisos, retención y consentimiento antes de un uso compartido.
+
+Voz: Web Speech API del navegador, sin contratación ni claves. El reconocimiento
+puede enviar audio al proveedor del navegador; depende de conectividad/permisos y
+compatibilidad. Se avisa antes de activarlo; no se almacena audio en Mapa Vivo.
+La síntesis usa voces instaladas/disponibles, sin garantía de naturalidad. Ver
+[documentación técnica de MDN](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API).
+Es un diálogo por turnos configurados, no un modelo de IA general ni un agente que
+llama a museos. Mantener alternativa textual y revisión del resumen.
+
+Pendientes: prueba humana con micrófono y altavoz reales, revisión completa con
+lector de pantalla, localización de todos los paneles secundarios y prueba con
+el Word definitivo. La aplicación respeta movimiento reducido existente y
+mantiene foco visible; estas comprobaciones no equivalen a certificación WCAG.
+
+En el navegador automatizado de esta etapa no están disponibles SpeechRecognition ni speechSynthesis. Se comprobó la selección del modo y la alternativa escrita; no se certifica una conversación de audio ejecutada.
