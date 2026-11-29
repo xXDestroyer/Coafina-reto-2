@@ -3,13 +3,13 @@
 Los cinco documentos fueron seleccionados por Ariel desde la carpeta «Entregables
 Finales Coafina». Se conservan sus nombres y contenidos originales; las copias se
 comprueban por SHA256 en [manifest.json](manifest.json). No se seleccionó ningún borrador
-alternativo. Publicación remota pendiente de la revisión final del usuario.
+alternativo. Publicación remota autorizada expresamente por el usuario el 29/11/2026.
 
 | Selección del usuario | Acceso / estado |
 |---|---|
 | Directorio Nacional de Museos del Ecuador 2019 | [Fuente oficial externa](https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf). No se copia el PDF: no se confirmó permiso de redistribución íntegra; la conexión a su dominio no pudo verificarse en este cierre |
 | Mapa_Vivo_Zona_9_Quito (1) | [Excel original](<documentos/Mapa_Vivo_Zona_9_Quito (1).xlsx>). Libro histórico/preliminar: 61 registros DMQ, 44 incluidos y 17 excluidos; no sustituye las 41 instituciones finales de la aplicación |
-| MUSEOS_DMQ_TABLAS-INFORMACIÓN (2) | Original conservado localmente sin modificar en `documentos/`. Pendiente de identificar autor/fuente/licencia de su mapa incrustado; no se versiona todavía |
+| MUSEOS_DMQ_TABLAS-INFORMACIÓN (2) | [Word original](<documentos/MUSEOS_DMQ_TABLAS-INFORMACIÓN (2).docx>), sin modificaciones. Mapa de Uio95, CC BY 4.0; [atribución](ATRIBUCIONES.md) |
 | Nota a wikiproject | [PDF original](<documentos/Nota a wikiproject.PDF>), cuatro páginas. Preparado para la comunidad; no se ha enviado/publicado en Wikimedia |
 | PROPUESTAS_DE_MEJORA | [DOCX original](<documentos/PROPUESTAS_DE_MEJORA.docx>), seis propuestas institucionales y ocho acciones. No equivale a ocho ediciones realizadas; ver observaciones de revisión |
 
@@ -30,8 +30,8 @@ recibió HTTP 429 y no se repitió durante este cierre.
 - [Metodología y diferencias de universos](METODOLOGIA.md).
 - [Licencia colectiva CC BY 4.0](../LICENSE.md), atribución Mapa Vivo — Eternal Horizon;
   recursos de terceros mantienen sus condiciones.
-- El mapa incrustado en el DOCX no queda autorizado por la licencia de los textos;
-  su permiso continúa pendiente. El original no se recorta ni se reemplaza.
+- El mapa incrustado se atribuye a Uio95, CC BY 4.0, según Commons. Su PNG coincide
+  exactamente con la miniatura oficial. El Word original no se recorta ni se modifica.
 - La prueba breve con usuarios no tiene resultados aportados y el video pitch espera
   su enlace de YouTube. No se inventan esos entregables.
 

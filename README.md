@@ -7,7 +7,7 @@ de Wikimedia. Permite explorar museos y planetarios del Distrito Metropolitano d
 mediante mapa, tabla, fichas bilingües, clasificación temática y auditoría de datos abiertos.
 
 **Aplicación pública:** https://mapa-vivo-sitio.vercel.app/ . Es el enlace existente;
-la actualización de esta versión aún no se ha publicado. **Repositorio oficial:**
+la actualización automática de Vercel se comprueba tras el push a main. **Repositorio oficial:**
 https://github.com/xXDestroyer/Coafina-reto-2 .
 
 ## Equipo
@@ -38,7 +38,7 @@ por versiones antiguas ni se alteran sus contenidos. [Manifiesto y hashes](entre
 |---|---|
 | Directorio Nacional de Museos del Ecuador 2019 | [Fuente oficial externa](https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf). El PDF completo no se redistribuye sin permiso acreditado; su disponibilidad no pudo confirmarse en este cierre |
 | Mapa_Vivo_Zona_9_Quito (1) | [Excel seleccionado](<entregables/documentos/Mapa_Vivo_Zona_9_Quito (1).xlsx>), conservado íntegro; contiene el inventario preliminar de 44 incluidos |
-| MUSEOS_DMQ_TABLAS-INFORMACIÓN (2) | Copia original conservada localmente; pendiente del permiso del mapa de parroquias incrustado antes de versionar el documento |
+| MUSEOS_DMQ_TABLAS-INFORMACIÓN (2) | [Word seleccionado](<entregables/documentos/MUSEOS_DMQ_TABLAS-INFORMACIÓN (2).docx>), íntegro. Mapa de Uio95, CC BY 4.0; [atribución](entregables/ATRIBUCIONES.md) |
 | Nota a wikiproject | [PDF seleccionado](<entregables/documentos/Nota a wikiproject.PDF>), preparado y no enviado automáticamente a Wikimedia |
 | PROPUESTAS_DE_MEJORA | [DOCX seleccionado](<entregables/documentos/PROPUESTAS_DE_MEJORA.docx>): seis instituciones y ocho acciones; observaciones territoriales en la revisión final |
 
@@ -103,8 +103,8 @@ investigación, matrices, propuestas y documentos originales, no obras ajenas.
 
 Wikidata: datos estructurados CC0. OpenStreetMap, Leaflet, fuentes OFL y límite DMQ
 mantienen sus condiciones y atribuciones. No se atribuye CC0 al inventario mixto.
-El PDF del directorio se enlaza; el mapa incrustado en uno de los DOCX mantiene su
-permiso pendiente. [Avisos de terceros](public/THIRD_PARTY_NOTICES.txt) y
+El PDF del directorio se enlaza. El mapa incrustado es de Uio95, CC BY 4.0,
+con [atribución y comprobación exacta](entregables/ATRIBUCIONES.md). [Avisos de terceros](public/THIRD_PARTY_NOTICES.txt) y
 [registro de derechos](docs/publication-rights-review.md).
 
 ## Ejecutar y verificar
@@ -132,7 +132,7 @@ Para pruebas del pipeline en el entorno de investigación existente:
 
 ## Limitaciones y requisitos pendientes
 
-Pendientes: procedencia/licencia del mapa del DOCX seleccionado, revisión de tres
+Pendientes de investigación/documentación: revisión de tres
 acciones territoriales P131, comprobación actual de consultas WDQS, evidencia de prueba
 breve con usuarios y enlace del video. La nota comunitaria ya fue recibida como documento,
 pero no se ha enviado. Los documentos se conservan íntegros: sus discrepancias con fases
@@ -149,7 +149,6 @@ ficticio ni se presenta un video como entregado antes de recibirlo.
 ## Estado de publicación
 
 Base funcional conservada: **935c3b8**, rama **codex/zona9-final-data**. Integración
-normal prevista con main, conservando commits y autores, sin reescritura. Push, merge
-y actualización de Vercel esperan la aprobación de esta revisión. No se ha publicado
-este paquete ni cambiado el proyecto Vercel existente. Después se comprobarán dominio,
-SHA desplegado y conservación de las funciones en el mismo enlace público.
+normal prevista con main, conservando commits y autores, sin reescritura. El usuario autorizó expresamente el merge normal y el push el 29/11/2026.
+No se reescribe el historial ni se cambia la configuración de Vercel. La actualización
+automática del sitio existente se comprobará después del push; no se presupone su conexión.

@@ -1,5 +1,13 @@
 # Revisión del paquete final antes de publicar
 
+> Actualización de cierre, 29/11/2026: el usuario autorizó expresamente merge normal
+> y push inmediatos. La imagen pendiente coincide byte por byte con la miniatura
+> oficial de Commons «Parroquias Urbanas de Quito DM.svg», autor Uio95, CC BY 4.0.
+> La atribución está en `entregables/ATRIBUCIONES.md`; el Word se incorpora íntegro.
+> Los pendientes de imagen/selección/publicación descritos abajo corresponden a la
+> revisión previa y quedan resueltos. Se mantienen como pendientes reales el video,
+> las comprobaciones de investigación y la evidencia de prueba con usuarios.
+
 29/11/2026 · Mapa Vivo — Eternal Horizon. Base de aplicación: `935c3b8`.
 Sin push, merge a main, envío a Wikimedia ni cambio de Vercel. No se investigaron
 nuevamente museos ni se importaron los documentos nuevos a la aplicación.

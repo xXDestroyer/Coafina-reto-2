@@ -13,7 +13,7 @@
   "wikidata_license": "CC0-1.0",
   "source_documents": "Third-party source documents remain internal unless separately licensed. Team-original documents are covered by collective consent, but only final files supplied and selected by the user enter entregables/.",
   "team_code": "Original team contributions are covered by the collective CC BY 4.0 grant reported by Ariel. Third-party code keeps its original licence and notices; individual authors and Git history remain credited.",
-  "remote_publication_authorized": false,
+  "remote_publication_authorized": true,
   "institutional_restoration": {
     "date": "2026-11-29",
     "scope": "Preserve definitive Word factual values and original narratives under recorded team consent. Institutional public contacts remain documented; real calls and recording disabled. No push or deployment authorised."
@@ -52,6 +52,11 @@
       "deliverables/zona9/pagina/index.html"
     ],
     "integration_strategy": "Normal integration preserving commits, authors and history; no separate publication branch needed merely for missing member consent.",
-    "remote_publication_authorized": false
+    "remote_publication_authorized": true
+  },
+  "publication_authorization": {
+    "reported_by": "Ariel",
+    "date": "2026-11-29",
+    "scope": "Normal merge of codex/zona9-final-data into main and immediate push to origin/main on official repository; verify existing Vercel deployment. No force push, no new project, no functional changes."
   }
 }

@@ -1,10 +1,10 @@
 {
   "version": 1,
   "application_base_commit": "935c3b8",
-  "status": "awaiting-final-review-and-image-permission",
+  "status": "approved-for-publication",
   "documents_received": true,
   "selection_approved": true,
-  "publication_approved": false,
+  "publication_approved": true,
   "files": [
     {
       "id": "directorio-2019",
@@ -43,21 +43,25 @@
       "sha256": "f8f283b6ce041b63f7ba750bcb0a57ac169103a3eae1a05c956a0ca16e6a8767",
       "bytes": 1963441,
       "selected_by_user": true,
-      "license": null,
-      "attribution": "Mapa Vivo — Eternal Horizon",
+      "license": "CC-BY-4.0",
+      "attribution": "Mapa Vivo — Eternal Horizon (team text); Uio95 (urban parish map, CC BY 4.0)",
       "permission": {
-        "status": "pending-image-provenance",
-        "evidence": "Collective consent in config/publication-policy.json; user selected these exact files on 2026-11-29",
-        "pending": "Embedded map word/media/image1.png: author/source/licence not established; document unchanged"
+        "status": "approved",
+        "evidence": "Collective team consent for original text; image confirmed byte-for-byte against official Commons 250px PNG; Uio95, CC BY 4.0. See entregables/ATRIBUCIONES.md.",
+        "pending": null
       },
       "team_text_license": "CC-BY-4.0",
       "third_party_components": [
         {
           "member": "word/media/image1.png",
           "sha256": "e195a075f5193a5ddf69c9b8ebb2696084ad5e35de5410deb2c089eb10f62e5f",
-          "license": null,
-          "source": null,
-          "status": "awaiting-identification-by-user"
+          "license": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Parroquias_Urbanas_de_Quito_DM.svg",
+          "status": "verified-exact-official-thumbnail-match",
+          "author": "Uio95",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "modifications": "None: exact Commons 250px PNG, SHA256 unchanged",
+          "checked_date": "2026-11-29"
         }
       ]
     },
@@ -126,5 +130,10 @@
       "execution_status": "historical; current reproduction not claimed"
     }
   ],
-  "note": "Four original team documents copied byte-for-byte; external directory referenced only. DOCX with unlicensed map remains untracked pending provenance. No museum data imported or changed."
+  "note": "Four selected team documents preserved byte-for-byte; directory official link only. Commons image attribution confirmed. User authorised immediate normal merge and push. Museum data unchanged.",
+  "publication_authorization": {
+    "by": "Ariel",
+    "date": "2026-11-29",
+    "scope": "Explicit immediate normal merge and push to origin/main, retain application and final selected deliverables; check existing Vercel deployment."
+  }
 }
