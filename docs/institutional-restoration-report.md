@@ -120,8 +120,8 @@ Resultados ejecutados sobre esta versión: **70 pruebas TypeScript/Node aprobada
 46 Python aprobadas y build:release correcto**. La auditoría de producción revisó
 39 archivos y 41 instituciones; no detectó originales restringidos ni firmas de
 secretos en ese artefacto. El historial anterior sigue fuera del alcance de esa garantía.
-Una prueba antigua que exigía inventar una descripción para las 41 instituciones se
-adaptó para respetar la ausencia de descripción de EC131; no se añadió texto ficticio.
+La prueba de cobertura descriptiva se adaptó para comprobar las 40 descripciones
+bilingües disponibles y respetar la ausencia de descripción de EC131; no se añadió texto ficticio.
 
 La compilación pública se revisó en navegador: ficha MIC en español e inglés, texto
 literal, clasificación/QID de tipos documentados, horarios y tarifas, enlaces web,
