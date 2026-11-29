@@ -1,3 +1,5 @@
+> Perfil actualizado: Word definitivo como referencia principal; 1.458 valores no vacíos conservados literalmente, incluidos horarios, tarifas y contactos institucionales. El usuario confirmó autoría del equipo y licencia CC BY 4.0 para descripciones y exposiciones ES/EN. Los datos históricos o contradictorios conservan su estado. Las restricciones generales del perfil mínimo mencionadas en este documento pertenecen a una versión anterior.
+
 # Mapa Vivo — hechos para el pitch
 
 Fecha: 29/11/2026. Texto original CC BY 4.0, atribución: Mapa Vivo — Eternal Horizon.
@@ -44,8 +46,8 @@ y valores están en `closing-proposals.csv` y en la página de entregables.
 - Clasificación educativa propia: cuatro ramas, 28 disciplinas, PL y MD. Filtros OR/AND,
   selección de rama como pertenencia y una representación por institución.
 - Fichas ES/EN, procedencia, QID y estados de conciliación; comparación, auditoría,
-  propuestas y exportación local. Las introducciones públicas se redactaron de nuevo;
-  no se presentan como traducciones revisadas por Cynthia.
+  propuestas y exportación local. Las descripciones y exposiciones conservan literalmente el Word ES/EN, con
+  investigación y revisión manual del equipo confirmadas por el usuario y permiso CC BY 4.0.
 - Entregables: consultas visibles, enlaces oficiales WDQS, candidatos y casos dudosos,
   con fechas y límites de lo que se ha validado.
 - Actualizar: preguntas configuradas según información disponible, demostración por

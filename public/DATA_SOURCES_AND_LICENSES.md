@@ -1,32 +1,29 @@
-# Mapa Vivo — fuentes y condiciones del perfil público
+# Mapa Vivo — fuentes y condiciones de publicación
 
-Los datos de entidades de [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing)
-son CC0. Las introducciones y resúmenes nuevos de este proyecto se ofrecen bajo
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), con atribución a
-**Mapa Vivo — Eternal Horizon**. Esto no otorga esa licencia a obras externas,
-fotografías, páginas institucionales ni documentos de investigación.
+Actualización: 29/11/2026. La fuente principal del inventario es
+DATOS_MUSEOS_ZONA9_QID_CORREGIDOS.docx, investigado y revisado manualmente por el equipo.
+Ariel confirmó que sus descripciones y exposiciones son originales del equipo y
+su publicación está autorizada bajo CC BY 4.0, atribución **Mapa Vivo — Eternal Horizon**.
+Se mantienen los textos ES/EN y todos los valores no vacíos del documento, incluidos
+horarios, tarifas y contactos institucionales. La revisión documental no garantiza
+vigencia actual: cada ficha conserva avisos de vigencia, historia y contradicciones.
 
-El perfil conserva 41 instituciones de la selección educativa del equipo, nombres,
-coordenadas documentadas, clasificaciones preliminares y referencias. No es un censo
-ni una certificación de vigencia. Los QID documentados pueden tener identidad pendiente.
-Las fichas mantienen enlaces a sus fuentes; no incluyen documentos originales ni
-sus párrafos extensos. Los textos ES/EN nuevos no se presentan como traducciones
-revisadas por Cynthia ni como descripciones listas para Wikidata.
+La comparación de 1.474 campos extraídos conserva 1.458 valores no vacíos idénticos;
+16 campos pendientes/vacíos no se completaron. No se sustituyen valores del Word por
+resultados de búsquedas externas. Los contactos que coinciden entre Eduardo Estrella
+/MuNa y Olga Fisch/Banco Central quedan como discrepancias para revisión del equipo.
 
-Las propuestas documentadas, las verificadas por el equipo y las ediciones reales
-son estados distintos. No se realizaron ediciones automáticas. La consulta WDQS
-remota sufrió HTTP 429; los resultados históricos conservan fecha y universo.
+Los datos estructurados de Wikidata se reutilizan bajo CC0. Esa licencia no se aplica
+automáticamente al inventario completo ni al Word. El documento original y las matrices
+internas no se redistribuyen. Tampoco fotografías, tipografías ni documentos de terceros
+sin permiso compatible. Los textos originales del equipo conservan atribución CC BY 4.0.
 
-Cartografía: © OpenStreetMap contributors, ODbL. Límite DMQ PUGS 2024:
-Municipio de Quito / Observatorio del Hábitat, CC BY 4.0; geometría simplificada
-con cambios y procedencia documentados en geography/dmq.metadata.json.
-La capa parroquial con condiciones pendientes no se redistribuye.
+El mapa conserva © OpenStreetMap contributors y Leaflet. El límite DMQ tiene procedencia
+municipal y CC BY 4.0 documentadas en geography/dmq.metadata.json. Las fuentes Dancing
+Script y Press Start 2P incluyen sus avisos OFL en THIRD_PARTY_NOTICES.txt; no se incluyen
+Sang Ratu ni Pixel Gamer sin permiso. No se asigna una licencia nueva al código ajeno.
 
-Leaflet, MarkerCluster y las fuentes OFL conservan sus avisos en
-THIRD_PARTY_NOTICES.txt. No se incluyen fotografías sin permiso ni fuentes
-tipográficas restringidas. Las imágenes de Commons, si se consultan, se atribuyen
-con su licencia individual. P18 no concede CC0 a una fotografía.
-
-Mantenimiento y revisión son prototipos locales: no hay telefonía real, grabación,
-autenticación multiusuario ni envío de aportes a un servidor. No se introducen
-credenciales privadas en el frontend.
+Las referencias institucionales figuran en cada ficha. Las cinco consultas WDQS conservan
+su fecha histórica y la limitación HTTP 429, sin presentarlas como recién ejecutadas.
+Los contactos públicos no autorizan llamadas automáticas. El asistente sigue siendo una
+herramienta local de demostración y revisión; telefonía real y grabación deshabilitadas.

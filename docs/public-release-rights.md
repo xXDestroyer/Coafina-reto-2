@@ -1,3 +1,5 @@
+> Actualización de referencia: [restauración del Word definitivo](institutional-restoration-report.md). El equipo confirmó autoría y publicación CC BY 4.0 de sus descripciones/exposiciones. Se conservan literalmente 1.458 valores no vacíos, incluidos contactos y operación; las exclusiones generales del perfil mínimo descritas abajo son históricas.
+
 # Derechos del perfil público mínimo
 
 Decisión registrada el 29/11/2026: Ariel eligió **CC BY 4.0, con atribución a

@@ -20,9 +20,9 @@
       "city": "Quito",
       "parish": "Mariscal Sucre",
       "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "phone": "(02) 396-2800",
+      "website": "https://www.facebook.com/museo.abyayala.56/",
+      "hours": "Días: lunes a viernes; Horarios: 9h00 - 13h00\n 14h00 - 17h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -37,7 +37,9 @@
           "identity_confirmed": false
         }
       ],
-      "phones": [],
+      "phones": [
+        "(02) 396-2800"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -73,13 +75,35 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "1https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-amazonico-abya-yala-a2f0065d9",
           "urls": [
-            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-amazonico-abya-yala-a2f0065d9",
-            "https://www.ups.edu.ec/museo-abyayala",
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-amazonico-abya-yala-a2f0065d9"
+          ]
+        },
+        {
+          "text": "2https://www.ups.edu.ec/museo-abyayala",
+          "urls": [
+            "https://www.ups.edu.ec/museo-abyayala"
+          ]
+        },
+        {
+          "text": "3https://repositorio.uasb.edu.ec/items/3cf4a5e8-7375-4c8f-aa18-303f4f9a72f2",
+          "urls": [
             "https://repositorio.uasb.edu.ec/items/3cf4a5e8-7375-4c8f-aa18-303f4f9a72f2"
           ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1: Etiqueta, Tipo de museo, Fundador, Descripción, Exposición principal, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico; 2: Entidad territorial (parroquia); 3: Año de fundación.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q12104174",
+        "Q3329412"
       ]
     },
     {
@@ -98,10 +122,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "La Concepción",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Av. De La Prensa y Carlos V. Interior Base Aérea Mariscal Sucre",
+      "phone": "+593 2-244-5034",
+      "website": "www.fae.mil.ec",
+      "hours": "Días: martes a domingo y feriado; Horarios: 9h00 - 16h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -110,7 +134,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "+593 2-244-5034"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -150,14 +176,42 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 155; Excel Incluidos, EC115.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://www.fae.mil.ec/museo-aeronautico-y-del-espacio/",
           "urls": [
-            "https://www.fae.mil.ec/museo-aeronautico-y-del-espacio/",
-            "https://www.fae.mil.ec/fuerza-aerea-ecuatoriana-invita-a-visitar-el-museo-aeronautico-y-del-espacio/",
-            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-aeronautico-espacio-af1d78c07#google_vignette",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://www.fae.mil.ec/museo-aeronautico-y-del-espacio/"
           ]
+        },
+        {
+          "text": "2 https://www.fae.mil.ec/fuerza-aerea-ecuatoriana-invita-a-visitar-el-museo-aeronautico-y-del-espacio/",
+          "urls": [
+            "https://www.fae.mil.ec/fuerza-aerea-ecuatoriana-invita-a-visitar-el-museo-aeronautico-y-del-espacio/"
+          ]
+        },
+        {
+          "text": "3 https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-aeronautico-espacio-af1d78c07#google_vignette",
+          "urls": [
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-aeronautico-espacio-af1d78c07#google_vignette"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1: Etiqueta, Tipo de museo, Entidad territorial (parroquia), Fundador, Año de fundación; 3: Descripción; 2: Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q16735822"
       ]
     },
     {
@@ -174,10 +228,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Centro Histórico",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calle Espejo, entre García Moreno y Benalcázar, junto al Palacio de Gobierno",
+      "phone": "(02) 395 2300 Ext. 15535",
+      "website": "https://pam.quito.gob.ec/MDMQ_Tramites/(S(o4aux0bxs4gm5gpkmcrkhmjs))/Operativas/FrmFichaTramite?codtt=376",
+      "hours": "Días: miércoles a domingo; Horarios: 09h00 a 16h30",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": "Q18416960",
@@ -192,7 +246,9 @@
           "identity_confirmed": false
         }
       ],
-      "phones": [],
+      "phones": [
+        "(02) 395 2300 Ext. 15535"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -232,15 +288,49 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 156; Excel Incluidos, EC116.",
+          "urls": []
+        },
+        {
+          "text": "1 https://devueltaalcentro.com/locales/museo-de-cera-o-mena-caamano/",
           "urls": [
-            "https://devueltaalcentro.com/locales/museo-de-cera-o-mena-caamano/",
-            "https://cultura.quito.gob.ec/?p=2877",
-            "https://pam.quito.gob.ec/MDMQ_Tramites/Operativas/FrmFichaTramite?codtt=376",
-            "https://www.wikidata.org/wiki/Q18416960",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://devueltaalcentro.com/locales/museo-de-cera-o-mena-caamano/"
           ]
+        },
+        {
+          "text": "2 https://cultura.quito.gob.ec/?p=2877",
+          "urls": [
+            "https://cultura.quito.gob.ec/?p=2877"
+          ]
+        },
+        {
+          "text": "3 https://pam.quito.gob.ec/MDMQ_Tramites/Operativas/FrmFichaTramite?codtt=376",
+          "urls": [
+            "https://pam.quito.gob.ec/MDMQ_Tramites/Operativas/FrmFichaTramite?codtt=376"
+          ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "3. https://www.wikidata.org/wiki/Q18416960 — captura 27/11/2026; identidad por verificar.",
+          "urls": [
+            "https://www.wikidata.org/wiki/Q18416960"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1: Etiqueta, Tipo de museo, Entidad territorial (parroquia), Fundador, Año de fundación; 3 (candidato): Coordenadas; 1 (2019): Días, Horarios; 2: Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono; 3: Correo electrónico, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q16735822",
+        "Q207694"
       ]
     },
     {
@@ -257,10 +347,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Centro Histórico",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calle Venezuela 10-34, entre Mejía y Olmedo [1, 2019]",
+      "phone": "(02) 257 0123 o +593 99 840 5751",
+      "website": "https://museosquito.gob.ec/espacios/antiguo-circulo-militar/",
+      "hours": "Días: martes a sábado; Horarios: 9h00 a 16h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": "Q126546688",
@@ -269,7 +359,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 257 0123 o +593 99 840 5751"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -310,13 +402,36 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 157; Excel Incluidos, EC117.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "https://museosquito.gob.ec/espacios/antiguo-circulo-militar/",
           "urls": [
-            "https://museosquito.gob.ec/espacios/antiguo-circulo-militar/",
-            "https://micequito.ec/venues/antiguo-circulo-militar/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://museosquito.gob.ec/espacios/antiguo-circulo-militar/"
           ]
+        },
+        {
+          "text": "https://micequito.ec/venues/antiguo-circulo-militar/",
+          "urls": [
+            "https://micequito.ec/venues/antiguo-circulo-militar/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1: Etiqueta, Tipo de museo, Entidad territorial (parroquia); 1 (2019): Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q16735822"
       ]
     },
     {
@@ -334,10 +449,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Belisario Quevedo",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Ciudadela Universitaria. Calles Carvajal y Gato Sobral. Planta baja de la Facultad de Filosofía de la UCE",
+      "phone": "(02) 321 6335",
+      "website": "https://www.uce.edu.ec/web/muce",
+      "hours": "Días: lunes a viernes; Horarios: 9h00 a 15h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -346,7 +461,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 321 6335"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -385,14 +502,54 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 158; Excel Incluidos, EC118.",
+          "urls": []
+        },
+        {
+          "text": "1 https://museosquito.gob.ec/espacios/museo-antropologico-antonio-santiana/",
           "urls": [
-            "https://museosquito.gob.ec/espacios/museo-antropologico-antonio-santiana/",
-            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-antropologico-antonio-santiana-ab40e5ea4",
-            "https://www.facebook.com/MuseoAntonioSantianaUCE/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://museosquito.gob.ec/espacios/museo-antropologico-antonio-santiana/"
           ]
+        },
+        {
+          "text": "2. https://museosquito.gob.ec/espacios/museo-antropologico-antonio-santiana/ (28/11/2026).",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-antropologico-antonio-santiana/"
+          ]
+        },
+        {
+          "text": "3 https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-antropologico-antonio-santiana-ab40e5ea4",
+          "urls": [
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-antropologico-antonio-santiana-ab40e5ea4"
+          ]
+        },
+        {
+          "text": "4 https://www.facebook.com/MuseoAntonioSantianaUCE/",
+          "urls": [
+            "https://www.facebook.com/MuseoAntonioSantianaUCE/"
+          ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1: Etiqueta, Año de fundación; 2: Descripción; 1 (2019): Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico.",
+          "urls": []
+        },
+        {
+          "text": "Nota de edición: el texto descriptivo que figuraba en «Entidad territorial (parroquia)» se trasladó a la descripción. No se proporcionaba el nombre de la parroquia en ese campo.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q12104174",
+        "Q3329412",
+        "Q5473425"
       ]
     },
     {
@@ -535,10 +692,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Centro Histórico",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calles Venezuela N2-67 y Sucre (esquina) [1, 2019]",
+      "phone": "(02) 295-2860 / +593 2-295-2860",
+      "website": "https://museosquito.gob.ec/espacios/museo-casa-de-sucre/",
+      "hours": "Días: martes a domingo y feriados; Horarios: 9h00 a 16h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": "Q18416972",
@@ -553,7 +710,9 @@
           "identity_confirmed": false
         }
       ],
-      "phones": [],
+      "phones": [
+        "(02) 295-2860 / +593 2-295-2860"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -593,15 +752,48 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 162; Excel Incluidos, EC122.",
+          "urls": []
+        },
+        {
+          "text": "1 https://museosquito.gob.ec/espacios/museo-casa-de-sucre/",
           "urls": [
-            "https://museosquito.gob.ec/espacios/museo-casa-de-sucre/",
-            "https://visitquito.ec/es/travel/cultura/museo-de-la-defensa-casa-de-sucre/",
-            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-casa-sucre-acb787cad",
-            "https://www.wikidata.org/wiki/Q18416972",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://museosquito.gob.ec/espacios/museo-casa-de-sucre/"
           ]
+        },
+        {
+          "text": "2 https://visitquito.ec/es/travel/cultura/museo-de-la-defensa-casa-de-sucre/",
+          "urls": [
+            "https://visitquito.ec/es/travel/cultura/museo-de-la-defensa-casa-de-sucre/"
+          ]
+        },
+        {
+          "text": "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-casa-sucre-acb787cad",
+          "urls": [
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-casa-sucre-acb787cad"
+          ]
+        },
+        {
+          "text": "3. https://www.wikidata.org/wiki/Q18416972 — captura 27/11/2026; identidad por verificar.",
+          "urls": [
+            "https://www.wikidata.org/wiki/Q18416972"
+          ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Página web; 3 (candidato): Coordenadas.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q16735822"
       ]
     },
     {
@@ -618,10 +810,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Chillogallo",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calle Carlos Freile y Marcos Escorza. Parque Central [1, 2019]",
+      "phone": "(02) 3814550 Ext. 4500",
+      "website": "https://muna.culturaypatrimonio.gob.ec/",
+      "hours": "Días: -; Horarios: De martes a viernes de 8h00 a 17h00 Sábado, domingo y feriados de 10h00 a 16h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -630,7 +822,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 3814550 Ext. 4500"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -668,14 +862,42 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 163; Excel Incluidos, EC123.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://remab.culturaypatrimonio.gob.ec/perfilrepositorio?hash=bae2285d33997d54239102f8ed806e68",
           "urls": [
-            "https://remab.culturaypatrimonio.gob.ec/perfilrepositorio?hash=bae2285d33997d54239102f8ed806e68",
-            "https://www.facebook.com/CentroCivicoCulturalMariscalSucre/about/",
-            "https://museosquito.gob.ec/espacios/centro-civico-cultural-museo-y-biblioteca-mariscal-sucre/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://remab.culturaypatrimonio.gob.ec/perfilrepositorio?hash=bae2285d33997d54239102f8ed806e68"
           ]
+        },
+        {
+          "text": "2 https://www.facebook.com/CentroCivicoCulturalMariscalSucre/about/",
+          "urls": [
+            "https://www.facebook.com/CentroCivicoCulturalMariscalSucre/about/"
+          ]
+        },
+        {
+          "text": "https://museosquito.gob.ec/espacios/centro-civico-cultural-museo-y-biblioteca-mariscal-sucre/",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/centro-civico-cultural-museo-y-biblioteca-mariscal-sucre/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q16735822"
       ]
     },
     {
@@ -818,10 +1040,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Centro Histórico",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calle Cuenca N1-41, entre Bolívar y Rocafuerte [1, 2019]",
+      "phone": "+593 2-228-0940",
+      "website": "https://alabado.org/",
+      "hours": "Días: -; Horarios: De miércoles a domingo y feriados de 9h00 a 17h00 Miércoles de 13h30 a 17h30",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": "Q6033890",
@@ -836,7 +1058,9 @@
           "identity_confirmed": false
         }
       ],
-      "phones": [],
+      "phones": [
+        "+593 2-228-0940"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -876,15 +1100,48 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 167; Excel Incluidos, EC127.",
+          "urls": []
+        },
+        {
+          "text": "1 https://alabado.org/planifica-tu-visita/",
           "urls": [
-            "https://alabado.org/planifica-tu-visita/",
-            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-casa-alabado-ab06b9465",
-            "https://www.wikidata.org/wiki/Q6033890",
-            "https://museosquito.gob.ec/espacios/museo-de-arte-precolombino-casa-del-albado/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://alabado.org/planifica-tu-visita/"
           ]
+        },
+        {
+          "text": "2. https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-casa-alabado-ab06b9465 (28/11/2026).",
+          "urls": [
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-casa-alabado-ab06b9465"
+          ]
+        },
+        {
+          "text": "3. https://www.wikidata.org/wiki/Q6033890 — captura 27/11/2026; identidad por verificar.",
+          "urls": [
+            "https://www.wikidata.org/wiki/Q6033890"
+          ]
+        },
+        {
+          "text": "4 https://museosquito.gob.ec/espacios/museo-de-arte-precolombino-casa-del-albado/",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-de-arte-precolombino-casa-del-albado/"
+          ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web; 2: Descripción; 3 (candidato): Coordenadas.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q3329412"
       ]
     },
     {
@@ -902,10 +1159,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Mariscal Sucre",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calles Reina Victoria N26-166 y La Niña [1, 2019]",
+      "phone": "0939303097",
+      "website": "https://mindalae.com.ec/",
+      "hours": "Días: Por verificar; Horarios: De lunes a sábado de 9h30 a 17h30",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -914,7 +1171,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "0939303097"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -953,13 +1212,38 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 168; Excel Incluidos, EC128.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://mindalae.com.ec/",
           "urls": [
-            "https://mindalae.com.ec/",
-            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-etnohistorico-mindalae-a6b4m0l2j",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://mindalae.com.ec/"
           ]
+        },
+        {
+          "text": "2 https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-etnohistorico-mindalae-a6b4m0l2j",
+          "urls": [
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-etnohistorico-mindalae-a6b4m0l2j"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q5473425",
+        "Q12104174",
+        "Q16735822"
       ]
     },
     {
@@ -976,10 +1260,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Iñaquito",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calles Vargas N13-93 y Arenas",
+      "phone": "092-244-9224",
+      "website": "https://museosquito.gob.ec/espacios/instituto-nacional-de-biodiversidad/",
+      "hours": "Días: Lunes a Viernes; Horarios: 08:00 a 16:30",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -988,7 +1272,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "092-244-9224"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -1026,13 +1312,40 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 169; Excel Incluidos, EC129.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://juntanza.org/museo-ecuatoriano-de-ciencias-naturales/",
           "urls": [
-            "https://juntanza.org/museo-ecuatoriano-de-ciencias-naturales/",
-            "https://museosdelacuidaddequito.wordpress.com/2017/05/12/museo-ecuatoriano-de-ciencias-naturales/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://juntanza.org/museo-ecuatoriano-de-ciencias-naturales/"
           ]
+        },
+        {
+          "text": "2 https://museosdelacuidaddequito.wordpress.com/2017/05/12/museo-ecuatoriano-de-ciencias-naturales/",
+          "urls": [
+            "https://museosdelacuidaddequito.wordpress.com/2017/05/12/museo-ecuatoriano-de-ciencias-naturales/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Página web.",
+          "urls": []
+        },
+        {
+          "text": "Nota de revisión: el encabezado original estaba resaltado en rojo aunque la ficha contiene un QID. Mantener pendiente de conciliación.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q1970365"
       ]
     },
     {
@@ -1051,10 +1364,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Mariscal Sucre",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calles Ladrón de Guevara E11-253 y Andalucía. Interior de la EPN",
+      "phone": "(02) 2976-300 extensión 6008",
+      "website": "https://www.epn.edu.ec/museo/",
+      "hours": "Días: Lunes a Viernes; Horarios: 8h00 a 16h30",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": "https://www.epn.edu.ec/museo/",
       "qidCandidate": "Q6034022",
@@ -1069,7 +1382,9 @@
           "identity_confirmed": false
         }
       ],
-      "phones": [],
+      "phones": [
+        "(02) 2976-300 extensión 6008"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -1111,14 +1426,42 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 170; Excel Incluidos, EC130.",
+          "urls": []
+        },
+        {
+          "text": "1 https://www.epn.edu.ec/museo/",
           "urls": [
-            "https://www.epn.edu.ec/museo/",
-            "https://museosquito.gob.ec/espacios/museo-de-historia-natural-gustavo-orces-v/",
-            "https://www.wikidata.org/wiki/Q6034022",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://www.epn.edu.ec/museo/"
           ]
+        },
+        {
+          "text": "2 https://museosquito.gob.ec/espacios/museo-de-historia-natural-gustavo-orces-v/",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-de-historia-natural-gustavo-orces-v/"
+          ]
+        },
+        {
+          "text": "3. https://www.wikidata.org/wiki/Q6034022 — captura 27/11/2026; identidad por verificar.",
+          "urls": [
+            "https://www.wikidata.org/wiki/Q6034022"
+          ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web; 3 (candidato): Coordenadas.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q1970365"
       ]
     },
     {
@@ -1135,10 +1478,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Itchimbia",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Av. 12 de Octubre y Av. Patria. Edificio Casa de la Cultura Ecuato- riana Benjamín Carrión [1, 2019]",
+      "phone": "02 290 2259",
+      "website": "www.casadelacultura.gob.ec",
+      "hours": "Días: Martes a Viernes; Horarios: 9h00 a 16h30",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -1147,7 +1490,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "02 290 2259"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -1185,14 +1530,43 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 171; Excel Incluidos, EC131.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://www.museos-cce.com/museo-casa",
           "urls": [
-            "https://www.museos-cce.com/museo-casa",
-            "https://www.gob.ec/cce/tramites/acceso-visitas-guiadas-museos-cce",
-            "https://museosquito.gob.ec/espacios/museo-casa-cce/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://www.museos-cce.com/museo-casa"
           ]
+        },
+        {
+          "text": "2 https://www.gob.ec/cce/tramites/acceso-visitas-guiadas-museos-cce",
+          "urls": [
+            "https://www.gob.ec/cce/tramites/acceso-visitas-guiadas-museos-cce"
+          ]
+        },
+        {
+          "text": "3 https://museosquito.gob.ec/espacios/museo-casa-cce/",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-casa-cce/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q5473425",
+        "Q207694"
       ]
     },
     {
@@ -1209,10 +1583,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Cotocollao",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calles José Nogales N69-22 y Francisco Arco. Interior de la Biblioteca Ecuatoriana Aurelio Espinoza Pólit [1, 2019]",
+      "phone": "(02) 249-1156",
+      "website": "www.beaep.ec",
+      "hours": "Días: Martes a Sábado; Horarios: 08:00 a 13:00 y de 14:00 a 17:00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -1221,7 +1595,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 249-1156"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -1259,13 +1635,37 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 172; Excel Incluidos, EC132.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://museosquito.gob.ec/espacios/biblioteca-ecuatoriana-aurelio-espinosa-polit/",
           "urls": [
-            "https://museosquito.gob.ec/espacios/biblioteca-ecuatoriana-aurelio-espinosa-polit/",
-            "https://beaep.ec/contacto/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://museosquito.gob.ec/espacios/biblioteca-ecuatoriana-aurelio-espinosa-polit/"
           ]
+        },
+        {
+          "text": "2 https://beaep.ec/contacto/",
+          "urls": [
+            "https://beaep.ec/contacto/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q16735822",
+        "Q207694"
       ]
     },
     {
@@ -1282,10 +1682,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Centro Histórico (barrio San Roque)",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Bulevar 24 de Mayo. Calles García Moreno S1-47 y Rocafuerte [1, 2019]",
+      "phone": "(02) 381 3340",
+      "website": "https://museosquito.gob.ec/espacios/museo-de-la-ciudad/",
+      "hours": "Días: Miercoles a Viernes; Horarios: De martes a domingo y feriados de 8h30 a 16h30",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": "Q19896440",
@@ -1300,7 +1700,9 @@
           "identity_confirmed": false
         }
       ],
-      "phones": [],
+      "phones": [
+        "(02) 381 3340"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -1340,15 +1742,48 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 173; Excel Incluidos, EC133.",
+          "urls": []
+        },
+        {
+          "text": "1 museosquito.gob.ec  museosquito.gob.ec",
           "urls": [
-            "http://museosquito.gob.ec",
-            "http://fundacionmuseosquito.gob.ec",
-            "https://museosquito.gob.ec/espacios/museo-de-la-ciudad/",
-            "https://www.wikidata.org/wiki/Q19896440",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "http://museosquito.gob.ec"
           ]
+        },
+        {
+          "text": "2 fundacionmuseosquito.gob.ec  fundacionmuseosquito.gob.ec",
+          "urls": [
+            "http://fundacionmuseosquito.gob.ec"
+          ]
+        },
+        {
+          "text": "2. https://museosquito.gob.ec/espacios/museo-de-la-ciudad/ (28/11/2026).",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-de-la-ciudad/"
+          ]
+        },
+        {
+          "text": "3. https://www.wikidata.org/wiki/Q19896440 — captura 27/11/2026; identidad por verificar.",
+          "urls": [
+            "https://www.wikidata.org/wiki/Q19896440"
+          ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web; 2: Descripción; 3 (candidato): Coordenadas.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q16735822"
       ]
     },
     {
@@ -1365,10 +1800,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Itchimbía",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Av. Gran Colombia s/n. Interior Edificio patrimonial Escuela de Enfermería, junto al Hospital Eugenio Espejo",
+      "phone": "02 321 6335",
+      "website": "https://www.uce.edu.ec/web/muce",
+      "hours": "Días: Lunes a Viernes; Horarios: 9h00 a 15h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -1377,7 +1812,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "02 321 6335"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -1415,14 +1852,42 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 174; Excel Incluidos, EC134.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://museosquito.gob.ec/espacios/museo-de-enfermeria-iralda-benitez-de-nunez/",
           "urls": [
-            "https://museosquito.gob.ec/espacios/museo-de-enfermeria-iralda-benitez-de-nunez/",
-            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-escuela-enfermeria-auw4fonjl",
-            "https://www.uce.edu.ec/web/muce",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://museosquito.gob.ec/espacios/museo-de-enfermeria-iralda-benitez-de-nunez/"
           ]
+        },
+        {
+          "text": "2 https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-escuela-enfermeria-auw4fonjl",
+          "urls": [
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-escuela-enfermeria-auw4fonjl"
+          ]
+        },
+        {
+          "text": "3 https://www.uce.edu.ec/web/muce",
+          "urls": [
+            "https://www.uce.edu.ec/web/muce"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q16735822"
       ]
     },
     {
@@ -1439,10 +1904,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Centro Histórico",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calle García Moreno, entre Espejo y Chile. Palacio de Gobierno [1, 2019]",
+      "phone": "(02) 382 7000 Ext. 7420",
+      "website": "https://www.presidencia.gob.ec/museo/",
+      "hours": "Días: Lunes a Viernes; Horarios: 9h00 a 16h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -1451,7 +1916,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 382 7000 Ext. 7420"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -1489,11 +1956,24 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
-          "urls": [
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
-          ]
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 175; Excel Incluidos, EC135.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q16735822"
       ]
     },
     {
@@ -1510,10 +1990,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Sector La Florida Alta (San Vicente); parroquia por verificar",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Barrio San Vicente de La Florida. Calle Antonio Costas N52-104, entre César Villacrés y Román [1, 2019]",
+      "phone": "(02) 380-3043",
+      "website": "https://museosquito.gob.ec/espacios/museo-de-sitio-la-florida/",
+      "hours": "Días: Miercoles a Domingo; Horarios: 9h00 a 17h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": "Q122840060",
@@ -1528,7 +2008,9 @@
           "identity_confirmed": false
         }
       ],
-      "phones": [],
+      "phones": [
+        "(02) 380-3043"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -1568,13 +2050,42 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 176; Excel Incluidos, EC136.",
+          "urls": []
+        },
+        {
+          "text": "1 https://museosquito.gob.ec/espacios/museo-de-sitio-la-florida/",
           "urls": [
-            "https://museosquito.gob.ec/espacios/museo-de-sitio-la-florida/",
-            "https://www.wikidata.org/wiki/Q122840060",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://museosquito.gob.ec/espacios/museo-de-sitio-la-florida/"
           ]
+        },
+        {
+          "text": "2. https://museosquito.gob.ec/espacios/museo-de-sitio-la-florida/ (28/11/2026).",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-de-sitio-la-florida/"
+          ]
+        },
+        {
+          "text": "3. https://www.wikidata.org/wiki/Q122840060 — captura 27/11/2026; identidad por verificar.",
+          "urls": [
+            "https://www.wikidata.org/wiki/Q122840060"
+          ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Página web; 2: Descripción; 3 (candidato): Coordenadas.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q3329412"
       ]
     },
     {
@@ -1592,10 +2103,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Rumipamba",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calles Nuño de Valderrama s/n y Mariana de Jesús. Una cuadra antes de la Av. Occidental, frente a la Casa de la Música [1, 2019]",
+      "phone": "(02) 224 2313",
+      "website": "https://patrimonio.quito.gob.ec/?p=4994",
+      "hours": "Días: Miércoles a Domingo; Horarios: 9h00 a 17h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -1604,7 +2115,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 224 2313"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -1643,13 +2156,42 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 177; Excel Incluidos, EC137.",
+          "urls": []
+        },
+        {
+          "text": "2. https://museosquito.gob.ec/espacios/parque-arqueologico-y-ecologico-rumipamba/ (28/11/2026).",
           "urls": [
-            "https://museosquito.gob.ec/espacios/parque-arqueologico-y-ecologico-rumipamba/",
-            "https://patrimonio.quito.gob.ec/?p=4994",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://museosquito.gob.ec/espacios/parque-arqueologico-y-ecologico-rumipamba/"
           ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://patrimonio.quito.gob.ec/?p=4994",
+          "urls": [
+            "https://patrimonio.quito.gob.ec/?p=4994"
+          ]
+        },
+        {
+          "text": "2 https://museosquito.gob.ec/espacios/parque-arqueologico-y-ecologico-rumipamba/",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/parque-arqueologico-y-ecologico-rumipamba/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web; 2: Descripción.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q3329412"
       ]
     },
     {
@@ -1709,10 +2251,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Itchimbía (Parque La Alameda)",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Av. Gran Colombia s/n y Av. 10 de Agosto. Interior Parque Alameda [1, 2019]",
+      "phone": "(+593 2) 297 6300 ext. 6801",
+      "website": "https://oaq.epn.edu.ec/",
+      "hours": "Días: Lunes a Viernes; Horarios: 9h00 a 13h00 y de 14h00 a 17h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": "Q2581892",
@@ -1721,7 +2263,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(+593 2) 297 6300 ext. 6801"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -1763,14 +2307,43 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 179; Excel Incluidos, EC139.",
+          "urls": []
+        },
+        {
+          "text": "1 https://oaq.epn.edu.ec/museo/index.php/horario-y-tarifas",
           "urls": [
-            "https://oaq.epn.edu.ec/museo/index.php/horario-y-tarifas",
-            "https://museosquito.gob.ec/espacios/museo-del-observatorio-astronomico-de-quito/",
-            "https://www.facebook.com/OAQEcuador/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://oaq.epn.edu.ec/museo/index.php/horario-y-tarifas"
           ]
+        },
+        {
+          "text": "2. https://museosquito.gob.ec/espacios/museo-del-observatorio-astronomico-de-quito/ (28/11/2026).",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-del-observatorio-astronomico-de-quito/"
+          ]
+        },
+        {
+          "text": "3 https://www.facebook.com/OAQEcuador/",
+          "urls": [
+            "https://www.facebook.com/OAQEcuador/"
+          ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web; 2: Descripción.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q588140",
+        "Q2398990"
       ]
     },
     {
@@ -1830,10 +2403,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Chimbacalle",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Av. Maldonado s/n y Sincholagua [1, 2019]",
+      "phone": "092-399-2100",
+      "website": "https://trenecuador.org/tren-crucero/chimbacalle/",
+      "hours": "Días: Miércoles a Domingo; Horarios: 9h00 a 13h00 y de 14h00 a 16h30",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -1842,7 +2415,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "092-399-2100"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -1881,14 +2456,44 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 181; Excel Incluidos, EC141.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-tren-chimbacalle-cerrado-temporalmente-a5e0a5da2",
           "urls": [
-            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-tren-chimbacalle-cerrado-temporalmente-a5e0a5da2",
-            "https://trenecuador.org/tren-crucero/chimbacalle/",
-            "https://www.facebook.com/FerrocarrilECU/?locale=es_LA",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-tren-chimbacalle-cerrado-temporalmente-a5e0a5da2"
           ]
+        },
+        {
+          "text": "2 https://trenecuador.org/tren-crucero/chimbacalle/",
+          "urls": [
+            "https://trenecuador.org/tren-crucero/chimbacalle/"
+          ]
+        },
+        {
+          "text": "3 https://www.facebook.com/FerrocarrilECU/?locale=es_LA",
+          "urls": [
+            "https://www.facebook.com/FerrocarrilECU/?locale=es_LA"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q16735822",
+        "Q588140",
+        "Q2398990"
       ]
     },
     {
@@ -1905,10 +2510,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Mariscal Sucre",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Av. 12 de Octubre y Av. Patria. Edificio Casa de la Cultura Ecuatoriana",
+      "phone": "(02) 290-2259",
+      "website": "https://www.museos-cce.com/",
+      "hours": "Días: Martes a Sabado; Horarios: De martes a sábado de 9h00 a 16h30",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -1917,7 +2522,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 290-2259"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -1955,14 +2562,42 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 182; Excel Incluidos, EC142.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://www.gob.ec/cce/tramites/acceso-visitas-guiadas-museos-cce",
           "urls": [
-            "https://www.gob.ec/cce/tramites/acceso-visitas-guiadas-museos-cce",
-            "https://www.gob.ec/cce/tramites/acceso-colecciones-museos-cce",
-            "https://www.museos-cce.com/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://www.gob.ec/cce/tramites/acceso-visitas-guiadas-museos-cce"
           ]
+        },
+        {
+          "text": "2 https://www.gob.ec/cce/tramites/acceso-colecciones-museos-cce",
+          "urls": [
+            "https://www.gob.ec/cce/tramites/acceso-colecciones-museos-cce"
+          ]
+        },
+        {
+          "text": "3 https://www.museos-cce.com/",
+          "urls": [
+            "https://www.museos-cce.com/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q12104174"
       ]
     },
     {
@@ -1979,10 +2614,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Centro Histórico",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calles Venezuela y Antonio Ante. Interior Instituto Nacional Mejía [1, 2019]",
+      "phone": "(02) 258-3412",
+      "website": "https://www.facebook.com/BARCOFFEMEJIA/",
+      "hours": "Días: Lunes a Viernes; Horarios: 9h00 a 18h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -1991,7 +2626,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 258-3412"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -2029,14 +2666,42 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 183; Excel Incluidos, EC143.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/etnografico-mejia-cerrado-temporalmente-a1cbed84a",
           "urls": [
-            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/etnografico-mejia-cerrado-temporalmente-a1cbed84a",
-            "https://museosquito.wordpress.com/contactos/",
-            "http://museosdequito-nadiapovea.blogspot.com/p/museo-etnografico-jose-mejia-lequerica.html",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/etnografico-mejia-cerrado-temporalmente-a1cbed84a"
           ]
+        },
+        {
+          "text": "2 https://museosquito.wordpress.com/contactos/",
+          "urls": [
+            "https://museosquito.wordpress.com/contactos/"
+          ]
+        },
+        {
+          "text": "3 http://museosdequito-nadiapovea.blogspot.com/p/museo-etnografico-jose-mejia-lequerica.html",
+          "urls": [
+            "http://museosdequito-nadiapovea.blogspot.com/p/museo-etnografico-jose-mejia-lequerica.html"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q12104174"
       ]
     },
     {
@@ -2137,10 +2802,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Iñaquito (barrio Bellavista)",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Sector Bellavista. Calles Mariano Calvache E18-94 y Lorenzo Chávez [1, 2019]",
+      "phone": "(02) 244-6455",
+      "website": "https://www.guayasamin.org/",
+      "hours": "Días: Lunes a Sábado; Horarios: 9h30 a 16h45",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -2149,7 +2814,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 244-6455"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -2187,14 +2854,43 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 186; Excel Incluidos, EC146.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://www.guayasamin.org/contacto.html",
           "urls": [
-            "https://www.guayasamin.org/contacto.html",
-            "https://www.instagram.com/fundacion.guayasamin/",
-            "https://museosquito.gob.ec/espacios/fundacion-guayasamin/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://www.guayasamin.org/contacto.html"
           ]
+        },
+        {
+          "text": "2 https://www.instagram.com/fundacion.guayasamin/",
+          "urls": [
+            "https://www.instagram.com/fundacion.guayasamin/"
+          ]
+        },
+        {
+          "text": "3 https://museosquito.gob.ec/espacios/fundacion-guayasamin/",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/fundacion-guayasamin/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q3329412",
+        "Q207694"
       ]
     },
     {
@@ -2381,10 +3077,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Chimbacalle",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Entrada por las Calles Sincholagua y Maldonado. Calles Tababela OE1-60 y Antonio de la Torre [1, 2019]",
+      "phone": "(02) 381-3340",
+      "website": "https://fundacionmuseosquito.gob.ec/museo-interactivo-de-ciencia/",
+      "hours": "Días: Miércoles a Viernes; Horarios: 8h00 a 16h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": "https://fundacionmuseosquito.gob.ec/museo-interactivo-de-ciencia/",
       "qidCandidate": null,
@@ -2393,7 +3089,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 381-3340"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -2433,15 +3131,49 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 191; Excel Incluidos, EC151.",
+          "urls": []
+        },
+        {
+          "text": "2. https://fundacionmuseosquito.gob.ec/quienes-somos/ (28/11/2026).",
           "urls": [
-            "https://fundacionmuseosquito.gob.ec/quienes-somos/",
-            "https://fundacionmuseosquito.gob.ec/museo-interactivo-de-ciencia/",
-            "https://tienda.fundacionmuseosquito.gob.ec/producto/museo-interactivo-de-ciencia/",
-            "https://museosquito.gob.ec/espacios/museo-interactivo-de-ciencia/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://fundacionmuseosquito.gob.ec/quienes-somos/"
           ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://fundacionmuseosquito.gob.ec/museo-interactivo-de-ciencia/",
+          "urls": [
+            "https://fundacionmuseosquito.gob.ec/museo-interactivo-de-ciencia/"
+          ]
+        },
+        {
+          "text": "2 https://tienda.fundacionmuseosquito.gob.ec/producto/museo-interactivo-de-ciencia/",
+          "urls": [
+            "https://tienda.fundacionmuseosquito.gob.ec/producto/museo-interactivo-de-ciencia/"
+          ]
+        },
+        {
+          "text": "3 https://museosquito.gob.ec/espacios/museo-interactivo-de-ciencia/",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-interactivo-de-ciencia/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web; 2: Descripción.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q588140",
+        "Q2398990"
       ]
     },
     {
@@ -2459,10 +3191,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Mariscal Sucre",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Av. 12 de Octubre 1076 y Vicente Ramón Roca. 2do Piso Edificio del Centro Cultural de la PUCE [1, 2019]",
+      "phone": "092-299-1700",
+      "website": "https://www.puce.edu.ec/centro-cultural/museo-jacinto-jijon-y-caamano/",
+      "hours": "Días: Lunes a Viernes; Horarios: 9h00 a 15h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": "Q111164741",
@@ -2471,7 +3203,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "092-299-1700"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -2512,15 +3246,50 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 192; Excel Incluidos, EC152.",
+          "urls": []
+        },
+        {
+          "text": "3. https://www.wikidata.org/wiki/Q111164741 — captura 27/11/2026; identidad por verificar.",
           "urls": [
-            "https://www.wikidata.org/wiki/Q111164741",
-            "https://www.puce.edu.ec/centro-cultural/museo-jacinto-jijon-y-caamano/",
-            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-jacinto-jijon-caamano-puce-ae29de674",
-            "https://www.puce.edu.ec/investigacion/public/centroC/MUSEOS-001-PUCE",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://www.wikidata.org/wiki/Q111164741"
           ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://www.puce.edu.ec/centro-cultural/museo-jacinto-jijon-y-caamano/",
+          "urls": [
+            "https://www.puce.edu.ec/centro-cultural/museo-jacinto-jijon-y-caamano/"
+          ]
+        },
+        {
+          "text": "2 https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-jacinto-jijon-caamano-puce-ae29de674",
+          "urls": [
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-jacinto-jijon-caamano-puce-ae29de674"
+          ]
+        },
+        {
+          "text": "3 https://www.puce.edu.ec/investigacion/public/centroC/MUSEOS-001-PUCE",
+          "urls": [
+            "https://www.puce.edu.ec/investigacion/public/centroC/MUSEOS-001-PUCE"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q3329412",
+        "Q207694",
+        "Q16735822"
       ]
     },
     {
@@ -2537,10 +3306,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Centro Histórico",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calle García Moreno N2-60, entre Sucre y Bolívar [1, 2019]",
+      "phone": "(02) 258 0103",
+      "website": "https://museosquito.gob.ec/espacios/casa-museo-maria-augusta-urrutia/",
+      "hours": "Días: Martes a Domingo; Horarios: 9h00 a 17h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -2549,7 +3318,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 258 0103"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -2587,14 +3358,43 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 193; Excel Incluidos, EC153.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://museosquito.gob.ec/espacios/casa-museo-maria-augusta-urrutia/",
           "urls": [
-            "https://museosquito.gob.ec/espacios/casa-museo-maria-augusta-urrutia/",
-            "https://fmdj.org/cultura1.html",
-            "https://www.instagram.com/museourrutia/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://museosquito.gob.ec/espacios/casa-museo-maria-augusta-urrutia/"
           ]
+        },
+        {
+          "text": "2 https://fmdj.org/cultura1.html",
+          "urls": [
+            "https://fmdj.org/cultura1.html"
+          ]
+        },
+        {
+          "text": "3 https://www.instagram.com/museourrutia/",
+          "urls": [
+            "https://www.instagram.com/museourrutia/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q207694",
+        "Q16735822"
       ]
     },
     {
@@ -2611,10 +3411,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Centro Histórico",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calle García Moreno N3-151 y Pasaje Espejo [1, 2019]",
+      "phone": "(02) 395 2300",
+      "website": "https://cultura.quito.gob.ec/",
+      "hours": "Días: Lunes a Domingo; Horarios: 09h30 a 16h30",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": "Q18418370",
@@ -2623,7 +3423,9 @@
       "originalInclusion": "Excluido — arte",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 395 2300"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -2685,16 +3487,51 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 194, EC154. 2. https://museosquito.gob.ec/espacios/centro-cultural-metropolitano/  3. https://www.quitoinforma.gob.ec/2025/01/09/el-arte-y-la-memoria-componen-varias-exposiciones-del-centro-cultural-metropolitano/",
           "urls": [
             "https://museosquito.gob.ec/espacios/centro-cultural-metropolitano/",
-            "https://www.quitoinforma.gob.ec/2025/01/09/el-arte-y-la-memoria-componen-varias-exposiciones-del-centro-cultural-metropolitano/",
-            "https://www.facebook.com/centroculturalq/",
-            "https://cultura.quito.gob.ec/?p=5651",
-            "https://pichinchaesturismo.com/es-ec/pichincha/quito/galerias-centros-culturales/centro-cultural-metropolitano-quito-a3d9bposy",
+            "https://www.quitoinforma.gob.ec/2025/01/09/el-arte-y-la-memoria-componen-varias-exposiciones-del-centro-cultural-metropolitano/"
+          ]
+        },
+        {
+          "text": "Contacto y horarios históricos; verificar antes de usar. QID pendiente. Entidad distinta del Museo Alberto Mena Caamaño.",
+          "urls": []
+        },
+        {
+          "text": "1 https://www.facebook.com/centroculturalq/",
+          "urls": [
+            "https://www.facebook.com/centroculturalq/"
+          ]
+        },
+        {
+          "text": "2 https://cultura.quito.gob.ec/?p=5651",
+          "urls": [
+            "https://cultura.quito.gob.ec/?p=5651"
+          ]
+        },
+        {
+          "text": "3 https://pichinchaesturismo.com/es-ec/pichincha/quito/galerias-centros-culturales/centro-cultural-metropolitano-quito-a3d9bposy",
+          "urls": [
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/galerias-centros-culturales/centro-cultural-metropolitano-quito-a3d9bposy"
+          ]
+        },
+        {
+          "text": "Fuente general del directorio: https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+          "urls": [
             "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
           ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Año de fundación, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Página web; 2, 3: Tipo de museo, Descripción, Exposición principal.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q1329623"
       ]
     },
     {
@@ -2839,10 +3676,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Mariscal Sucre",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Av. Patria, entre Av. 12 de Octubre y Av. 6 de Diciembre. Edificio CCE Bejamín Carrión [1, 2019]",
+      "phone": "0996 854 0043",
+      "website": "https://muna.culturaypatrimonio.gob.ec/contacto/",
+      "hours": "Días: Martes a Sábados; Horarios: 10h00 a 17h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": "Q17374407",
@@ -2857,7 +3694,9 @@
           "identity_confirmed": false
         }
       ],
-      "phones": [],
+      "phones": [
+        "0996 854 0043"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -2899,15 +3738,51 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 198; Excel Incluidos, EC158.",
+          "urls": []
+        },
+        {
+          "text": "3. https://www.wikidata.org/wiki/Q17374407 — captura 27/11/2026; identidad por verificar.",
           "urls": [
-            "https://www.wikidata.org/wiki/Q17374407",
-            "https://museosquito.gob.ec/espacios/museo-nacional-del-ecuador/",
-            "https://muna.culturaypatrimonio.gob.ec/contacto/",
-            "https://www.culturaypatrimonio.gob.ec/museo-nacional-quito-provincia-de-pichincha/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://www.wikidata.org/wiki/Q17374407"
           ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://museosquito.gob.ec/espacios/museo-nacional-del-ecuador/",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-nacional-del-ecuador/"
+          ]
+        },
+        {
+          "text": "2 https://muna.culturaypatrimonio.gob.ec/contacto/",
+          "urls": [
+            "https://muna.culturaypatrimonio.gob.ec/contacto/"
+          ]
+        },
+        {
+          "text": "3 https://www.culturaypatrimonio.gob.ec/museo-nacional-quito-provincia-de-pichincha/",
+          "urls": [
+            "https://www.culturaypatrimonio.gob.ec/museo-nacional-quito-provincia-de-pichincha/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web; 3 (candidato): Coordenadas.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q207694",
+        "Q16735822",
+        "Q5473425",
+        "Q3329412"
       ]
     },
     {
@@ -2925,10 +3800,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Centro Histórico",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calles Sodiro y Valparaíso. Antiguo Hospital Eugenio Espejo. Pabellón 5 del Centro de Convenciones [1, 2019]",
+      "phone": "0996 854 0043",
+      "website": "https://muna.culturaypatrimonio.gob.ec/contacto/",
+      "hours": "Días: Martes a Sábado; Horarios: 10h00 a 17h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": "https://www.salud.gob.ec/la-historia-y-evolucion-de-la-medicina-nacional-en-un-solo-museo/",
       "qidCandidate": "Q5334343",
@@ -2937,7 +3812,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "0996 854 0043"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -2978,15 +3855,49 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 199; Excel Incluidos, EC159.",
+          "urls": []
+        },
+        {
+          "text": "3. https://www.wikidata.org/wiki/Q5334343 — captura 27/11/2026; identidad por verificar.",
           "urls": [
-            "https://www.wikidata.org/wiki/Q5334343",
-            "https://museosquito.gob.ec/espacios/museo-nacional-del-ecuador/",
-            "https://muna.culturaypatrimonio.gob.ec/contacto/",
-            "https://www.culturaypatrimonio.gob.ec/museo-nacional-quito-provincia-de-pichincha/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://www.wikidata.org/wiki/Q5334343"
           ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://museosquito.gob.ec/espacios/museo-nacional-del-ecuador/",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-nacional-del-ecuador/"
+          ]
+        },
+        {
+          "text": "2 https://muna.culturaypatrimonio.gob.ec/contacto/",
+          "urls": [
+            "https://muna.culturaypatrimonio.gob.ec/contacto/"
+          ]
+        },
+        {
+          "text": "3 https://www.culturaypatrimonio.gob.ec/museo-nacional-quito-provincia-de-pichincha/",
+          "urls": [
+            "https://www.culturaypatrimonio.gob.ec/museo-nacional-quito-provincia-de-pichincha/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q3329663",
+        "Q16735822"
       ]
     },
     {
@@ -3004,10 +3915,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Centro Histórico",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calles García Moreno s/n y Sucre (esquina) [1, 2019]",
+      "phone": "(593) 02 3938-600",
+      "website": "https://museodelamoneda.bce.fin.ec/",
+      "hours": "Días: -; Horarios: De martes a viernes de 9h00 a 17h00 Sábado, domingo y feriados de 10h00 a 16h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": "Q56324110",
@@ -3016,7 +3927,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(593) 02 3938-600"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -3057,14 +3970,42 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 200; Excel Incluidos, EC160.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://museodelamoneda.bce.fin.ec/index.php/contacto.html",
           "urls": [
-            "https://museodelamoneda.bce.fin.ec/index.php/contacto.html",
-            "https://museodelamoneda.bce.fin.ec/",
-            "https://www.facebook.com/museobce/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://museodelamoneda.bce.fin.ec/index.php/contacto.html"
           ]
+        },
+        {
+          "text": "2 https://museodelamoneda.bce.fin.ec/",
+          "urls": [
+            "https://museodelamoneda.bce.fin.ec/"
+          ]
+        },
+        {
+          "text": "3 https://www.facebook.com/museobce/",
+          "urls": [
+            "https://www.facebook.com/museobce/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q16735822"
       ]
     },
     {
@@ -3082,10 +4023,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Mariscal Sucre",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Avenida Colón E10-53 y Caamaño [1, 2019]",
+      "phone": "(593) 02 3938-600",
+      "website": "https://museodelamoneda.bce.fin.ec/",
+      "hours": "Días: Martes a Viernes; Horarios: 9h00 a 17h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -3094,7 +4035,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(593) 02 3938-600"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -3133,14 +4076,44 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 201; Excel Incluidos, EC161.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://museodelamoneda.bce.fin.ec/index.php/contacto.html",
           "urls": [
-            "https://museodelamoneda.bce.fin.ec/index.php/contacto.html",
-            "https://museodelamoneda.bce.fin.ec/",
-            "https://www.facebook.com/museobce/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://museodelamoneda.bce.fin.ec/index.php/contacto.html"
           ]
+        },
+        {
+          "text": "2 https://museodelamoneda.bce.fin.ec/",
+          "urls": [
+            "https://museodelamoneda.bce.fin.ec/"
+          ]
+        },
+        {
+          "text": "3 https://www.facebook.com/museobce/",
+          "urls": [
+            "https://www.facebook.com/museobce/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q207694",
+        "Q3329412",
+        "Q12104174"
       ]
     },
     {
@@ -3157,10 +4130,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Itchimbía",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Sector El Dorado. Av. Seniergues E4-676 y General Telmo Paz y Miño [1, 2019]",
+      "phone": "+593 2 397-5100",
+      "website": "http://www.geograficomilitar.gob.ec/productos-y-servicios/",
+      "hours": "Días: Lunes a Viernes; Horarios: 8h00 a 16h30",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -3169,7 +4142,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "+593 2 397-5100"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -3208,14 +4183,42 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 202; Excel Incluidos, EC162.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 http://www.geograficomilitar.gob.ec/",
           "urls": [
-            "http://www.geograficomilitar.gob.ec/",
-            "http://www.geograficomilitar.gob.ec/centro-cultural-pedro-vicente-maldonado-planetario/",
-            "https://www.facebook.com/GeograficoMilitarEcuador/posts/-%F0%9D%90%95%F0%9D%90%A2%F0%9D%90%AC%F0%9D%90%A2%F0%9D%90%AD%F0%9D%90%9A-%F0%9D%90%9E%F0%9D%90%A5-%F0%9D%90%8F%F0%9D%90%A5%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%AD%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%A2%F0%9D%90%A8-%F0%9D%90%9D%F0%9D%90%9E%F0%9D%90%A5-%F0%9D%90%88%F0%9D%90%86%F0%9D%90%8C-a-partir-del-20-de-julio-de-2026-%F0%9D%90%87%F0%9D%90%A8%F0%9D%90%AB%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%AC-%F0%9D%90%9D%F0%9D%90%9E-%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%9C/1363151232629838/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "http://www.geograficomilitar.gob.ec/"
           ]
+        },
+        {
+          "text": "2 http://www.geograficomilitar.gob.ec/centro-cultural-pedro-vicente-maldonado-planetario/",
+          "urls": [
+            "http://www.geograficomilitar.gob.ec/centro-cultural-pedro-vicente-maldonado-planetario/"
+          ]
+        },
+        {
+          "text": "3 https://www.facebook.com/GeograficoMilitarEcuador/posts/-%F0%9D%90%95%F0%9D%90%A2%F0%9D%90%AC%F0%9D%90%A2%F0%9D%90%AD%F0%9D%90%9A-%F0%9D%90%9E%F0%9D%90%A5-%F0%9D%90%8F%F0%9D%90%A5%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%AD%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%A2%F0%9D%90%A8-%F0%9D%90%9D%F0%9D%90%9E%F0%9D%90%A5-%F0%9D%90%88%F0%9D%90%86%F0%9D%90%8C-a-partir-del-20-de-julio-de-2026-%F0%9D%90%87%F0%9D%90%A8%F0%9D%90%AB%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%AC-%F0%9D%90%9D%F0%9D%90%9E-%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%9C/1363151232629838/",
+          "urls": [
+            "https://www.facebook.com/GeograficoMilitarEcuador/posts/-%F0%9D%90%95%F0%9D%90%A2%F0%9D%90%AC%F0%9D%90%A2%F0%9D%90%AD%F0%9D%90%9A-%F0%9D%90%9E%F0%9D%90%A5-%F0%9D%90%8F%F0%9D%90%A5%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%AD%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%A2%F0%9D%90%A8-%F0%9D%90%9D%F0%9D%90%9E%F0%9D%90%A5-%F0%9D%90%88%F0%9D%90%86%F0%9D%90%8C-a-partir-del-20-de-julio-de-2026-%F0%9D%90%87%F0%9D%90%A8%F0%9D%90%AB%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%AC-%F0%9D%90%9D%F0%9D%90%9E-%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%9C/1363151232629838/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q148319"
       ]
     },
     {
@@ -3233,10 +4236,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Iñaquito",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Sector la Carolina. Av. Orellana y Amazonas (esquina). Interior del Colegio Militar N° 1 Eloy Alfaro [1, 2019]",
+      "phone": "(593) 2 398-0800",
+      "website": "https://comil1.gescolar.ec/",
+      "hours": "Días: Lunes a Sábado; Horarios: 9h00 a 17h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -3245,7 +4248,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(593) 2 398-0800"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -3284,14 +4289,44 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 203; Excel Incluidos, EC163.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-templete-heroes-aaap8l73n",
           "urls": [
-            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-templete-heroes-aaap8l73n",
-            "https://comil1.gescolar.ec/",
-            "https://museos.culturaypatrimonio.gob.ec/siem/index.php/museos/catastro/category/241-193museotempletedelosheroesnacionalescolegiomilitareloy",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-templete-heroes-aaap8l73n"
           ]
+        },
+        {
+          "text": "2 https://comil1.gescolar.ec/",
+          "urls": [
+            "https://comil1.gescolar.ec/"
+          ]
+        },
+        {
+          "text": "3 https://museos.culturaypatrimonio.gob.ec/siem/index.php/museos/catastro/category/241-193museotempletedelosheroesnacionalescolegiomilitareloy",
+          "urls": [
+            "https://museos.culturaypatrimonio.gob.ec/siem/index.php/museos/catastro/category/241-193museotempletedelosheroesnacionalescolegiomilitareloy"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q207694",
+        "Q3329412",
+        "Q16735822"
       ]
     },
     {
@@ -3308,10 +4343,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "La Libertad",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Sector Cima de La Libertad. Av. De Los Libertadores OE13-997 [1, 2019]",
+      "phone": "+593 2-228-8733",
+      "website": "https://museosquito.gob.ec/espacios/museo-templo-de-la-patria/",
+      "hours": "Días: Martes a Domingo; Horarios: 9h00 a 16h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": "Q131313857",
@@ -3320,7 +4355,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "+593 2-228-8733"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -3360,13 +4397,36 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 204; Excel Incluidos, EC164.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://museosquito.gob.ec/espacios/museo-templo-de-la-patria/",
           "urls": [
-            "https://museosquito.gob.ec/espacios/museo-templo-de-la-patria/",
-            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-templo-patria-cima-libertad-aa516710a",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://museosquito.gob.ec/espacios/museo-templo-de-la-patria/"
           ]
+        },
+        {
+          "text": "2 https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-templo-patria-cima-libertad-aa516710a",
+          "urls": [
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-templo-patria-cima-libertad-aa516710a"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q16735822"
       ]
     },
     {
@@ -3423,10 +4483,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Belisario Quevedo",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Ciudadela Universitaria. Av. Universitaria s/n y Av. América, junto al Teatro Universitario [1, 2019]",
+      "phone": "(02) 321-6335",
+      "website": "https://www.uce.edu.ec/web/muce",
+      "hours": "Días: Lunes a Viernes; Horarios: 9h00 a 17h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -3435,7 +4495,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 321-6335"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -3471,14 +4533,43 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 206; Excel Incluidos, EC166.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://www.uce.edu.ec/web/muce",
           "urls": [
-            "https://www.uce.edu.ec/web/muce",
-            "https://elmuce.wordpress.com/contact/",
-            "https://pichinchaesturismo.com/es-ec/pichincha/quito/galerias-centros-culturales/centro-cultural-museo-universitario-aqb2io1mc",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://www.uce.edu.ec/web/muce"
           ]
+        },
+        {
+          "text": "2 https://elmuce.wordpress.com/contact/",
+          "urls": [
+            "https://elmuce.wordpress.com/contact/"
+          ]
+        },
+        {
+          "text": "3 https://pichinchaesturismo.com/es-ec/pichincha/quito/galerias-centros-culturales/centro-cultural-museo-universitario-aqb2io1mc",
+          "urls": [
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/galerias-centros-culturales/centro-cultural-museo-universitario-aqb2io1mc"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q588140",
+        "Q2398990"
       ]
     },
     {
@@ -3495,10 +4586,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Mariscal Sucre",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Av. 12 de Octubre y Carrión, 3er Piso del Centro Cultural PUCE [1, 2019]",
+      "phone": "(02) 299 1681",
+      "website": "https://www.puce.edu.ec/centro-cultural/museo-weilbauer/",
+      "hours": "Días: Lunes a Viernes; Horarios: 9h00 a 16h30",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": "Q111109459",
@@ -3507,7 +4598,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 299 1681"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -3547,14 +4640,48 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 207; Excel Incluidos, EC167.",
+          "urls": []
+        },
+        {
+          "text": "2. https://museosquito.gob.ec/espacios/museo-arqueologico-weilbauer-porras/ (28/11/2026).",
           "urls": [
-            "https://museosquito.gob.ec/espacios/museo-arqueologico-weilbauer-porras/",
-            "https://www.wikidata.org/wiki/Q111109459",
-            "https://conexion.puce.edu.ec/vive-una-experiencia-sensorial-en-el-museo-weilbauer/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://museosquito.gob.ec/espacios/museo-arqueologico-weilbauer-porras/"
           ]
+        },
+        {
+          "text": "3. https://www.wikidata.org/wiki/Q111109459 — captura 27/11/2026; identidad por verificar.",
+          "urls": [
+            "https://www.wikidata.org/wiki/Q111109459"
+          ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "4 https://museosquito.gob.ec/espacios/museo-arqueologico-weilbauer-porras/",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-arqueologico-weilbauer-porras/"
+          ]
+        },
+        {
+          "text": "5 https://conexion.puce.edu.ec/vive-una-experiencia-sensorial-en-el-museo-weilbauer/",
+          "urls": [
+            "https://conexion.puce.edu.ec/vive-una-experiencia-sensorial-en-el-museo-weilbauer/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web; 2: Descripción.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q3329412"
       ]
     },
     {
@@ -3573,10 +4700,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "San Juan",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Barrio El Placer. Calle El Placer OE11-271 [1, 2019]",
+      "phone": "(02) 381 3340",
+      "website": "https://fundacionmuseosquito.gob.ec/yaku-parque-museo-del-agua/",
+      "hours": "Días: Martes a Viernes; Horarios: 8h00 a 16h30",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": "https://fundacionmuseosquito.gob.ec/quienes-somos/",
       "qidCandidate": null,
@@ -3585,7 +4712,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 381 3340"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -3625,15 +4754,49 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 208; Excel Incluidos, EC168.",
+          "urls": []
+        },
+        {
+          "text": "2. https://fundacionmuseosquito.gob.ec/quienes-somos/ (28/11/2026).",
           "urls": [
-            "https://fundacionmuseosquito.gob.ec/quienes-somos/",
-            "https://fundacionmuseosquito.gob.ec/yaku-parque-museo-del-agua/",
-            "https://tienda.fundacionmuseosquito.gob.ec/producto/yaku-parque-museo-del-agua/",
-            "https://www.facebook.com/yakuquito/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://fundacionmuseosquito.gob.ec/quienes-somos/"
           ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://fundacionmuseosquito.gob.ec/yaku-parque-museo-del-agua/",
+          "urls": [
+            "https://fundacionmuseosquito.gob.ec/yaku-parque-museo-del-agua/"
+          ]
+        },
+        {
+          "text": "2 https://tienda.fundacionmuseosquito.gob.ec/producto/yaku-parque-museo-del-agua/",
+          "urls": [
+            "https://tienda.fundacionmuseosquito.gob.ec/producto/yaku-parque-museo-del-agua/"
+          ]
+        },
+        {
+          "text": "3 https://www.facebook.com/yakuquito/",
+          "urls": [
+            "https://www.facebook.com/yakuquito/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Año de fundación, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web; 2: Descripción.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q588140",
+        "Q1970365"
       ]
     },
     {
@@ -3693,10 +4856,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Nanegalito",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Noroccidente de la Provincia de Pichincha. Vía la Armenia - Pacto, Km. 65 [1, 2019]",
+      "phone": "(02) 362 9605",
+      "website": "https://patrimonio.quito.gob.ec/?p=4991",
+      "hours": "Días: Miércoles a Domingo; Horarios: 9h00 a 17h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -3705,7 +4868,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 362 9605"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -3744,14 +4909,43 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 210; Excel Incluidos, EC170.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://patrimonio.quito.gob.ec/?p=4991",
           "urls": [
-            "https://patrimonio.quito.gob.ec/?p=4991",
-            "https://museosquito.gob.ec/espacios/complejo-arqueologico-tulipe/",
-            "https://www.facebook.com/patrimonioquito/posts/museospatrimonio-empez%C3%B3-el-feriado-y-estamos-listos-para-recibirte-en-nuestros-m/1622079353282975/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://patrimonio.quito.gob.ec/?p=4991"
           ]
+        },
+        {
+          "text": "2 https://museosquito.gob.ec/espacios/complejo-arqueologico-tulipe/",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/complejo-arqueologico-tulipe/"
+          ]
+        },
+        {
+          "text": "3 https://www.facebook.com/patrimonioquito/posts/museospatrimonio-empez%C3%B3-el-feriado-y-estamos-listos-para-recibirte-en-nuestros-m/1622079353282975/",
+          "urls": [
+            "https://www.facebook.com/patrimonioquito/posts/museospatrimonio-empez%C3%B3-el-feriado-y-estamos-listos-para-recibirte-en-nuestros-m/1622079353282975/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q3329412",
+        "Q12104174"
       ]
     },
     {
@@ -3768,10 +4962,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "San Antonio de Pichincha",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Av. Manuel Córdova Galarza Km. 13y1/2 y Av. Equinoccial. Complejo Turístico Ciudad Mitad del Mundo [1, 2019]",
+      "phone": "+593 2-239-4803",
+      "website": "https://mitaddelmundo.gob.ec/",
+      "hours": "Días: Lunes a  Domingos; Horarios: 9h00 a 17h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -3780,7 +4974,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "+593 2-239-4803"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -3818,13 +5014,38 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 212; Excel Incluidos, EC172.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://mitaddelmundo.gob.ec/contacto/",
           "urls": [
-            "https://mitaddelmundo.gob.ec/contacto/",
-            "https://mitaddelmundo.gob.ec/tienda-boletos/entrada-a-ciudad-mitad-del-mundo/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://mitaddelmundo.gob.ec/contacto/"
           ]
+        },
+        {
+          "text": "2 https://mitaddelmundo.gob.ec/tienda-boletos/entrada-a-ciudad-mitad-del-mundo/",
+          "urls": [
+            "https://mitaddelmundo.gob.ec/tienda-boletos/entrada-a-ciudad-mitad-del-mundo/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q12104174",
+        "Q588140",
+        "Q2398990"
       ]
     },
     {
@@ -3841,10 +5062,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "San Antonio de Pichincha",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Av. Manuel Córdova Galarza OE1-139. Vía a Calacalí, a 200 metros del Redondel Mitad del Mundo [1, 2019]",
+      "phone": "+593 2-239-5122",
+      "website": "https://www.facebook.com/museointinan/?locale=es_LA",
+      "hours": "Días: Lunes a Domingo; Horarios: 9h30 a 17h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": "Q21869596",
@@ -3859,7 +5080,9 @@
           "identity_confirmed": false
         }
       ],
-      "phones": [],
+      "phones": [
+        "+593 2-239-5122"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -3899,16 +5122,55 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 213; Excel Incluidos, EC173.",
+          "urls": []
+        },
+        {
+          "text": "2. https://museosquito.gob.ec/espacios/museo-de-sitio-intinan/ (28/11/2026).",
           "urls": [
-            "https://museosquito.gob.ec/espacios/museo-de-sitio-intinan/",
-            "https://www.wikidata.org/wiki/Q21869596",
-            "https://www.facebook.com/museointinan/?locale=es_LA",
-            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-intinan-mitad-mundo-aaeaa5de2",
-            "https://www.instagram.com/museo_intinan/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://museosquito.gob.ec/espacios/museo-de-sitio-intinan/"
           ]
+        },
+        {
+          "text": "3. https://www.wikidata.org/wiki/Q21869596 — captura 27/11/2026; identidad por verificar.",
+          "urls": [
+            "https://www.wikidata.org/wiki/Q21869596"
+          ]
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://www.facebook.com/museointinan/?locale=es_LA",
+          "urls": [
+            "https://www.facebook.com/museointinan/?locale=es_LA"
+          ]
+        },
+        {
+          "text": "2 https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-intinan-mitad-mundo-aaeaa5de2",
+          "urls": [
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-intinan-mitad-mundo-aaeaa5de2"
+          ]
+        },
+        {
+          "text": "3 https://www.instagram.com/museo_intinan/",
+          "urls": [
+            "https://www.instagram.com/museo_intinan/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web; 2: Descripción; 3 (candidato): Coordenadas.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q12104174",
+        "Q5473425"
       ]
     },
     {
@@ -3967,10 +5229,10 @@
       "canton": "Quito",
       "city": "Quito",
       "parish": "Centro Histórico",
-      "address": null,
-      "phone": null,
-      "website": null,
-      "hours": null,
+      "address": "Calles Bolívar y García Moreno (esquina) [1, 2019]",
+      "phone": "(02) 382-7000",
+      "website": "https://www.museopasillo.gob.ec/",
+      "hours": "Días: Lunes a Viernes; Horarios: 9h00 a 16h00",
       "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
       "additionalSource": null,
       "qidCandidate": null,
@@ -3979,7 +5241,9 @@
       "originalInclusion": "Incluido — educativo",
       "identityConfirmed": false,
       "coordinatesCandidate": [],
-      "phones": [],
+      "phones": [
+        "(02) 382-7000"
+      ],
       "contactVerified": false,
       "historical": true,
       "sourceDate": "2019",
@@ -4017,14 +5281,42 @@
       "wordBaseline": {},
       "researchSources": [
         {
-          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "text": "Fuentes y referencias originales",
+          "urls": []
+        },
+        {
+          "text": "Fuentes y revisión: 1. Directorio Nacional de Museos 2019, p. 215; Excel Incluidos, EC175.",
+          "urls": []
+        },
+        {
+          "text": "Datos históricos y traducciones de trabajo; confirmar antes de publicar.",
+          "urls": []
+        },
+        {
+          "text": "1 https://www.museopasillo.gob.ec/contacto/",
           "urls": [
-            "https://www.museopasillo.gob.ec/contacto/",
-            "https://www.gob.ec/pr/tramites/ingreso-museos-presidencia-republica-0",
-            "https://www.instagram.com/museopasilloec/",
-            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+            "https://www.museopasillo.gob.ec/contacto/"
           ]
+        },
+        {
+          "text": "2 https://www.gob.ec/pr/tramites/ingreso-museos-presidencia-republica-0",
+          "urls": [
+            "https://www.gob.ec/pr/tramites/ingreso-museos-presidencia-republica-0"
+          ]
+        },
+        {
+          "text": "3 https://www.instagram.com/museopasilloec/",
+          "urls": [
+            "https://www.instagram.com/museopasilloec/"
+          ]
+        },
+        {
+          "text": "Referencias por campo (numeración original): 1 (2019): Etiqueta, Tipo de museo, Entidad territorial (parroquia), Año de fundación, Descripción, Días, Horarios, Tarifa adultos, Tarifa estudiantes, Tarifa especial, Teléfono, Correo electrónico, Página web.",
+          "urls": []
         }
+      ],
+      "wordClassificationQids": [
+        "Q16735822"
       ]
     }
   ],
@@ -4138,7 +5430,7 @@
       "Estado": "Hipótesis; no editar"
     }
   ],
-  "public_profile": "factual-minimum-v1",
+  "public_profile": "institutional-documented-v2",
   "report": {
     "historical": 61,
     "included": 41,

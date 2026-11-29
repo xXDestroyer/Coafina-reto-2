@@ -1,3 +1,5 @@
+> Actualización de referencia: [restauración del Word definitivo](docs/institutional-restoration-report.md). El equipo confirmó autoría y publicación CC BY 4.0 de sus descripciones/exposiciones. Se conservan literalmente 1.458 valores no vacíos, incluidos contactos y operación; las exclusiones generales del perfil mínimo descritas abajo son históricas.
+
 > Estado vigente de cierre (29/11/2026): [informe](docs/project-closing-report.md), [hechos para el pitch](docs/pitch-facts.md), [derechos del perfil público](docs/public-release-rights.md) y [despliegue A/B](docs/deploy-public.md). **41 instituciones, 29 candidatos únicos, 0 verificados por el equipo.** Cinco instituciones reúnen siete acciones con respaldo documental; una octava acción requiere evidencia territorial. El perfil factual público pasa `build:release`; los documentos originales siguen internos. No se ha publicado ni desplegado este cierre.
 
 # Mapa Vivo

@@ -14,7 +14,7 @@ for(const path of all){const name=relative(dist,path).replaceAll('\\','/');if(/\
 const read=name=>JSON.parse(readFileSync(join(dist,name),'utf8'));
 const master=read('research/zona9/master.json'),final=read('research/zona9/final-integration.json');
 const selected=master.records.filter(r=>r.selectionFinal);
-if(selected.length!==41||new Set(selected.map(r=>r.id)).size!==41||final.selected!==41||master.public_profile!=='factual-minimum-v1')errors.push('Wrong final educational inventory');
+if(selected.length!==41||new Set(selected.map(r=>r.id)).size!==41||final.selected!==41||!['factual-minimum-v1','institutional-documented-v2'].includes(master.public_profile))errors.push('Wrong final educational inventory');
 if(!existsSync(join(dist,'THIRD_PARTY_NOTICES.txt'))||!existsSync(join(dist,'DATA_SOURCES_AND_LICENSES.md')))errors.push('Missing public attribution');
 const metadata=read('geography/dmq.metadata.json'),hash=createHash('sha256').update(readFileSync(join(dist,'geography/dmq.geojson'))).digest('hex');if(metadata.sha256!==hash||metadata.license!=='CC-BY-4.0')errors.push('Boundary provenance mismatch');
 if(errors.length){console.error(errors.join('\n'));process.exitCode=1;}else console.log(`Public artifact audited: ${all.length} files, ${selected.length} institutions, no forbidden tracked originals or detected secret signatures. Git history is not rewritten or certified by this check.`);

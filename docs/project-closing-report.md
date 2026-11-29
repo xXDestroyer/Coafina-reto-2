@@ -1,3 +1,5 @@
+> Actualización de referencia: [restauración del Word definitivo](institutional-restoration-report.md). El equipo confirmó autoría y publicación CC BY 4.0 de sus descripciones/exposiciones. Se conservan literalmente 1.458 valores no vacíos, incluidos contactos y operación; las exclusiones generales del perfil mínimo descritas abajo son históricas.
+
 # Cierre de Mapa Vivo — Eternal Horizon
 
 29/11/2026. Rama `codex/zona9-final-data`, base `dc03f3a`. Sin push, merge a main,

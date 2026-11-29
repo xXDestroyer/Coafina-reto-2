@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "profile": "factual-minimum-v1",
+  "profile": "institutional-documented-v2",
   "original_text_license": "CC-BY-4.0",
   "attribution": "Mapa Vivo — Eternal Horizon",
   "authorization": {
@@ -13,5 +13,21 @@
   "wikidata_license": "CC0-1.0",
   "source_documents": "Internal only. Links and bibliographic identifiers do not redistribute the documents.",
   "team_code": "Copyright remains with respective contributors; no general software sublicense is assigned.",
-  "remote_publication_authorized": false
+  "remote_publication_authorized": false,
+  "institutional_restoration": {
+    "date": "2026-11-29",
+    "scope": "User requests institutional public facts and contacts, no private contacts; contacts require specific source attribution, original narrative remains internal. No automatic calls or publication authorized."
+  },
+  "primary_inventory_source": {
+    "file": "DATOS_MUSEOS_ZONA9_QID_CORREGIDOS.docx",
+    "sha256": "77ba7aacffbc5f13ebc780df7717ffd28075dd7352cda487f33c42efc42b43cd",
+    "manual_review": "User confirms team research and manual review on 2026-11-29",
+    "rule": "Definitive Word is primary. No external replacement or exclusion solely because a value could not be independently reconfirmed. Factual values preserved; conflicts reported without choosing a winner."
+  },
+  "original_word_narratives_authorization": {
+    "date": "2026-11-29",
+    "by": "Ariel / team confirmation",
+    "statement": "Son originales del equipo y autorizamos CC BY 4.0",
+    "scope": "Descriptions and exhibitions in definitive Word; retain verbatim ES/EN; attribution Mapa Vivo — Eternal Horizon. Does not license third-party documents or images."
+  }
 }

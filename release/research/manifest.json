@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "reviewer": "Codex · technical content and privacy review under Ariel’s recorded minimal-profile instruction",
-  "reviewed_at": "2026-11-29T15:01:14.156514+00:00",
+  "reviewer": "Codex · technical content and privacy review under Ariel’s recorded institutional-restoration instruction",
+  "reviewed_at": "2026-11-29T15:37:27.511068+00:00",
   "files": {
     "zona9/master.json": {
-      "sha256": "06721febeaa15ba9ec29c5f794ebdfb6cf7b4beaea041b6be57f824af0814cfd",
+      "sha256": "3d4b4b68b013aa0aae4bee1ab44f06330da179d8d7e38f3ef768d635ffcdb5bd",
       "license": "CC0-1.0 for Wikidata fields; CC-BY-4.0 for new editorial texts; individual factual metadata and references without blanket relicensing",
-      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; only factual selection and newly written summaries, no source narratives or original documents",
+      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; team-reviewed definitive Word institutional facts and verbatim original narratives explicitly authorised by user under CC BY 4.0; source documents and third-party images remain internal",
       "privacy_reviewed": true,
       "components": {
         "wikidata": "CC0-1.0",
@@ -15,9 +15,9 @@
       }
     },
     "zona9/word-research.json": {
-      "sha256": "e182726782b627eaac39dab633b064b3e90fe0266d9d4284daa730f2b98f1e18",
+      "sha256": "a163b492b544c53868ee881094926be476136716a797064309b8aa0c419b5c2e",
       "license": "CC0-1.0 for Wikidata fields; CC-BY-4.0 for new editorial texts; individual factual metadata and references without blanket relicensing",
-      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; only factual selection and newly written summaries, no source narratives or original documents",
+      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; team-reviewed definitive Word institutional facts and verbatim original narratives explicitly authorised by user under CC BY 4.0; source documents and third-party images remain internal",
       "privacy_reviewed": true,
       "components": {
         "wikidata": "CC0-1.0",
@@ -26,9 +26,9 @@
       }
     },
     "zona9/final-integration.json": {
-      "sha256": "71cd625ab18bba1283087805ce58e6e2172b36ed4d1ab8e461f01149a234461a",
+      "sha256": "5000f05efff9306f4e67c102e1a5ea82c8ac80c42fa8e8351e9e9e86a63ab7a0",
       "license": "CC0-1.0 for Wikidata fields; CC-BY-4.0 for new editorial texts; individual factual metadata and references without blanket relicensing",
-      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; only factual selection and newly written summaries, no source narratives or original documents",
+      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; team-reviewed definitive Word institutional facts and verbatim original narratives explicitly authorised by user under CC BY 4.0; source documents and third-party images remain internal",
       "privacy_reviewed": true,
       "components": {
         "wikidata": "CC0-1.0",
@@ -39,7 +39,7 @@
     "zona9/territories.json": {
       "sha256": "f6b42af7abb3eba93c93ddabd56df45b55b45701b028ca66a293f3e563c08334",
       "license": "CC0-1.0 for Wikidata fields; CC-BY-4.0 for new editorial texts; individual factual metadata and references without blanket relicensing",
-      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; only factual selection and newly written summaries, no source narratives or original documents",
+      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; team-reviewed definitive Word institutional facts and verbatim original narratives explicitly authorised by user under CC BY 4.0; source documents and third-party images remain internal",
       "privacy_reviewed": true,
       "components": {
         "wikidata": "CC0-1.0",
@@ -50,7 +50,7 @@
     "zona9/consolidation.json": {
       "sha256": "c1396743618de058623b16fb57f5343045dc822642529e5510b8f10dfd594375",
       "license": "CC0-1.0 for Wikidata fields; CC-BY-4.0 for new editorial texts; individual factual metadata and references without blanket relicensing",
-      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; only factual selection and newly written summaries, no source narratives or original documents",
+      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; team-reviewed definitive Word institutional facts and verbatim original narratives explicitly authorised by user under CC BY 4.0; source documents and third-party images remain internal",
       "privacy_reviewed": true,
       "components": {
         "wikidata": "CC0-1.0",
@@ -61,7 +61,7 @@
     "ec.json": {
       "sha256": "2fcfe917c43be95f3daf71543f8f826dd9b06cf1541b57cbadccaaf8399c923b",
       "license": "CC0-1.0 for Wikidata fields; CC-BY-4.0 for new editorial texts; individual factual metadata and references without blanket relicensing",
-      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; only factual selection and newly written summaries, no source narratives or original documents",
+      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; team-reviewed definitive Word institutional facts and verbatim original narratives explicitly authorised by user under CC BY 4.0; source documents and third-party images remain internal",
       "privacy_reviewed": true,
       "components": {
         "wikidata": "CC0-1.0",
@@ -72,7 +72,7 @@
     "integration.json": {
       "sha256": "5b3bc6c6f372f2ccfb8755bb1c0e78ea4dd979c2e01d2f5e386450c738e9935a",
       "license": "CC0-1.0 for Wikidata fields; CC-BY-4.0 for new editorial texts; individual factual metadata and references without blanket relicensing",
-      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; only factual selection and newly written summaries, no source narratives or original documents",
+      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; team-reviewed definitive Word institutional facts and verbatim original narratives explicitly authorised by user under CC BY 4.0; source documents and third-party images remain internal",
       "privacy_reviewed": true,
       "components": {
         "wikidata": "CC0-1.0",
@@ -82,5 +82,5 @@
     }
   },
   "distribution_approved": true,
-  "approval_scope": "Content eligibility for the factual minimal profile only; not deployment authorisation, not third-party author permission, not museum verification"
+  "approval_scope": "Content eligibility for the documented institutional profile only; not deployment authorisation, not third-party author permission, not museum verification"
 }
