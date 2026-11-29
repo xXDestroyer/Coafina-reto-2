@@ -4,6 +4,7 @@
   "type":"object",
   "required":["version","document","selected","historical","excluded","institutions","wiki","proposals","document_reconciliation","discrepancies","conflicts"],
   "properties":{
+    "entity_redirects":{"type":"object","patternProperties":{"^Q[1-9][0-9]*$":{"type":"string","pattern":"^Q[1-9][0-9]*$"}},"additionalProperties":false},
     "version":{"const":"final-zona9-1.0"},
     "selected":{"type":"integer","minimum":0},"historical":{"type":"integer","minimum":0},"excluded":{"type":"integer","minimum":0},
     "institutions":{"type":"array","items":{"type":"object","required":["id","name","reconciliation","coordinates","source_urls"],"properties":{

@@ -1,3 +1,5 @@
+> Actualización posterior: [consolidación final](final-consolidation-report.md) y [registro de permisos](redistribution-register.md). El build habitual ahora utiliza build:release; el archivo anterior solo se construye con build:archive. No publicar candidatos ni artefactos privados. Este documento conserva el diagnóstico del bloque anterior.
+
 > Estado vigente 29/11/2026: consultar [correcciones y preparación de Vercel](deployment-update-report.md) y [contrato de datos de publicación](../release/README.md). Ahora existen build:review (privado, con 41 fichas) y build:release (bloqueado hasta disponer de datos redistribuibles aprobados). Los párrafos siguientes conservan el diagnóstico anterior; el Word definitivo ya fue importado y probado.
 
 # Preparación pública: sin despliegue realizado

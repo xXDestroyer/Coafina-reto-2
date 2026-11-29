@@ -4,6 +4,8 @@
   "type":"object",
   "required":["id","qid","institution_name","property","current_value","proposed_value","source_urls","evidence","justification","status","reviewer","reviewed_at","review_history","identity_confirmed","independent_source_confirmed","source_content_checked"],
   "properties":{
+    "merged_ids":{"type":"array","uniqueItems":true,"items":{"type":"string"}},
+    "normalizations":{"type":"array","items":{"type":"object","required":["field","from","to","reason"],"properties":{"field":{"type":"string"},"from":{"type":"string"},"to":{"type":"string"},"reason":{"type":"string"}}}},
     "id":{"type":"string","minLength":1},"qid":{"type":["string","null"],"pattern":"^Q[1-9][0-9]*$"},
     "status":{"enum":["draft","pending-review","uncertain","edited-unchecked","automatic-candidate","pending-investigation","needs-evidence","team-verified","rejected","ready-manual","edited-manual"]},
     "source_urls":{"type":"array","items":{"type":"string","format":"uri"}},

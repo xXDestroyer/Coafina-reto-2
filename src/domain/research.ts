@@ -29,6 +29,7 @@ export const reviewStates = {
 export type ReviewState=keyof typeof reviewStates;
 export interface ReviewDecision {status:ReviewState;reviewer:string;reviewed_at:string;justification:string;identity_confirmed:boolean;independent_source_confirmed:boolean;source_content_checked:boolean;source_urls:string[];evidence:string;proposed_value?:unknown}
 export interface ResearchProposal {
+  merged_ids?:string[];normalizations?:{field:string;from:string;to:string;reason:string}[];
   proposed_description?:string;proposal_kind?:string;expected_impact?:string;
   id:string; qid:string|null; institution_name:string; external_id:string|null;
   property:string; current_value:unknown; proposed_value:unknown; proposed_class_qid?:string|null;

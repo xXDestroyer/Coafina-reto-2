@@ -1,3 +1,5 @@
+> Actualización posterior: [consolidación final](final-consolidation-report.md) y [registro de permisos](redistribution-register.md). El build habitual ahora utiliza build:release; el archivo anterior solo se construye con build:archive. No publicar candidatos ni artefactos privados. Este documento conserva el diagnóstico del bloque anterior.
+
 # Correcciones de Explorar y preparación de Vercel
 
 Fecha: 29 de noviembre de 2026, America/Guayaquil. Rama: `codex/zona9-final-data`.

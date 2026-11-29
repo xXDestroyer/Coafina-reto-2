@@ -1,4 +1,5 @@
 import {mountIntegration} from './integration';
+import {mountFinalSelection} from './final-selection';
 import type {IntegratedCountry} from '../repositories/integration';
 import type {CatalogRecord} from '../domain/types';
 import type { Dataset,Institution } from '../domain/types';
@@ -74,6 +75,7 @@ export function mountResearch(container:HTMLElement,ctx:ResearchContext):void {
     container.querySelector<HTMLButtonElement>('#export-proposals-csv')!.onclick=()=>download(`mapa-vivo-propuestas-${ctx.countryCode}.csv`,proposalCSV(exporting()),'text/csv;charset=utf-8');
     container.querySelector<HTMLButtonElement>('#export-proposals-markdown')!.onclick=()=>download(`mapa-vivo-propuestas-${ctx.countryCode}.md`,'# Propuestas · exportación local\n\n'+exporting().map(p=>`## ${p.id} · ${p.institution_name}\n\nQID: ${p.qid||'sin confirmar'}\nPropiedad: ${p.property}\nActual: ${JSON.stringify(p.current_value)}\nPropuesto: ${JSON.stringify(p.proposed_value)}\nEstado: ${reviewStates[p.status]}\nFuentes: ${p.source_urls.join('; ')}\nEvidencia: ${p.evidence}\nJustificación: ${p.justification}\nRevisión: ${p.reviewer||'pendiente'} · ${p.reviewed_at||'pendiente'}\n`).join('\n'),'text/markdown;charset=utf-8');
     container.querySelector<HTMLInputElement>('#import-proposals')!.onchange=async e=>{try{const file=(e.target as HTMLInputElement).files?.[0];if(!file)return;const imported=importProposals(await file.text(),file.name.toLowerCase().endsWith('.csv'));const existing=new Map(proposals.map(p=>[p.id,p]));for(const p of imported){const old=existing.get(p.id);if(old&&old.reviewed_at&&(!p.reviewed_at||p.reviewed_at<old.reviewed_at))throw Error('La importación intentaría reemplazar una revisión más reciente.');existing.set(p.id,p);}proposals=[...existing.values()];saveLocalProposals(proposals,ctx.countryCode);renderProposals();container.querySelector('#proposal-message')!.textContent=`${imported.length} propuestas importadas localmente. No se enviaron a un servidor.`;}catch(error){container.querySelector('#proposal-message')!.textContent=String(error);}};
+    mountFinalSelection(container,proposals,filtered,ctx.countryCode);
     container.querySelectorAll<HTMLButtonElement>('[data-review]').forEach(b=>b.onclick=()=>review(proposals.find(p=>p.id===b.dataset.review)!));
   }
   function review(p:ResearchProposal){

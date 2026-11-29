@@ -1,0 +1,17 @@
+{
+  "status": "original-editorial-awaiting-team-publication-approval",
+  "consulted_at": "2026-11-29",
+  "note": "Redacción nueva basada en las fuentes indicadas; no son traducciones revisadas por Cynthia ni propuestas de descripción para Wikidata.",
+  "institutions": {
+    "EC130": {
+      "es": "El museo de historia natural de la Escuela Politécnica Nacional vincula sus colecciones y actividades educativas con la biodiversidad y la conservación. Su página institucional presenta investigación biológica y divulgación dirigidas al público.",
+      "en": "The natural history museum of Escuela Politécnica Nacional connects its collections and educational activities with biodiversity and conservation. Its institutional page presents biological research and public science outreach.",
+      "sources": ["https://www.epn.edu.ec/museo/"]
+    },
+    "EC151": {
+      "es": "El Museo Interactivo de Ciencia forma parte de la Fundación Museos de la Ciudad. Su portal reúne información de exposiciones y agenda, así como reservas y condiciones de visita.",
+      "en": "Museo Interactivo de Ciencia is part of Fundación Museos de la Ciudad. Its website provides exhibition and programme information, along with reservations and visitor information.",
+      "sources": ["https://fundacionmuseosquito.gob.ec/museo-interactivo-de-ciencia/"]
+    }
+  }
+}

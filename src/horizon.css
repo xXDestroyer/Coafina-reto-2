@@ -46,3 +46,11 @@ html{scroll-padding-top:90px}body{background:var(--paper)}h1,h2,h3{color:var(--b
 .workspace .rail{min-height:0;overflow-y:auto}
 .explorer-filters,.explorer-filters .filters>label{min-width:0}
 @media(max-width:760px){.workspace{grid-template-columns:minmax(0,1fr);grid-template-rows:65px minmax(0,1fr) 62px}.workspace .explorer{grid-template-columns:minmax(0,1fr)}.workspace .rail{overflow-y:hidden}.results-panel .search-box{min-width:0}.results-panel .search-box input{min-width:0;width:100%}}
+
+#final-shortlist .form-actions{display:flex;flex-wrap:wrap;gap:10px}
+#final-shortlist button{white-space:normal}
+.research-page .proposal-topline{flex-wrap:wrap}
+.research-page .action-row{flex-wrap:wrap}
+.research-page .proposal-card,.research-page .proposal-topline{min-width:0;overflow-wrap:anywhere}
+.consolidation-panel td{overflow-wrap:anywhere}
+.consolidation-panel .table-container{height:auto;max-height:65vh;overflow:auto;padding:0;margin-block:20px;overscroll-behavior:contain}

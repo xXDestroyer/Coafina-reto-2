@@ -1,0 +1,8 @@
+{
+  "redirects": {
+    "Q26958986": "Q3329663"
+  },
+  "evidence_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q26958986%7CQ3329663&props=info%7Clabels%7Cdescriptions%7Cclaims&languages=es%7Cen&format=json",
+  "checked_at": "2026-11-29T14:30:39.590569+00:00",
+  "policy": "Technical canonicalisation of returned entity IDs; never verifies institutional identity."
+}

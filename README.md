@@ -1,4 +1,5 @@
-> Actualización de interfaz y despliegue (29/11/2026): [informe y pasos para el proyecto Vercel existente](docs/deployment-update-report.md). El inventario final se puede revisar con `npm.cmd run build:review` y `npm.cmd run preview:review`. Esa compilación es privada y no debe publicarse. `build:release` requiere un paquete de datos con derechos revisados; el build ordinario no contiene las 41 fichas.
+> Consolidación vigente (29/11/2026): [informe final](docs/final-consolidation-report.md), [tabla de QID](docs/qid-consolidation.csv) y [registro de redistribución](docs/redistribution-register.md). Se mantienen 41 instituciones y hay **26 propuestas únicas, 0 verificadas**, tras normalizar una redirección de clase de Wikidata. `npm.cmd run build` y `build:release` exigen permisos documentados. Para revisar el candidato reducido: `npm.cmd run build:candidate` y `npm.cmd run preview:candidate`; **no desplegar dist-candidate ni dist-review**.
+
 
 # Mapa Vivo
 
@@ -13,7 +14,7 @@ y 16 QID conservados, sin confundir existencia del QID con identidad verificada.
 Jokabel publicó sus nuevos aportes en el repositorio oficial, rama
 `jokabel/zona9-auditoria`, commit `f44ecc2`, [PR 1](https://github.com/xXDestroyer/Coafina-reto-2/pull/1).
 Se preservó su autoría mediante cherry-pick y se adaptaron los borradores, matriz,
-consultas y enlaces a la aplicación. Hay 27 borradores únicos en archivos, **0
+consultas y enlaces a la aplicación. Se conservan 27 borradores de entrada y 26 únicos tras consolidación, **0
 verificados**, con identidades, fuentes y modelado pendientes de revisión humana.
 
 ```powershell

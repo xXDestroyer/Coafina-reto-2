@@ -1,0 +1,15 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {zonaWorkspace} from '../src/domain/zona9.ts';
+import {mergeWorkspace} from '../src/repositories/integration.ts';
+import {wordProposals} from '../src/domain/word-research.ts';
+import {finalProposals} from '../src/domain/final-research.ts';
+import {proposalKind,isVerified} from '../src/domain/research.ts';
+import {proposalConflicts} from '../src/domain/final-selection.ts';
+const read=(p:string)=>JSON.parse(readFileSync(p,'utf8'));
+const master=read('data/research/zona9/master.json'),final=read('data/research/zona9/final-integration.json'),wiki=read('public/data/zona9.json').records;
+final.entity_redirects=read('config/entity-redirects.json').redirects;
+const workspace=zonaWorkspace(master,mergeWorkspace(read('data/research/ec.app.json'),read('data/research/jokabel/integration.json').countries.ec),wiki)!;
+const proposals=finalProposals([...workspace.proposals,...wordProposals(read('data/research/zona9/word-research.json'),master,final.wiki)],final);
+const summary={total:proposals.length,verified:proposals.filter(isVerified).length,kinds:Object.fromEntries(['existing-item','creation','identity','uncertain'].map(k=>[k,proposals.filter(p=>proposalKind(p)===k).length])),conflicts:proposalConflicts(proposals),proposals};
+mkdirSync('data/research/consolidation',{recursive:true});writeFileSync('data/research/consolidation/proposals.json',JSON.stringify(summary,null,2));
+console.log(JSON.stringify({total:summary.total,verified:summary.verified,kinds:summary.kinds,conflicts:summary.conflicts}));

@@ -19,3 +19,5 @@ docs/screenshots/
 dist-review/
 release/research/
 .vercel/
+
+dist-candidate/

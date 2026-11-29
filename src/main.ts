@@ -1,5 +1,6 @@
 import {finalProposals,validateFinalIntegration,type FinalIntegration,reconciliationLabels} from './domain/final-research';
 import {mountFinalResearch,mountFinalDeliverables,finalComparison} from './ui/final-research';
+import {mountConsolidation} from './ui/consolidation';
 import {loadIntegration,opportunityRecords,type IntegratedCountry} from './repositories/integration';
 import {enrichResearchRecord,validateWordPreview,validateWordResearch,wordProposals,type WordResearch,type WordPreview} from './domain/word-research';
 import {researchDetail} from './ui/research-detail';
@@ -17,6 +18,7 @@ import './zona9.css';
 import {mountIntegration,comparisonHTML} from './ui/integration';
 import {homeHTML,countryNumbers,homeStatsHTML,animateHome} from './ui/home';
 import teamConfig from '../config/team.json';
+import entityRedirects from '../config/entity-redirects.json';
 import {branchIds,taxonomy,disciplineLabels,matchesTaxonomy,emptyTaxonomyFilters,markerIdentity,taxonomyIcon,mapLocations,classificationOf,type TaxonomyFilters} from './domain/taxonomy';
 import {taxonomyControls,taxonomyLegend,classificationBadges,markerHTML} from './ui/taxonomy';
 import L from 'leaflet';
@@ -461,9 +463,9 @@ function renderSection(){
   target.innerHTML='<section class="content-page research-page"></section>';
   if(isZona()){
     const root=target.querySelector<HTMLElement>('section')!;const open=(id:string)=>{thematic=emptyTaxonomyFilters();filters={search:'',scope:finalIntegration&&id.startsWith('zona9:')&&territorialMaster?.records.find(r=>'zona9:'+r.id===id)?.selectionFinal?'science':'all',type:'',info:''};layers.inventory=true;selected=id;section='explore';renderShell();};
-    if(section==='audit'){mountZonaAudit(root,territorialMaster,activeLoad?.dataset?.records||[],mergeProposals(research?.proposals||[],territory.id),open,activeLoad?.dataset?.generated_at);if(integrated)mountIntegration(root,integrated,allRecords(),open);if(finalIntegration)mountFinalResearch(root,finalIntegration,open);return;}
+    if(section==='audit'){mountZonaAudit(root,territorialMaster,activeLoad?.dataset?.records||[],mergeProposals(research?.proposals||[],territory.id),open,activeLoad?.dataset?.generated_at);if(integrated)mountIntegration(root,integrated,allRecords(),open);if(finalIntegration)mountFinalResearch(root,finalIntegration,open);void mountConsolidation(root);return;}
     if(section==='maintenance'){cleanupMaintenance=mountMaintenance(root,territorialMaster,maintenanceProtocol,wordResearch,wordPreview);return;}
-    if(section==='method'){root.insertAdjacentHTML('beforeend',`<section class="z9-box"><h2>Fuentes y procedencia</h2><p>DMQ · Wikidata CC0. Captura: ${activeLoad?.dataset?esc(date(activeLoad.dataset.generated_at)):'no disponible'}. Directorio 2019: ${territorialMaster?.records.length??'—'} filas históricas. Word final: ${finalIntegration?.selected??'no disponible'} instituciones; vigencia por campo pendiente. Atribución territorial municipal y licencias en la documentación.</p></section>`);mountZonaDeliverables(root,zonaQueries,territorialMaster,activeLoad?.dataset?.records||[],mergeProposals(research?.proposals||[],territory.id));if(finalIntegration)mountFinalDeliverables(root,finalIntegration);return;}
+    if(section==='method'){root.insertAdjacentHTML('beforeend',`<section class="z9-box"><h2>Fuentes y procedencia</h2><p>DMQ · Wikidata CC0. Captura: ${activeLoad?.dataset?esc(date(activeLoad.dataset.generated_at)):'no disponible'}. Directorio 2019: ${territorialMaster?.records.length??'—'} filas históricas. Word final: ${finalIntegration?.selected??'no disponible'} instituciones; vigencia por campo pendiente. Atribución territorial municipal y licencias en la documentación.</p></section>`);mountZonaDeliverables(root,zonaQueries,territorialMaster,activeLoad?.dataset?.records||[],mergeProposals(research?.proposals||[],territory.id));if(finalIntegration)mountFinalDeliverables(root,finalIntegration);void mountConsolidation(root);return;}
   }
   mountResearch(target.querySelector<HTMLElement>('section')!,{integrated,opportunityCatalog:opportunityRecords(integrated,allRecords()),section,countryCode:activeCountry!.code,countryName:activeCountry!.name,workspace:research,dataset:activeLoad?.dataset||null,wikiRecords:[...(activeLoad?.dataset?.records||[]),...supplemental],openInstitution:id=>{opportunities=true;filters={search:'',scope:'all',type:'',info:''};selected=id;section='explore';renderShell();},filterMissing:value=>{filters={search:'',scope:'all',type:'',info:value};layers.inventory=true;selected=null;section='explore';renderShell();},contributionInstitution:contributionTarget,contributionName,validation});
 }
@@ -476,7 +478,7 @@ async function boot() {
   if(maintenanceProtocol)validateProtocol(maintenanceProtocol);
   [wordResearch,wordPreview]=await Promise.all([localResource<WordResearch>('word-research.json'),localResource<WordPreview>('word-preview.json')]);
   finalIntegration=await localResource<FinalIntegration>('final-integration.json');
-  if(finalIntegration)try{validateFinalIntegration(finalIntegration);}catch(error){finalIntegration=null;importWarnings.push('Integración final no cargada: '+String(error));}
+  if(finalIntegration)try{validateFinalIntegration(finalIntegration);finalIntegration.entity_redirects=entityRedirects.redirects;}catch(error){finalIntegration=null;importWarnings.push('Integración final no cargada: '+String(error));}
   if(wordResearch)try{validateWordResearch(wordResearch);}catch(error){wordResearch=null;importWarnings.push('Investigación Word no cargada: '+String(error));}
   if(wordPreview)try{validateWordPreview(wordPreview);}catch(error){wordPreview=null;importWarnings.push('Previsualización Word no cargada: '+String(error));}
   if(languageResearch)try{validateLanguages(languageResearch);}catch{languageResearch=null;}
