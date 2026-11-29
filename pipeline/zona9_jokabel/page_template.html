@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zona 9 · Auditoría Wikidata</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: informe de auditoría, sobrio y preciso, como una hoja de levantamiento de campo.
+   IDEA: un mapa topográfico del DMQ con su leyenda en el margen.
+   PICTURE: el límite del DMQ dibujado a escala con cada museo de Wikidata como punto.
+   COLOUR and TYPE: tierra #fbfbf2, contorno café #a8551b, tinta #13242e, magenta de ruta #d6127e; Overpass.
+   LAYOUT: hallazgo y cifras arriba; mapa con leyenda al margen; después tablas y propuestas. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--panel:light-dark(#ffffff,#12262f);--ink:light-dark(#13242e,#e6eef0);--mute:light-dark(#53636b,#9fb2b8);--line:light-dark(#dfe3d6,#24404b);--brown:light-dark(#a8551b,#e39a62);--mag:light-dark(#d6127e,#ff5fb3);--sea:light-dark(#bfe3ee,#12404f);--ok:light-dark(#1d7a47,#5fd39a);--warn:light-dark(#9a6700,#f2c14e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.05;font-weight:800;margin:0 0 12px;text-wrap:balance}
+h2{font-size:26px;line-height:1.15;margin:0 0 6px;font-weight:800}
+h3{font-size:17px;margin:0 0 4px}
+p{margin:0 0 12px;max-width:70ch}
+.lede{color:var(--mute);font-size:17px}
+a{color:var(--mag)}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:22px}
+.kpi{background:var(--panel);padding:14px 16px}
+.kpi b{display:block;font-size:clamp(28px,3.4vw,40px);line-height:1;font-weight:800}
+.kpi span{font-size:13px;color:var(--mute)}
+.kpi.zero b{color:var(--mag)}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:0;border:1px solid var(--line);background:var(--panel);margin-top:22px}
+.fig{position:relative;min-height:520px;background:var(--sea)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{padding:16px;border-left:1px solid var(--line);font-size:14px}
+.legend ul{list-style:none;padding:0;margin:8px 0 14px}
+.legend li{display:flex;gap:8px;align-items:center;margin:6px 0}
+.dot{width:14px;height:14px;border-radius:50%;flex:none;border:2px solid var(--panel)}
+.dot.g{background:#6b7b83}.dot.s{background:var(--mag)}
+.info{border-top:1px solid var(--line);padding-top:12px;min-height:120px}
+.info small{color:var(--mute)}
+.plist{border-top:1px solid var(--line);margin-top:10px;padding-top:8px;max-height:260px;overflow:auto}
+.plist button{display:flex;gap:8px;align-items:center;width:100%;text-align:left;background:none;border:0;color:var(--ink);font:14px Overpass,sans-serif;padding:6px 2px;min-height:36px;cursor:pointer;border-radius:4px}
+.plist button:hover,.plist button.on{background:light-dark(#f1efe4,#1a3440)}
+.pt.on circle:first-child{stroke:var(--ink);stroke-width:3}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.tabs button{font:600 15px Overpass,sans-serif;padding:10px 14px;min-height:44px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:6px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}
+.tools input{font:16px Overpass,sans-serif;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);min-width:240px}
+.tools label{font-size:14px;display:flex;gap:6px;align-items:center}
+table{width:100%;border-collapse:collapse;background:var(--panel);font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600;position:sticky;top:0;background:var(--panel)}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 7px;border-radius:4px;white-space:nowrap}
+.tag.confirmado{background:light-dark(#e1f3e8,#163a28);color:var(--ok)}
+.tag.probable{background:light-dark(#fff1cf,#3b3011);color:var(--warn)}
+.tag.sin-ficha{background:light-dark(#fde3ee,#3d1528);color:var(--mag)}
+.cell0{color:var(--mag);font-weight:800}.cell1{color:var(--ok)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);padding:16px;border-radius:8px}
+.card .id{font-weight:800;color:var(--brown)}
+.card dl{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 10px;margin:10px 0;font-size:14px}
+.card dt{color:var(--mute)}
+.card dd{margin:0}
+.q{font-family:ui-monospace,Menlo,monospace;font-size:13px}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.links a.btn{display:block;background:var(--panel);border:1px solid var(--line);padding:14px;border-radius:8px;text-decoration:none;color:var(--ink)}
+.links a.btn b{display:block;color:var(--mag)}
+.foot{font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(max-width:900px){.mapgrid{grid-template-columns:1fr}.legend{border-left:0;border-top:1px solid var(--line)}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.cards{grid-template-columns:1fr}}
+@media(max-width:600px){.fig{min-height:380px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:last-child{grid-column:1/-1}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute);font-size:12px}.stack td:empty{display:none}.card dl{grid-template-columns:1fr}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<header class="band"><div class="wrap">
+  <p class="lede">Mapa Vivo · Zona 9 · Distrito Metropolitano de Quito · Auditoría de datos de Wikidata</p>
+  <h1>Quito tiene museos de ciencia, pero Wikidata cuenta cero</h1>
+  <p>Ninguna ficha del DMQ pertenece hoy a la jerarquía de <em>museo de ciencias</em> o <em>planetario</em>. Los museos científicos existen, pero están clasificados como «museo» genérico, sin territorio, o no tienen ficha. Consultas ejecutadas el 28 de noviembre de 2026; directorio de referencia: 2019.</p>
+  <div class="kpis" id="kpis"></div>
+  <div class="mapgrid">
+    <div class="fig" id="fig" role="img" aria-label="Mapa del Distrito Metropolitano de Quito con los museos registrados en Wikidata"><svg id="map"></svg></div>
+    <aside class="legend">
+      <strong>Leyenda</strong>
+      <ul>
+        <li><span class="dot g"></span> Museo en Wikidata, fuera del alcance oficial</li>
+        <li><span class="dot s"></span> Institución científica que la consulta oficial no ve</li>
+        <li><span style="width:22px;height:0;border-top:2px solid var(--brown);flex:none"></span> Límite del DMQ (PUGS 2024)</li><li><span style="width:14px;height:10px;border:1.5px solid var(--mag);flex:none"></span> Zona ampliada (recuadro: DMQ completo)</li>
+      </ul>
+      <div class="info" id="info"><small>Toca un punto o un nombre de la lista para ver la ficha.</small></div><div class="plist" id="plist" aria-label="Instituciones del mapa"></div>
+    </aside>
+  </div>
+  <p class="foot" style="padding-top:8px">Límite: Observatorio del Hábitat de Quito / Municipio del DMQ, límite PUGS 2024, CC BY 4.0 (simplificado). Datos de museos: Wikidata, CC0. Faltan en el mapa 3 fichas de Quito sin coordenadas y las instituciones sin ficha.</p>
+</div></header>
+
+<main class="band" style="padding-top:0"><div class="wrap">
+  <div class="tabs" role="tablist" aria-label="Secciones">
+    <button role="tab" id="t-conc" aria-selected="true" aria-controls="p-conc">Conciliación de QID</button>
+    <button role="tab" id="t-comp" aria-selected="false" aria-controls="p-comp">Completitud</button>
+    <button role="tab" id="t-prop" aria-selected="false" aria-controls="p-prop">10 propuestas</button>
+    <button role="tab" id="t-omi" aria-selected="false" aria-controls="p-omi">Omisiones</button>
+    <button role="tab" id="t-sparql" aria-selected="false" aria-controls="p-sparql">Consultas SPARQL</button>
+    <button role="tab" id="t-met" aria-selected="false" aria-controls="p-met">Metodología</button>
+  </div>
+
+  <section id="p-conc" role="tabpanel" aria-labelledby="t-conc">
+    <h2>61 museos del directorio 2019, cruzados con Wikidata</h2>
+    <p>26 tienen QID: 20 confirmados y 6 probables, donde la ficha describe el edificio o la sede. 11 QID no estaban en el libro del equipo. 35 no tienen ficha.</p>
+    <div class="tools"><input id="q" type="search" placeholder="Buscar museo, QID o ECnnn" aria-label="Buscar"><label><input type="checkbox" id="onlySci"> Solo núcleo científico</label><label><input type="checkbox" id="onlyNew"> Solo QID nuevos</label><span id="cnt" class="lede"></span></div>
+    <div class="scroll"><table class="stack"><thead><tr><th>ID</th><th>Museo</th><th>Núcleo científico</th><th>Tipología 2019</th><th>QID</th><th>Estado</th><th>En consulta DMQ</th><th>Campos /7</th><th>Nota</th></tr></thead><tbody id="tb"></tbody></table></div>
+  </section>
+
+  <section id="p-comp" role="tabpanel" aria-labelledby="t-comp" hidden>
+    <h2>Ninguna ficha del DMQ tiene los 7 campos</h2>
+    <p>Marco de Beat Estermann: país, etiqueta y descripción en español, en inglés, entidad territorial, dirección, coordenadas y tipo específico. Promedio: <b>4,2 de 7</b>. La dirección (P6375) es lo que más falta.</p>
+    <div class="scroll"><table class="stack"><thead><tr><th>Ficha</th><th>QID</th><th>País</th><th>es</th><th>en</th><th>P131</th><th>Dirección</th><th>Coordenadas</th><th>Tipo</th><th>Total</th></tr></thead><tbody id="tc"></tbody></table></div>
+  </section>
+
+  <section id="p-prop" role="tabpanel" aria-labelledby="t-prop" hidden>
+    <h2>10 propuestas de mejora</h2>
+    <p>8 corrigen fichas existentes y 2 crean fichas nuevas. Están en revisión con Cynthia: ninguna se ha editado todavía en Wikidata.</p>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section id="p-omi" role="tabpanel" aria-labelledby="t-omi" hidden>
+    <h2>Museos científicos que faltan</h2>
+    <p>Instituciones del núcleo científico sin ficha propia, o cuya ficha describe otra cosa. Más tres instituciones científicas que están en Wikidata pero no en el directorio.</p>
+    <div class="scroll"><table class="stack"><thead><tr><th>ID</th><th>Institución</th><th>Códigos Mapa Vivo</th><th>Tipología 2019</th><th>Situación</th></tr></thead><tbody id="to"></tbody></table></div>
+  </section>
+
+  <section id="p-sparql" role="tabpanel" aria-labelledby="t-sparql" hidden>
+    <h2>Consultas compartibles</h2>
+    <p>Cada enlace abre la consulta en Wikidata Query Service con datos en vivo. Las consultas parten de los museos de Ecuador y comprueban P131 o las coordenadas, porque recorrer P131+ desde el territorio agota el tiempo del servidor.</p>
+    <div class="links" id="links"></div>
+  </section>
+
+  <section id="p-met" role="tabpanel" aria-labelledby="t-met" hidden>
+    <h2>Metodología</h2>
+    <div class="scroll"><table class="stack"><thead><tr><th>Tema</th><th>Detalle</th></tr></thead><tbody id="tm"></tbody></table></div>
+  </section>
+</div></main>
+<footer class="band foot"><div class="wrap">Responsable: Jokabel Rojas (ingeniería de datos, SPARQL y auditoría) · Mapa Vivo, Hackatón CoAfina 2026, Reto 02 · Repositorio: <a href="https://github.com/xXDestroyer/Coafina-reto-2">github.com/xXDestroyer/Coafina-reto-2</a> · Los códigos CN, CS, CA y PL son de la taxonomía educativa de Mapa Vivo, no QID de Wikidata.</div></footer>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const wd=q=>q?`<a class="q" href="https://www.wikidata.org/wiki/${esc(q)}" target="_blank" rel="noopener">${esc(q)}</a>`:'—';
+document.getElementById('kpis').innerHTML=D.kpis.map(k=>`<div class="kpi ${k[2]||''}"><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join('');
+// map
+const svg=document.getElementById('map'),info=document.getElementById('info');
+const B=D.bbox;
+const V=(()=>{const xs=D.points.map(p=>p.lon),ys=D.points.map(p=>p.lat);let a=Math.min(...xs),b=Math.min(...ys),c=Math.max(...xs),d=Math.max(...ys);const px=(c-a)*.18,py=(d-b)*.12;return[a-px,b-py,c+px,d+py]})();
+const proj=(bb,W,H,pad)=>{const s=Math.min((W-2*pad)/(bb[2]-bb[0]),(H-2*pad)/(bb[3]-bb[1]));const ox=(W-s*(bb[2]-bb[0]))/2,oy=(H-s*(bb[3]-bb[1]))/2;return([x,y])=>[ox+(x-bb[0])*s,oy+(bb[3]-y)*s]};
+const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+  const P=proj(V,W,H,24);
+  const ring=D.ring.map(p=>P(p).map(v=>v.toFixed(1)).join(',')).join(' ');
+  const order=D.points.map((p,i)=>i).sort((a,b)=>D.points[a].sci-D.points[b].sci);
+  const pts=order.map(i=>{const p=D.points[i];const [x,y]=P([p.lon,p.lat]);return `<g class="pt" data-i="${i}" tabindex="0" role="button" aria-label="${esc(p.name)}" style="cursor:pointer"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${p.sci?8:6.5}" fill="${p.sci?'var(--mag)':'#6b7b83'}" stroke="var(--panel)" stroke-width="2"/>${p.sci?`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="13" fill="none" stroke="var(--mag)" stroke-dasharray="3 3"/>`:''}</g>`}).join('');
+  const iw=Math.min(150,W*.28),ih=iw*1.2,IP=proj(D.bbox,iw,ih,6);
+  const iring=D.ring.map(p=>IP(p).map(v=>v.toFixed(1)).join(',')).join(' ');
+  const [r0x,r0y]=IP([V[0],V[3]]),[r1x,r1y]=IP([V[2],V[1]]);
+  const [cx,cy]=P([-78.5125,-0.2205]);
+  svg.innerHTML=`<rect width="${W}" height="${H}" fill="var(--sea)"/><polygon points="${ring}" fill="var(--bg)" stroke="var(--brown)" stroke-width="2"/>`+
+   `<text x="${(cx-14).toFixed(0)}" y="${(cy+34).toFixed(0)}" font-size="13" text-anchor="end" fill="var(--mute)">Centro Histórico</text>`+pts+
+   `<g transform="translate(${(W-iw-10).toFixed(0)},10)"><rect width="${iw.toFixed(0)}" height="${ih.toFixed(0)}" fill="var(--panel)" stroke="var(--line)"/><polygon points="${iring}" fill="var(--bg)" stroke="var(--brown)" stroke-width="1"/><rect x="${r0x.toFixed(1)}" y="${r0y.toFixed(1)}" width="${(r1x-r0x).toFixed(1)}" height="${(r1y-r0y).toFixed(1)}" fill="none" stroke="var(--mag)" stroke-width="1.5"/><text x="6" y="${(ih-6).toFixed(0)}" font-size="11" fill="var(--mute)">DMQ completo</text></g>`;
+  svg.querySelectorAll('.pt').forEach(g=>{const show=()=>pick(+g.dataset.i);void ((p)=>{info.innerHTML=`<h3>${esc(p.name)}</h3><p style="margin:2px 0">${wd(p.qid)} · ${esc(p.types)}</p><small>${p.sci?'Institución científica fuera del alcance oficial':'Museo fuera del alcance oficial'} · ${esc(p.lat.toFixed(4))}, ${esc(p.lon.toFixed(4))}</small>`});g.addEventListener('mouseenter',show);g.addEventListener('focus',show);g.addEventListener('click',show);g.addEventListener('keydown',e=>{if(e.key==='Enter')show()})});
+};
+let cur=-1;
+const pick=i=>{cur=i;const p=D.points[i];info.innerHTML=`<h3>${esc(p.name)}</h3><p style="margin:2px 0">${wd(p.qid)} · ${esc(p.types)}</p><small>${p.sci?'Institución científica fuera del alcance oficial':'Museo fuera del alcance oficial'} · ${esc(p.lat.toFixed(4))}, ${esc(p.lon.toFixed(4))}</small>`;
+  svg.querySelectorAll('.pt').forEach(g=>g.classList.toggle('on',+g.dataset.i===i));document.querySelectorAll('#plist button').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));};
+const pl=document.getElementById('plist');
+pl.innerHTML=D.points.map((p,i)=>({p,i})).sort((a,b)=>b.p.sci-a.p.sci||a.p.name.localeCompare(b.p.name,'es')).map(({p,i})=>`<button type="button" data-i="${i}"><span class="dot ${p.sci?'s':'g'}"></span>${esc(p.name)}</button>`).join('');
+pl.querySelectorAll('button').forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+const ro=new ResizeObserver(()=>{draw();if(cur>=0)pick(cur)});ro.observe(svg);
+// tabs
+const tabs=[...document.querySelectorAll('[role=tab]')];
+const sel=t=>{tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);document.getElementById(b.getAttribute('aria-controls')).hidden=!on});};
+tabs.forEach((b,i)=>{b.onclick=()=>sel(b);b.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();sel(n)}}});
+// conciliation
+const qi=document.getElementById('q'),os=document.getElementById('onlySci'),on=document.getElementById('onlyNew');
+const renderC=()=>{const t=qi.value.trim().toLowerCase();const r=D.rows.filter(x=>(!t||[x.id,x.museo,x.qid].join(' ').toLowerCase().includes(t))&&(!os.checked||x.sci)&&(!on.checked||(x.qid&&!x.qid_libro)));
+  document.getElementById('cnt').textContent=r.length+' de '+D.rows.length;
+  document.getElementById('tb').innerHTML=r.map(x=>`<tr><td>${esc(x.id)}</td><td>${esc(x.museo)}</td><td>${esc(x.sci?x.nucleo:'—')}</td><td>${esc(x.tipologia)}</td><td>${wd(x.qid)}${x.qid&&!x.qid_libro?' <span class="tag confirmado">nuevo</span>':''}</td><td><span class="tag ${esc(x.estado)}">${esc(x.estado)}</span></td><td>${esc(x.detectado)}</td><td class="n">${x.campos??'—'}</td><td>${esc(x.nota)}</td></tr>`).join('')||'<tr><td colspan="9">Sin coincidencias.</td></tr>'};
+[qi,os,on].forEach(e=>e.addEventListener('input',renderC));renderC();
+document.getElementById('tc').innerHTML=D.d03.map(r=>`<tr><td>${esc(r[1])}</td><td>${wd(r[0])}</td>${r.slice(2).map(v=>`<td class="n ${v?'cell1':'cell0'}">${v?'✓':'✗'}</td>`).join('')}<td class="n"><b>${r.slice(2).reduce((a,b)=>a+b,0)}</b></td></tr>`).join('');
+document.getElementById('cards').innerHTML=D.proposals.map(p=>`<article class="card"><div><span class="id">${esc(p.id)}</span> · ${p.qid?wd(p.qid):'<span class="tag sin-ficha">ficha nueva</span>'}</div><h3>${esc(p.institution_name)}</h3><dl><dt>Propiedad</dt><dd>${esc(p.property)}</dd><dt>Valor actual</dt><dd>${esc(p.current_value)}</dd><dt>Propuesto</dt><dd><b>${esc(p.proposed_value)}</b></dd>${p.additional_changes?`<dt>Además</dt><dd>${esc(p.additional_changes)}</dd>`:''}<dt>Evidencia</dt><dd>${esc(p.evidence)}</dd><dt>Por qué</dt><dd>${esc(p.justification)}</dd><dt>Efecto</dt><dd>${esc(p.expected_impact)}</dd><dt>Fuentes</dt><dd>${p.source_urls.map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener">fuente ${i+1}</a>`).join(' · ')}</dd></dl><span class="tag probable">en revisión con Cynthia</span></article>`).join('');
+document.getElementById('to').innerHTML=D.omissions.map(o=>`<tr><td>${esc(o[0])}</td><td>${esc(o[1])}</td><td>${esc(o[2])}</td><td>${esc(o[3])}</td><td>${esc(o[4])}</td></tr>`).join('');
+document.getElementById('links').innerHTML=D.links.map(l=>`<a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener"><b>${esc(l.title)}</b>${esc(l.desc)}<br><small class="q">queries/zona9/${esc(l.file)}</small></a>`).join('');
+document.getElementById('tm').innerHTML=D.method.map(m=>`<tr><td><b>${esc(m[0])}</b></td><td>${esc(m[1])}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>

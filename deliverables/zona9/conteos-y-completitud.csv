@@ -1,0 +1,17 @@
+﻿indicador,valor,fuente
+Alcance oficial en Wikidata (museo de ciencias + planetarios) en el DMQ,0,Consulta dmq-05
+Museos/otras clases de museo detectados en el DMQ por territorio o coordenadas,19,Consulta dmq-05
+  de ellos con coordenadas (visibles en el mapa),17,Consulta dmq-05
+Fichas de museos de Quito que ninguna consulta territorial encuentra (sin P131 ni P625),3,"Q22111683, Q5334343, Q111164741"
+Registros del directorio 2019 en el cantón Quito (libro del equipo),61,Inventario DMQ
+  incluidos por alcance educativo,44,Inventario DMQ
+  candidatos o a revisar como núcleo científico,15,Inventario DMQ
+Registros con QID conciliado,26,conciliacion-qid-dmq.csv
+  confirmados,20,
+  probables (la ficha describe el edificio o la sede),6,
+  QID nuevos que no estaban en el libro,11,
+Registros sin ficha en Wikidata,35,
+Núcleo científico sin ficha en Wikidata,11,posibles omisiones
+Fichas de museos DMQ con los 7 campos completos,0,Consulta dmq-03 (22 fichas)
+Promedio de campos completos por ficha (de 7),4.2,Consulta dmq-03
+Propuestas de mejora con QID o ficha nueva,10,propuestas-zona9.json

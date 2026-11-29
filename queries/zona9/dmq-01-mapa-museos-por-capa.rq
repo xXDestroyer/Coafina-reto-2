@@ -1,0 +1,20 @@
+#defaultView:Map
+# Mapa Vivo · Zona 9 (DMQ) · Jokabel Rojas · consulta verificada el 28-11-2026
+# Todos los museos y planetarios de Wikidata en el Distrito Metropolitano de Quito,
+# coloreados por capa: «Alcance oficial» (museo de ciencias Q588140 o planetario
+# Q148319 y subclases) o «Museo genérico / otra clase».
+# Detección territorial robusta: P131 hacia Quito (Q2900) o DMQ (Q2466472), o bien
+# coordenadas dentro del rectángulo envolvente del límite DMQ (PUGS 2024); los puntos se comprueban después contra el polígono. Evita P131+ desde el territorio, que
+# agota el tiempo de WDQS (504).
+SELECT ?item ?itemLabel ?coord ?layer (GROUP_CONCAT(DISTINCT ?tipoLabel; separator="; ") AS ?tipos) WHERE {
+  { ?item wdt:P17 wd:Q736 . } UNION { VALUES ?area { wd:Q2900 wd:Q2466472 } ?item wdt:P131 ?area . }
+  ?item wdt:P31 ?tipo . VALUES ?raiz { wd:Q33506 wd:Q148319 wd:Q588140 } ?tipo wdt:P279* ?raiz .
+  ?item wdt:P625 ?coord .
+  OPTIONAL { VALUES ?area2 { wd:Q2900 wd:Q2466472 } ?item wdt:P131/wdt:P131* ?area2 . BIND(1 AS ?enTerritorio) }
+  BIND(geof:latitude(?coord) AS ?lat) BIND(geof:longitude(?coord) AS ?lon)
+  FILTER(BOUND(?enTerritorio) || (?lat > -0.60 && ?lat < 0.28 && ?lon > -78.95 && ?lon < -78.16))
+  OPTIONAL { VALUES ?raizSci { wd:Q588140 wd:Q148319 } ?tipo wdt:P279* ?raizSci . BIND(1 AS ?sci) }
+  BIND(IF(BOUND(?sci), "Alcance oficial (ciencia o planetario)", "Museo genérico / otra clase") AS ?layer)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". ?item rdfs:label ?itemLabel . ?tipo rdfs:label ?tipoLabel . }
+}
+GROUP BY ?item ?itemLabel ?coord ?layer
