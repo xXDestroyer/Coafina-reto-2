@@ -1,0 +1,11 @@
+# Mapa Vivo · Zona 9 (DMQ) · instituciones científicas que la consulta oficial no ve
+# Fichas conciliadas con el directorio 2019 / Word bilingüe del equipo: museos
+# científicos con P31 genérico, sin territorio, o con una clase que no es museo.
+SELECT ?item ?itemLabel ?tipoLabel ?territorioLabel ?coord ?enAlcanceOficial WHERE {
+  VALUES ?item { wd:Q6034022 wd:Q23072880 wd:Q22111683 wd:Q5334343 wd:Q2581892 wd:Q56569631 wd:Q60812562 wd:Q5926850 wd:Q131313857 }
+  OPTIONAL { ?item wdt:P31 ?tipo . }
+  OPTIONAL { ?item wdt:P131 ?territorio . }
+  OPTIONAL { ?item wdt:P625 ?coord . }
+  BIND(IF(EXISTS { VALUES ?r { wd:Q588140 wd:Q148319 } ?item wdt:P31/wdt:P279* ?r }, "sí", "no") AS ?enAlcanceOficial)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+}

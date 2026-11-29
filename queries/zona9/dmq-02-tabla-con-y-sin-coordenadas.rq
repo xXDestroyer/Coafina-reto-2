@@ -1,0 +1,19 @@
+# Mapa Vivo · Zona 9 (DMQ) · tabla compartible · verificada el 28-11-2026
+# Misma detección que el mapa, pero las coordenadas son OPCIONALES: la tabla
+# conserva las instituciones sin ubicación. «alcanceOficial» = 1 si pertenece a la
+# jerarquía de museo de ciencias (Q588140) o planetario (Q148319).
+SELECT ?item ?itemLabel ?itemDescription (MAX(?esCiencia) AS ?alcanceOficial) (SAMPLE(?coord) AS ?coordenadas)
+       (GROUP_CONCAT(DISTINCT ?tipoLabel; separator="; ") AS ?tipos) WHERE {
+  { ?item wdt:P17 wd:Q736 . } UNION { VALUES ?area { wd:Q2900 wd:Q2466472 } ?item wdt:P131 ?area . }
+  ?item wdt:P31 ?tipo . VALUES ?raiz { wd:Q33506 wd:Q148319 wd:Q588140 } ?tipo wdt:P279* ?raiz .
+  OPTIONAL { ?item wdt:P625 ?coord . }
+  OPTIONAL { VALUES ?area2 { wd:Q2900 wd:Q2466472 } ?item wdt:P131/wdt:P131* ?area2 . BIND(1 AS ?enTerritorio) }
+  BIND(IF(BOUND(?coord), geof:latitude(?coord), 99) AS ?lat) BIND(IF(BOUND(?coord), geof:longitude(?coord), 99) AS ?lon)
+  FILTER(BOUND(?enTerritorio) || (?lat > -0.60 && ?lat < 0.28 && ?lon > -78.95 && ?lon < -78.16))
+  OPTIONAL { VALUES ?raizSci { wd:Q588140 wd:Q148319 } ?tipo wdt:P279* ?raizSci . BIND(1 AS ?sci) }
+  BIND(COALESCE(?sci, 0) AS ?esCiencia)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en".
+    ?item rdfs:label ?itemLabel ; schema:description ?itemDescription . ?tipo rdfs:label ?tipoLabel . }
+}
+GROUP BY ?item ?itemLabel ?itemDescription
+ORDER BY DESC(?alcanceOficial) ?itemLabel
