@@ -6,9 +6,13 @@ Proyecto del [Reto 02 de CoAfina 2026](https://laa-hecap.github.io/coafina/reto-
 de Wikimedia. Permite explorar museos y planetarios del Distrito Metropolitano de Quito
 mediante mapa, tabla, fichas bilingües, clasificación temática y auditoría de datos abiertos.
 
-**Aplicación pública:** https://mapa-vivo-sitio.vercel.app/ . Es el enlace existente;
+**Aplicación pública:** https://mapa-vivo-eternal-horizon.vercel.app/ . Es el enlace existente;
 la actualización automática de Vercel se comprueba tras el push a main. **Repositorio oficial:**
 https://github.com/xXDestroyer/Coafina-reto-2 .
+
+**Video en Youtube**
+
+https://youtu.be/5n0u5evKy1g
 
 ## Equipo
 
