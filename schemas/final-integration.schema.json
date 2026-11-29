@@ -1,0 +1,17 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Final Zona9 research integration, distinct from official Wikidata inventory",
+  "type":"object",
+  "required":["version","document","selected","historical","excluded","institutions","wiki","proposals","document_reconciliation","discrepancies","conflicts"],
+  "properties":{
+    "version":{"const":"final-zona9-1.0"},
+    "selected":{"type":"integer","minimum":0},"historical":{"type":"integer","minimum":0},"excluded":{"type":"integer","minimum":0},
+    "institutions":{"type":"array","items":{"type":"object","required":["id","name","reconciliation","coordinates","source_urls"],"properties":{
+      "id":{"type":"string","pattern":"^EC[0-9]{3,}$"},
+      "reconciliation":{"type":"object","required":["status","qid","identity_verified"],"properties":{"status":{"enum":["not-located","identity-pending","document-retained"]},"qid":{"type":["string","null"],"pattern":"^Q[1-9][0-9]*$"},"identity_verified":{"type":"boolean"}}},
+      "coordinates":{"oneOf":[{"type":"null"},{"type":"object","required":["latitude","longitude"],"properties":{"latitude":{"type":"number","minimum":-90,"maximum":90},"longitude":{"type":"number","minimum":-180,"maximum":180}}}]}
+    }}},
+    "wiki":{"type":"array"},"proposals":{"type":"array"},"discrepancies":{"type":"array"},"conflicts":{"type":"array"}
+  },
+  "$comment":"Runtime validates uniqueness and cross-field totals. No schema or API signal grants human verification. Research content remains private pending licenses."
+}

@@ -29,6 +29,7 @@ export const reviewStates = {
 export type ReviewState=keyof typeof reviewStates;
 export interface ReviewDecision {status:ReviewState;reviewer:string;reviewed_at:string;justification:string;identity_confirmed:boolean;independent_source_confirmed:boolean;source_content_checked:boolean;source_urls:string[];evidence:string;proposed_value?:unknown}
 export interface ResearchProposal {
+  proposed_description?:string;proposal_kind?:string;expected_impact?:string;
   id:string; qid:string|null; institution_name:string; external_id:string|null;
   property:string; current_value:unknown; proposed_value:unknown; proposed_class_qid?:string|null;
   source_urls:string[]; evidence:string; justification:string; source_date?:string|null;
@@ -39,6 +40,10 @@ export interface ResearchProposal {
   contributions?:{contributor:string;original_id:string;commit:string;original:unknown}[];
   missing_evidence?:string[];
   photographs?:{name:string;license:string;author:string;mime:string;data_url:string}[];
+}
+export function proposalKind(p:ResearchProposal):'existing-item'|'creation'|'identity'|'uncertain'{
+ if((p.missing_evidence||[]).some(note=>/QID retirado|identificador.*incorrect/i.test(note)))return 'identity';
+ if(!p.qid)return 'creation';if(p.status==='uncertain'||p.proposed_value===null)return 'uncertain';return 'existing-item';
 }
 export interface ResearchWorkspace {
   schema_version:'2.0';generated_at:string;country_qid:string;privacy:'local-research-only';

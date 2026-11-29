@@ -26,7 +26,7 @@ export function filterRecords(records: CatalogRecord[], f: Filters): CatalogReco
     if (f.type && !r.types.some(t => t.qid === f.type)) return false;
     const topics=themesOf(r);
     if(f.theme&&!topics.includes(f.theme))return false;
-    if (query && !fold([nameOf(r),r.labels.es,r.labels.en,r.qid,...r.aliases.es,...r.aliases.en,...r.territories.map(t=>t.label),...topics,...topics.map(t=>themeLabels[t]),...classificationOf(r).disciplines.map(d=>disciplineLabels[d]),...classificationOf(r).branches.map(b=>taxonomy[b].label),'external_theme'in r?[r.external_theme,r.external_city,r.external_province].join(' '):''].join(' ')).includes(query)) return false;
+    if (query && !fold([nameOf(r),r.labels.es,r.labels.en,r.qid,keyOf(r),'external_qid'in r?r.external_qid:'',...r.aliases.es,...r.aliases.en,...r.territories.map(t=>t.label),...topics,...topics.map(t=>themeLabels[t]),...classificationOf(r).disciplines.map(d=>disciplineLabels[d]),...classificationOf(r).branches.map(b=>taxonomy[b].label),'external_theme'in r?[r.external_theme,r.external_city,r.external_province].join(' '):''].join(' ')).includes(query)) return false;
     if (f.info === 'no-coordinates' && r.coordinates.length) return false;
     if (f.info === 'no-description' && r.descriptions.es) return false;
     if (f.info === 'no-address' && r.addresses.length) return false;

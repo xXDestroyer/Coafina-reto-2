@@ -48,7 +48,7 @@ def field_name(text):
 
 
 def cell_text(tc):
-    return '\n'.join(''.join(t.text or '' for t in p.iter(qn('w:t'))) for p in tc.iter(qn('w:p'))).strip()
+    return '\n'.join(''.join(t.text or '' if t.tag==qn('w:t') else '\n' if t.tag in (qn('w:br'),qn('w:cr')) else '\t' if t.tag==qn('w:tab') else '' for t in p.iter()) for p in tc.iter(qn('w:p'))).strip()
 def hyperlinks(element,doc):
     result=[]
     for link in element.iter(qn('w:hyperlink')):
@@ -94,7 +94,7 @@ def parse_value(field,value):
             lat,lon=map(float,match.groups())
             if -90<=lat<=90 and -180<=lon<=180:return {'latitude':lat,'longitude':lon},None
         return None,'Coordinates require explicit latitude, longitude; map URLs are retained separately'
-    if field=='email' and not re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+',value):return value,'Email format needs review'
+    if field=='email' and not all(re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+',part) for part in re.split(r'\s*[/;,]\s*',value)):return value,'Email format needs review'
     if field in ('website','locationLink') and not re.match(r'^(https?://|www\.)',value,re.I):return value,'URL format needs review'
     return value,None
 
@@ -133,6 +133,8 @@ def automatic_reference(paragraph,doc,counters):
 def preview(path,master_path=None,mapping=None):
     with zipfile.ZipFile(path) as archive:
         if sum(i.file_size for i in archive.infolist())>80_000_000: raise ValueError('DOCX exceeds uncompressed research limit')
+    from pipeline.word_final import final_format,final_preview
+    if final_format(path):return final_preview(path,master_path,mapping)
     raw_hash=hashlib.sha256(path.read_bytes()).hexdigest();doc=Document(path)
     master=json.loads(master_path.read_text(encoding='utf-8')) if master_path and master_path.exists() else {'records':[]}
     known={r['id']:r for r in master['records']};mapping=mapping or {}
@@ -273,11 +275,13 @@ def apply_preview(preview_data,decisions,master,existing=None):
         fact=all_facts.get(choice['factId'])
         if not fact or fact['institutionId'] not in ids:raise ValueError('Unknown fact or institution: map internal identity before applying')
         if fact['value'] is None:raise ValueError('Pending/invalid value cannot become documented information')
-        if not fact['source_urls'] or fact.get('unresolved_references'):raise ValueError('Resolve source evidence before applying')
+        if not (fact['source_urls'] or fact.get('source_scope')=='institution' and fact.get('source_context_urls')) or fact.get('unresolved_references'):raise ValueError('Resolve source evidence before applying')
         justification=str(choice.get('justification','')).strip()
         if not justification:raise ValueError('Every selected change needs justification')
         if fact.get('conflict') and not choice.get('resolveConflict'):raise ValueError('Bilingual difference requires an explicit choice')
         if any(f['id']==fact['id'] for f in result['facts']):continue
+        protected=[f for f in result['facts'] if f.get('institutionId')==fact['institutionId'] and f.get('field')==fact['field'] and f.get('verification')=='verified' and not f.get('supersededBy')]
+        if protected and not choice.get('replaceVerified'):raise ValueError('Verified field protected across importer versions; explicit replacement review required')
         old=[f for f in result['facts'] if f['semantic_key']==fact['semantic_key'] and not f.get('supersededBy')]
         if any(f.get('verification')=='verified' for f in old) and not choice.get('replaceVerified'):raise ValueError('Verified value protected; explicit review of replacement required')
         at=datetime.now(timezone.utc).isoformat()

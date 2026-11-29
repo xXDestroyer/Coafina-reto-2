@@ -12,3 +12,11 @@
 @media(max-width:760px){.interface-language{margin:.2rem}.interface-language select{min-width:55px}.research-detail-section{padding:.8rem}.map-layers{max-width:calc(100vw - 85px)}.z9-box table{min-width:540px}.z9-box:has(table){overflow-x:auto}}
 
 .import-warning{position:fixed;bottom:4rem;left:1rem;right:1rem;z-index:2000;padding:1rem;background:#fff3b0;color:#540b0e;border:2px solid #9e2a2b;border-radius:10px}
+
+.reconciliation-badge{display:block;margin:.35rem 0;font-size:.73rem;font-weight:700;color:#335c67;border-left:3px solid #e09f3e;padding-left:.4rem}.final-research pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:400px;overflow:auto}
+
+.marker-reconciliation{position:absolute;right:-6px;top:-4px;width:17px;height:17px;background:#fff9df;color:#540b0e;border:1px solid #335c67;border-radius:50%;font-size:12px;font-style:normal;text-align:center;line-height:15px}
+
+@media(max-width:760px){.explorer .area-controls{top:132px;bottom:auto;left:12px;right:74px;max-width:none;padding:6px 8px;z-index:650}.explorer .area-controls label{font-size:.72rem}.explorer .map-layers{z-index:900}}
+
+.territorial-conflict-marker .taxonomy-pin{outline:2px dashed #9e2a2b;outline-offset:3px}

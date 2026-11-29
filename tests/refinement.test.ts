@@ -20,7 +20,7 @@ test('local parish reference contains distinct urban and rural polygons',{skip:!
  const d=JSON.parse(readFileSync('data/research/zona9/parishes.geojson','utf8'));assert.equal(d.features.length,65);assert.equal(new Set(d.features.map((f:any)=>f.properties.code)).size,65);assert.equal(d.features.filter((f:any)=>f.properties.kind==='urban').length,32);assert.equal(d.features.filter((f:any)=>f.properties.kind==='rural').length,33);d.features.forEach((f:any)=>validateGeometry(f.geometry));
 });
 test('EC154 decision changes selection, preserving the historical original',{skip:!existsSync('data/research/zona9/master.json')},()=>{
- const m=JSON.parse(readFileSync('data/research/zona9/master.json','utf8'));const row=m.records.find((r:any)=>r.id==='EC154');assert.equal(row.inclusion,'provisional-included');assert.equal(row.educationalDecision.primaryDiscipline,'CS06');assert.equal(row.qidCandidate,null);assert.ok(row.original);assert.equal(m.report.rows,61);assert.equal(m.report.included,45);assert.equal(m.report.excluded,16);
+ const m=JSON.parse(readFileSync('data/research/zona9/master.json','utf8'));const row=m.records.find((r:any)=>r.id==='EC154');assert.equal(row.inclusion,'provisional-included');assert.equal(row.educationalDecision.primaryDiscipline,'CS06');assert.equal(row.qidCandidate,m.selectionVersion==='final41'?'Q18418370':null);assert.ok(row.original);assert.equal(m.report.rows,61);assert.equal(m.report.included,m.selectionVersion==='final41'?41:45);assert.equal(m.report.excluded,m.selectionVersion==='final41'?20:16);
 });
 const protocol=JSON.parse(readFileSync('config/maintenance.json','utf8'));
 test('maintenance questions depend on historical, missing and recently approved fields',()=>{

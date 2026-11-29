@@ -67,6 +67,8 @@ class WordImportTests(unittest.TestCase):
         old=copy.deepcopy(fact);old['id']='old-SYNTHETIC';old['verification']='verified';existing={'version':'1.0','facts':[old],'history':[]}
         with self.assertRaises(ValueError):apply_preview(self.data,decision,self.master,existing)
         self.assertEqual(existing['facts'][0]['verification'],'verified')
+        existing['facts'][0]['semantic_key']='LEGACY-PARSER-SHARED-KEY'
+        with self.assertRaises(ValueError):apply_preview(self.data,decision,self.master,existing)
 
     def test_modified_preview_is_rejected(self):
         changed=copy.deepcopy(self.data);changed['institutions'][0]['name']='tampered TEST ONLY'

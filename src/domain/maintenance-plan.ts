@@ -12,7 +12,7 @@ export function maintenancePlan(row:TerritorialRow|undefined,word:WordResearch|n
   const recent=(at:string|null|undefined)=>{const age=now.getTime()-Date.parse(at||'');return Number.isFinite(age)&&age>=0&&age<(protocol.reviewIntervalsMonths[field]||12)*30.4375*86400000;};
   const resolved=documented.some(f=>f.conflictResolved);const conflict=(!resolved&&preview?.conflicts.some(c=>c.institutionId===row?.id&&c.field===field))||documented.some(f=>f.conflict&&!f.conflictResolved);
   if(approvedFact)known[field]={value:approvedFact.reported,source:approvedFact.source,at:approvedFact.at,historical:false,status:'Aprobado localmente'};
-  else if(first)known[field]={value:documented.map(f=>factText(f.value)).join('; '),source:first.source_urls.join('; '),at:first.consultedAt||null,historical:!!first.historical,status:'Documentado Word · no verificación completa'};
+  else if(first)known[field]={value:documented.map(f=>factText(f.value)).join('; '),source:first.source_urls.length?first.source_urls.join('; '):'Bibliografía de ficha, sin atribución individual: '+(first.source_context_urls||[]).join('; '),at:first.consultedAt||null,historical:!!first.historical,status:'Documentado Word · no verificación completa'};
   else if(historical[field])known[field]={value:historical[field],source:row?.source||'Directorio 2019',at:null,historical:true,status:'Histórico · pendiente'};
   const fresh=approvedFact?recent(approvedFact.at):!!first&&!first.historical&&first.evidenceChecked&&recent(first.consultedAt);
   const reason=conflict?'Diferencia documental o bilingüe pendiente de aclarar':!known[field]?'Información no disponible':known[field].historical?'Dato histórico: confirmar vigencia':!fresh?'Falta confirmación reciente y fuente contrastada':'';

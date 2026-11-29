@@ -53,6 +53,7 @@ export interface ReviewEvent { proposal_id: string; reviewer_id: string; decisio
 
 export interface ExternalInstitution extends Omit<Institution,'qid'|'review_status'|'country_membership'> {
   id:string; qid:null; review_status:'pending-investigation';country_membership:'external-source';
+  external_qid?:string|null;reconciliation_status?:string;
   external_source_id:string; external_theme:string; external_urls:string[];external_city?:string;external_province?:string;
   consulted_facts?:{learning?:string;hours?:string;prices?:string;source_url:string;consulted_on:string;status:string};
 }
