@@ -1,3 +1,17 @@
+> Actualización de consentimiento colectivo (29/11/2026): Ariel confirmó CC BY 4.0
+> para todas las aportaciones originales de los cuatro integrantes y aprobó conservar
+> los cinco archivos históricos. Se prepara integración normal, sin reescritura ni
+> rama de publicación separada por falta de autorización. Los documentos finales,
+> su selección y el push siguen pendientes. Fuente: config/publication-policy.json.
+
+La revisión posterior a ese registro volvió a pasar **70 pruebas TypeScript/Node,
+46 Python y build:release**. Los siete JSON de producción permanecen idénticos a
+`6d733f0`; las funciones y el contenido del Word no cambiaron. El manifiesto de
+entregables sigue vacío. Se actualizaron únicamente permisos y documentación.
+El nuevo fetch no encontró commits exclusivos en origin/main (0 remotos / 12 locales
+antes de este commit de consentimiento). La simulación de integración normal pasó
+sin conflictos; no se movió main. No se ejecutó un push ni se cambió Vercel.
+
 # Preparación de publicación definitiva
 
 29/11/2026, hora de Quito. Base funcional aprobada: `6d733f0`, rama
@@ -107,9 +121,9 @@ git push origin main
 ```
 
 Si no es fast-forward o aparecen cambios nuevos, detener esa secuencia y revisar la
-integración. No usar reset destructivo ni force push. Antes de cualquier push definitivo
-resolver o aceptar expresamente la limitación del historial descrita en el registro
-de derechos; retirar un archivo de la punta no borra sus commits anteriores.
+integración. No usar reset destructivo ni force push. La conservación de los cinco archivos históricos ya fue aprobada, con consentimiento
+colectivo CC BY 4.0 sobre las aportaciones originales. No se requiere limpiar el
+historial por falta de autorización de integrantes; se conservan los avisos de terceros.
 
 Después, comprobar en Vercel el commit desplegado, build de producción, 41 instituciones,
 fichas ES/EN, mapa, tabla y entregables finales en el mismo enlace. Si el proyecto no

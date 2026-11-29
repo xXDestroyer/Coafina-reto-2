@@ -7,16 +7,16 @@
     "by": "Ariel",
     "date": "2026-11-29",
     "statement": "CC BY 4.0, con atribución a Mapa Vivo — Eternal Horizon",
-    "scope": "Only newly written project texts; no grant of third-party or team-member copyrights is inferred."
+    "scope": "Initial grant for new project texts, subsequently expanded by the explicit collective_consent recorded below. Third-party works are excluded."
   },
-  "facts_policy": "Publish individually selected factual identifiers, names, coordinates and source links in a new project schema; no original document, full directory, original cells or copied narrative. No blanket CC0 claim.",
+  "facts_policy": "Preserve definitive Word institutional facts and references. Team-original expression is CC BY 4.0 under collective consent; no blanket CC0 claim or relicensing of third-party compilations.",
   "wikidata_license": "CC0-1.0",
-  "source_documents": "Internal only. Links and bibliographic identifiers do not redistribute the documents.",
-  "team_code": "Copyright remains with respective contributors; no general software sublicense is assigned.",
+  "source_documents": "Third-party source documents remain internal unless separately licensed. Team-original documents are covered by collective consent, but only final files supplied and selected by the user enter entregables/.",
+  "team_code": "Original team contributions are covered by the collective CC BY 4.0 grant reported by Ariel. Third-party code keeps its original licence and notices; individual authors and Git history remain credited.",
   "remote_publication_authorized": false,
   "institutional_restoration": {
     "date": "2026-11-29",
-    "scope": "User requests institutional public facts and contacts, no private contacts; contacts require specific source attribution, original narrative remains internal. No automatic calls or publication authorized."
+    "scope": "Preserve definitive Word factual values and original narratives under recorded team consent. Institutional public contacts remain documented; real calls and recording disabled. No push or deployment authorised."
   },
   "primary_inventory_source": {
     "file": "DATOS_MUSEOS_ZONA9_QID_CORREGIDOS.docx",
@@ -29,5 +29,29 @@
     "by": "Ariel / team confirmation",
     "statement": "Son originales del equipo y autorizamos CC BY 4.0",
     "scope": "Descriptions and exhibitions in definitive Word; retain verbatim ES/EN; attribution Mapa Vivo — Eternal Horizon. Does not license third-party documents or images."
+  },
+  "collective_consent": {
+    "reported_by": "Ariel",
+    "recorded_date": "2026-11-29",
+    "members": [
+      "Ariel",
+      "Cynthia",
+      "Jokabel",
+      "Vicky"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Mapa Vivo — Eternal Horizon",
+    "statement": "Todos los integrantes de Eternal Horizon estuvimos de acuerdo en publicar nuestras aportaciones originales al proyecto Mapa Vivo bajo la licencia CC BY 4.0, con atribución a Mapa Vivo — Eternal Horizon.",
+    "scope": "All original team contributions, including research, matrices, proposals, documents, methodology, texts and original project contributions. Third-party works retain their own licences; no rights to them are granted.",
+    "historical_files_retention_approved": true,
+    "historical_files": [
+      "deliverables/zona9/Matriz_Auditoria_Zona9_DMQ.xlsx",
+      "deliverables/zona9/conciliacion-qid-dmq.csv",
+      "deliverables/zona9/propuestas-zona9.json",
+      "deliverables/zona9/propuestas-zona9.csv",
+      "deliverables/zona9/pagina/index.html"
+    ],
+    "integration_strategy": "Normal integration preserving commits, authors and history; no separate publication branch needed merely for missing member consent.",
+    "remote_publication_authorized": false
   }
 }

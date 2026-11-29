@@ -1,3 +1,5 @@
+> Actualización: [consentimiento colectivo registrado](../docs/publication-rights-review.md). Los aportes originales de los cuatro integrantes están autorizados bajo CC BY 4.0, atribución Mapa Vivo — Eternal Horizon; conservación de los cinco archivos históricos aprobada. Las notas anteriores de falta de permiso de integrantes quedan superadas. Se mantienen las licencias de terceros y la espera de documentos finales/aprobación del push.
+
 > Actualización de referencia: [restauración del Word definitivo](../docs/institutional-restoration-report.md). El equipo confirmó autoría y publicación CC BY 4.0 de sus descripciones/exposiciones. Se conservan literalmente 1.458 valores no vacíos, incluidos contactos y operación; las exclusiones generales del perfil mínimo descritas abajo son históricas.
 
 # Paquete público factual aprobado para compilación

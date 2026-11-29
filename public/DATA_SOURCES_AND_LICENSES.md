@@ -27,3 +27,13 @@ Las referencias institucionales figuran en cada ficha. Las cinco consultas WDQS 
 su fecha histórica y la limitación HTTP 429, sin presentarlas como recién ejecutadas.
 Los contactos públicos no autorizan llamadas automáticas. El asistente sigue siendo una
 herramienta local de demostración y revisión; telefonía real y grabación deshabilitadas.
+
+## Consentimiento colectivo del proyecto
+
+El 29/11/2026 Ariel comunicó el acuerdo de Ariel, Cynthia, Jokabel y Vicky para
+publicar todas sus aportaciones originales bajo CC BY 4.0, con atribución a
+Mapa Vivo — Eternal Horizon. Incluye investigaciones, matrices, propuestas,
+documentos, metodología y textos propios. No sustituye las licencias de los
+recursos de terceros ni selecciona automáticamente documentos como entregables.
+El registro está en config/publication-policy.json y LICENSE.md del repositorio.
+Los commits y autores de las contribuciones se conservan.

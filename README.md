@@ -62,12 +62,16 @@ publicarse. `build:release` verifica permisos, hashes y recursos; no desactivar 
 
 ## Datos, licencias y límites
 
-El usuario confirmó que las descripciones y exposiciones del Word son originales del
-equipo y autorizó su publicación literal bajo **CC BY 4.0**, atribución
-**Mapa Vivo — Eternal Horizon**. El permiso está en
-[publication-policy.json](config/publication-policy.json). No licencia automáticamente
-fotografías, documentos institucionales ni otras obras ajenas. Wikidata aporta datos
-estructurados CC0; no se atribuye CC0 a todo el inventario.
+Los cuatro integrantes acordaron publicar todas sus aportaciones originales bajo
+**CC BY 4.0**, atribución **Mapa Vivo — Eternal Horizon**. Ariel comunicó el consentimiento
+colectivo, que cubre investigaciones, matrices, propuestas, documentos, metodología,
+textos y demás aportaciones originales. Está registrado en [LICENSE.md](LICENSE.md) y
+[publication-policy.json](config/publication-policy.json). Incluye las descripciones y
+exposiciones ES/EN del Word y los aportes originales históricos de Jokabel.
+
+Las obras de terceros conservan sus licencias. La autorización no cubre automáticamente
+fotografías o documentos institucionales ajenos. Wikidata aporta datos estructurados
+CC0; no se atribuye CC0 al inventario completo.
 
 Los contactos institucionales documentados no autorizan llamadas automatizadas.
 El asistente es un prototipo local con preguntas configuradas y revisión humana;
@@ -77,11 +81,12 @@ confirmación de vigencia se identifican sin reemplazar los valores del Word.
 
 Se conservan los avisos de OpenStreetMap, Leaflet, las fuentes OFL y el límite municipal
 DMQ CC BY 4.0. Sang Ratu y Pixel Gamer no se distribuyen sin permiso acreditado.
-La licencia general del código propio es una decisión distinta de la licencia de textos;
-se preservan los derechos y créditos de sus contribuyentes.
+Las aportaciones originales del equipo están cubiertas por el consentimiento colectivo;
+las dependencias y recursos de terceros conservan sus licencias, derechos y créditos.
 
-La revisión del paquete actual no elimina archivos de commits antiguos. Los casos
-con permisos históricos pendientes se enumeran individualmente en
+Se aprueba conservar los cinco archivos históricos de Jokabel y realizar una integración
+normal preservando commits y autores. Los permisos de integrantes están resueltos; las
+condiciones de terceros y los documentos finales pendientes se detallan en
 [publication-rights-review.md](docs/publication-rights-review.md).
 
 ## Entregables oficiales
@@ -123,7 +128,7 @@ no incorporados. La implementación contó con asistencia de Codex.
 
 - [Restauración y comparación del Word](docs/institutional-restoration-report.md).
 - [Auditoría campo por campo](docs/definitive-word-field-audit.csv).
-- [Permisos vigentes e historial pendiente](docs/publication-rights-review.md).
+- [Consentimiento colectivo y permisos de terceros](docs/publication-rights-review.md).
 - [Preparación de main y publicación](docs/publication-preparation.md).
 - [Prototipo de mantenimiento](docs/maintenance-prototype.md).
 - [Fuentes y avisos de terceros](public/DATA_SOURCES_AND_LICENSES.md).

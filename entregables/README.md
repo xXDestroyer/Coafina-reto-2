@@ -24,9 +24,10 @@ casos dudosos, metodología/fuentes, nota comunitaria y trabajo conjunto/prueba�
 un índice de necesidades, **no una selección de documentos existentes ni una afirmación
 de cumplimiento**. El usuario decidirá los nombres, formatos y selección finales.
 
-La autorización CC BY 4.0 de los textos institucionales del Word está documentada
-en `config/publication-policy.json`. No se presume que cubra un PDF, fotografía,
-matriz o nuevo documento que se reciba. Esa revisión será individual.
+El consentimiento colectivo CC BY 4.0 cubre las aportaciones originales del equipo,
+incluidos sus documentos y matrices. Está en `config/publication-policy.json` y
+`LICENSE.md`. No cubre recursos de terceros. La licencia no selecciona automáticamente
+versiones: los archivos definitivos y sus componentes externos se revisarán individualmente.
 
 ## Publicación
 
