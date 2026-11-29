@@ -1,5 +1,13 @@
 # Colaboración — Eternal Horizon
 
+Integración final (29/11/2026): Cynthia y el equipo aportaron el Word corregido,
+41 instituciones y 82 fichas. Jokabel publicó f44ecc2 en la rama oficial
+jokabel/zona9-auditoria y PR 1; se conserva su autoría, evidencia y versiones.
+El adaptador, controles de integridad y conexión con interfaz se implementaron con
+asistencia de Codex bajo autorización de Ariel. No se atribuyen verificaciones
+humanas o ediciones de Wikidata que no estén documentadas. Vicky conserva la
+revisión del protocolo de mantenimiento. Ver el [informe final](zona9-final-integration-report.md).
+
 Actualización 28/11/2026: la bienvenida muestra únicamente nombres. Se conservan
 los roles documentados. Cynthia: aportar DOCX con ECnnn, ES/EN, fuentes y fechas;
 Vicky: revisar protocolo y probar voz con participantes voluntarios; Jokabel:

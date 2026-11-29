@@ -1,5 +1,37 @@
 # Investigación bilingüe Word: previsualizar y revisar
 
+## Actualización con la investigación final
+
+Se recibió `DATOS_MUSEOS_ZONA9_QID_CORREGIDOS.docx`, que sustituye la selección
+preliminar como referencia actual. El adaptador `pipeline.word_final` se selecciona
+desde `pipeline.word_import preview`: reconoce tres columnas visuales, información
+con celdas combinadas y subfilas, 41 instituciones / 82 fichas, fuentes debajo de
+las tablas españolas y anexo separado. Conserva datos generales y saltos de línea.
+NO EXISTE / POR VERIFICAR son estados, no QID. Bibliografía de ficha y fuente de
+variable son propiedades diferentes; `source_context_urls` no verifica el dato.
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 -m pipeline.word_import preview "C:\Users\Ariel Ramos\Downloads\DATOS_MUSEOS_ZONA9_QID_CORREGIDOS.docx"
+.\.venv\Scripts\python.exe -X utf8 -m pipeline.validate_final_qids --fetch
+.\.venv\Scripts\python.exe -X utf8 -m pipeline.finalize_zona9 "C:\Users\Ariel Ramos\Downloads\DATOS_MUSEOS_ZONA9_QID_CORREGIDOS.docx"
+# Revisar data/research/zona9/final-preview.json antes de la aplicación:
+.\.venv\Scripts\python.exe -X utf8 -m pipeline.finalize_zona9 "C:\Users\Ariel Ramos\Downloads\DATOS_MUSEOS_ZONA9_QID_CORREGIDOS.docx" --apply
+```
+
+La aplicación de cambios no conflictivos está autorizada por Ariel. Esa autorización
+de incorporación no se presenta como verificación humana del contenido. Se
+conservan hechos y versiones por hash; datos nuevos no sobrescriben campos
+verificados sin decisión explícita, incluso si cambia la clave semántica del parser.
+Se retienen fuera de la vista aceptada los hechos conflictivos y sus traducciones;
+siguen en previsualización e historial. Master, word-research y final-integration
+son estables byte a byte al repetir la misma importación con el mismo estado de
+fuentes. Cambiar el documento, el parser o las comprobaciones produce una nueva
+previsualización trazable.
+
+Resultados, 12 discrepancias y 15 alertas: [informe final](zona9-final-integration-report.md).
+Las instrucciones siguientes documentan el importador preliminar y su API genérica;
+la ausencia del archivo preliminar indicada abajo ya no describe el Word definitivo.
+
 Implementado el 28 de noviembre de 2026. Responsable de la investigación prevista:
 Cynthia; implementación del adaptador y pruebas: asistencia de desarrollo con Codex.
 El archivo `DATOS_MUSEOS_ZONA9_BILINGUE_45.docx` no fue localizado en Downloads,

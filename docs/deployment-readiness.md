@@ -1,5 +1,12 @@
 # Preparación pública: sin despliegue realizado
 
+Actualización 29/11/2026: el entorno local ya carga Word definitivo, 41 instituciones,
+comparaciones API y borradores de Jokabel. Esos derivados siguen privados y no se
+copian a public/dist. La rama integrada contiene también los entregables originales
+aportados por Jokabel: no desplegar la raíz del repositorio sin revisar sus derechos;
+el artefacto estático previsto es dist, tras autorización. Esta integración no
+publica datos ni el PR, ni habilita administración multiusuario.
+
 Mapa Vivo compila como sitio estático Vite. `npm.cmd ci`, `npm.cmd run build`,
 `npm.cmd run preview` sirven para instalar, construir y comprobar dist localmente.
 El despliegue definitivo y cualquier publicación en GitHub requieren autorización.

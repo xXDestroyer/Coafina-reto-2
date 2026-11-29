@@ -1,5 +1,31 @@
 # Mapa Vivo
 
+## Estado actual de Zona 9
+
+Integración local del 29/11/2026 en `codex/zona9-final-data`, sin push ni merge.
+El Word definitivo ya está importado: **41 instituciones, 82 fichas ES/EN y 41
+coordenadas documentadas**. Se conservan 61 registros históricos y 20 exclusiones.
+Conciliación documental: 21 sin ficha propia localizada, 4 identidades pendientes
+y 16 QID conservados, sin confundir existencia del QID con identidad verificada.
+
+Jokabel publicó sus nuevos aportes en el repositorio oficial, rama
+`jokabel/zona9-auditoria`, commit `f44ecc2`, [PR 1](https://github.com/xXDestroyer/Coafina-reto-2/pull/1).
+Se preservó su autoría mediante cherry-pick y se adaptaron los borradores, matriz,
+consultas y enlaces a la aplicación. Hay 27 borradores únicos en archivos, **0
+verificados**, con identidades, fuentes y modelado pendientes de revisión humana.
+
+```powershell
+npm.cmd run dev
+# Abrir la URL que indique Vite; normalmente http://127.0.0.1:5173/
+```
+
+La investigación completa se sirve únicamente en desarrollo local. Word y
+derivados no se publican mientras sus permisos estén pendientes. Consulte el
+[informe final](docs/zona9-final-integration-report.md) y la
+[auditoría previa](docs/zona9-final-preintegration-audit.md) para datos, conflictos,
+commits, pruebas, limitaciones y reproducción del pipeline. Los informes anteriores
+describen estados históricos del proyecto.
+
 Plataforma de exploración, investigación y mantenimiento de museos y planetarios
 del **Distrito Metropolitano de Quito — Zona 9**, para CoAfina 2026, Reto 02.
 Eternal Horizon: **Descubrir. Conectar. Actualizar.**
@@ -253,7 +279,7 @@ npm.cmd run build
 ```
 
 Abrir la dirección que indique Vite, normalmente http://127.0.0.1:5173/.
-El DOCX todavía no está disponible: no se importaron fichas reales. En Actualizar
+El archivo preliminar no estaba disponible en aquella fase; el Word definitivo de 41 instituciones ya se importó en la etapa actual. En Actualizar
 se podrá revisar el preview y exportar decisiones antes de aplicarlas explícitamente.
 Las fichas soportan ES/EN con fallback identificado; paneles secundarios aún tienen
 localización parcial. La voz depende del navegador y conserva texto; no graba ni llama.
