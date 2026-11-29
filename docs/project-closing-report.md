@@ -114,6 +114,12 @@ No hay autenticación, persistencia multiusuario ni capa completa de parroquias 
   consolidadas además pasan validadores de dominio durante pruebas y carga.
 - `build:release`: TypeScript + Vite + auditoría del índice Git y `dist` correctos;
   39 archivos de producción y 41 instituciones. No se usó build:review como producción.
+- Portabilidad: exportación limpia de Git, instalación `npm ci --offline --ignore-scripts`
+  desde caché y `build:release` correctos, sin Word, Python, datos privados ni rutas
+  de Descargas. Un primer intento detectó conversión CRLF; se fijó LF en los JSON
+  revisados mediante `.gitattributes` y la repetición completa pasó. No se anuló el
+  control de hashes. La copia de comprobación está en
+  `.integration-local/production-portability-lf/`, sin publicar.
 - Navegador sobre `dist` servido por preview: 1366 × 768 y teléfono 390 × 844;
   ES/EN, 41 resultados/16 QID, tabla, mapa recortado, filtros OR/AND (10 y 1 resultados
   en combinación CN/CA), reset, ficha EN, 29 propuestas, entregables y simulación.
