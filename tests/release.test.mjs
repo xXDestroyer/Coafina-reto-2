@@ -5,6 +5,19 @@ import {tmpdir} from 'node:os';
 import {join,dirname} from 'node:path';
 import {createHash} from 'node:crypto';
 import {releaseAssets,researchFiles} from '../scripts/release-data.mjs';
+import {approvedFinalDocument} from '../scripts/final-documents.mjs';
+
+test('only exact selected final documents with approved rights and matching hashes may enter Git',()=>{
+ const root=mkdtempSync(join(tmpdir(),'mapa-final-documents-'));
+ try{
+  const path='entregables/documentos/SYNTHETIC.docx';mkdirSync(join(root,'entregables/documentos'),{recursive:true});writeFileSync(join(root,path),'SYNTHETIC TEST ONLY');
+  const entry={path,kind:'team-document',selected_by_user:true,license:'CC-BY-4.0',sha256:createHash('sha256').update('SYNTHETIC TEST ONLY').digest('hex'),permission:{status:'pending-image-provenance',evidence:'SYNTHETIC TEST ONLY'}};
+  const manifest={documents_received:true,selection_approved:true,publication_approved:false,files:[entry]};const save=()=>writeFileSync(join(root,'entregables/manifest.json'),JSON.stringify(manifest));save();
+  assert.equal(approvedFinalDocument(path,root),false);entry.permission.status='approved';save();assert.equal(approvedFinalDocument(path,root),true);
+  writeFileSync(join(root,path),'ALTERED TEST ONLY');assert.equal(approvedFinalDocument(path,root),false);
+  assert.equal(approvedFinalDocument('data/private/SYNTHETIC.docx',root),false);assert.equal(approvedFinalDocument('entregables/documentos/../SYNTHETIC.docx',root),false);
+ }finally{rmSync(root,{recursive:true,force:true});}
+});
 test('release refuses unavailable or unreviewed research instead of silently deploying an old inventory',()=>{
  const root=mkdtempSync(join(tmpdir(),'mapa-release-'));
  try{assert.throws(()=>releaseAssets('release',root),/manifest/);assert.deepEqual(releaseAssets('production',root),[]);

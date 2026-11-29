@@ -2,11 +2,12 @@ import {readdirSync,readFileSync,existsSync} from 'node:fs';
 import {resolve,relative,join} from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
+import {approvedFinalDocument} from './final-documents.mjs';
 const root=process.cwd(),dist=resolve(root,'dist');
 const errors=[];
 function files(dir){return readdirSync(dir,{withFileTypes:true}).flatMap(e=>{const path=join(dir,e.name);if(e.isSymbolicLink()){errors.push('Symlink: '+relative(root,path));return [];}return e.isDirectory()?files(path):[path];});}
 const listed=execFileSync('git',['ls-files','-z'],{encoding:'utf8'}).split('\0').filter(Boolean);
-for(const path of listed)if(/\.(xlsx?|docx?|pdf|zip|otf)$/i.test(path)||/(^|\/)(data\/research|data\/private|\.integration-local|node_modules|\.venv)\//.test(path)||/(^|\/)\.env(?!\.example$)/.test(path))errors.push('Original/private file remains tracked: '+path);
+for(const path of listed)if((/\.(xlsx?|docx?|pdf|zip|otf)$/i.test(path)&&!approvedFinalDocument(path,root))||/(^|\/)(data\/research|data\/private|\.integration-local|node_modules|\.venv)\//.test(path)||/(^|\/)\.env(?!\.example$)/.test(path))errors.push('Original/private file remains tracked: '+path);
 const all=files(dist);
 for(const path of all){const name=relative(dist,path).replaceAll('\\','/');if(/\.(docx?|xlsx?|pdf|zip|otf)$/i.test(name)||/(^|\/)(\.env|private|\.git|\.integration-local)/.test(name)||name==='PUBLICATION-BLOCKED.txt')errors.push('Forbidden production resource: '+name);
  if(/\.(js|json|html|md|txt|css)$/.test(name)){const text=readFileSync(path,'utf8');if(/gh[pousr]_[A-Za-z0-9]{30,}|AKIA[0-9A-Z]{16}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/.test(text))errors.push('Secret-like content: '+name);}

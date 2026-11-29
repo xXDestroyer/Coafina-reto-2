@@ -1,10 +1,130 @@
 {
   "version": 1,
-  "application_base_commit": "6d733f0",
-  "status": "awaiting-user-final-documents",
-  "documents_received": false,
-  "selection_approved": false,
+  "application_base_commit": "935c3b8",
+  "status": "awaiting-final-review-and-image-permission",
+  "documents_received": true,
+  "selection_approved": true,
   "publication_approved": false,
-  "files": [],
-  "note": "Only final documents personally supplied and explicitly approved by the user may be included. No historical draft is selected."
+  "files": [
+    {
+      "id": "directorio-2019",
+      "kind": "external-reference",
+      "source_filename": "directorio-nacional-de-museos-2019-ecu (1).pdf",
+      "source_sha256": "e981fcc8949bb906241775a909ff79ddbf4e8e6dc0aec5cb70514238fc357e37",
+      "selected_by_user": true,
+      "url": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "permission": {
+        "status": "reference-only",
+        "reason": "No explicit full-PDF redistribution licence confirmed. User authorised official link instead."
+      },
+      "included_pdf": false
+    },
+    {
+      "id": "Mapa_Vivo_Zona_9_Quito (1)",
+      "kind": "team-document",
+      "path": "entregables/documentos/Mapa_Vivo_Zona_9_Quito (1).xlsx",
+      "source_filename": "Mapa_Vivo_Zona_9_Quito (1).xlsx",
+      "sha256": "c3ccddf9fa00294caba59edfd20d430b6f21c6789b28bc3f3dc6aa7b54bdaefa",
+      "bytes": 110642,
+      "selected_by_user": true,
+      "license": "CC-BY-4.0",
+      "attribution": "Mapa Vivo — Eternal Horizon",
+      "permission": {
+        "status": "approved",
+        "evidence": "Collective consent in config/publication-policy.json; user selected these exact files on 2026-11-29",
+        "pending": null
+      }
+    },
+    {
+      "id": "MUSEOS_DMQ_TABLAS-INFORMACIÓN (2)",
+      "kind": "team-document",
+      "path": "entregables/documentos/MUSEOS_DMQ_TABLAS-INFORMACIÓN (2).docx",
+      "source_filename": "MUSEOS_DMQ_TABLAS-INFORMACIÓN (2).docx",
+      "sha256": "f8f283b6ce041b63f7ba750bcb0a57ac169103a3eae1a05c956a0ca16e6a8767",
+      "bytes": 1963441,
+      "selected_by_user": true,
+      "license": null,
+      "attribution": "Mapa Vivo — Eternal Horizon",
+      "permission": {
+        "status": "pending-image-provenance",
+        "evidence": "Collective consent in config/publication-policy.json; user selected these exact files on 2026-11-29",
+        "pending": "Embedded map word/media/image1.png: author/source/licence not established; document unchanged"
+      },
+      "team_text_license": "CC-BY-4.0",
+      "third_party_components": [
+        {
+          "member": "word/media/image1.png",
+          "sha256": "e195a075f5193a5ddf69c9b8ebb2696084ad5e35de5410deb2c089eb10f62e5f",
+          "license": null,
+          "source": null,
+          "status": "awaiting-identification-by-user"
+        }
+      ]
+    },
+    {
+      "id": "Nota a wikiproject",
+      "kind": "team-document",
+      "path": "entregables/documentos/Nota a wikiproject.PDF",
+      "source_filename": "Nota a wikiproject.PDF",
+      "sha256": "cfa490259cbff7928c1aec32ee0e355eca6ab6844f0a86e710c2ddc2b662ab8a",
+      "bytes": 75578,
+      "selected_by_user": true,
+      "license": "CC-BY-4.0",
+      "attribution": "Mapa Vivo — Eternal Horizon",
+      "permission": {
+        "status": "approved",
+        "evidence": "Collective consent in config/publication-policy.json; user selected these exact files on 2026-11-29",
+        "pending": null
+      }
+    },
+    {
+      "id": "PROPUESTAS_DE_MEJORA",
+      "kind": "team-document",
+      "path": "entregables/documentos/PROPUESTAS_DE_MEJORA.docx",
+      "source_filename": "PROPUESTAS_DE_MEJORA.docx",
+      "sha256": "3cacb599b6d880aa74a743b7a050911c441efb26c271dfa70628d70f270c05d4",
+      "bytes": 21636,
+      "selected_by_user": true,
+      "license": "CC-BY-4.0",
+      "attribution": "Mapa Vivo — Eternal Horizon",
+      "permission": {
+        "status": "approved",
+        "evidence": "Collective consent in config/publication-policy.json; user selected these exact files on 2026-11-29",
+        "pending": null
+      }
+    }
+  ],
+  "queries": [
+    {
+      "path": "entregables/consultas/dmq-01-mapa-museos-por-capa.rq",
+      "sha256": "7a8a3bb07ab96351c6f7e57d0a0cf7d5c615a8312cb5f6d430ad859cab4b93cd",
+      "source": "queries/zona9/dmq-01-mapa-museos-por-capa.rq",
+      "execution_status": "historical; current reproduction not claimed"
+    },
+    {
+      "path": "entregables/consultas/dmq-02-tabla-con-y-sin-coordenadas.rq",
+      "sha256": "38c2bb2fc1a5d35ce94ec9f1dabdbe2adc017a8e93c082ee20f644a370474c5a",
+      "source": "queries/zona9/dmq-02-tabla-con-y-sin-coordenadas.rq",
+      "execution_status": "historical; current reproduction not claimed"
+    },
+    {
+      "path": "entregables/consultas/dmq-03-completitud-estermann.rq",
+      "sha256": "151efb93d003e4263abc94047ba12f4d89fc20de5878bb46f7a7d696d1194ca3",
+      "source": "queries/zona9/dmq-03-completitud-estermann.rq",
+      "execution_status": "historical; current reproduction not claimed"
+    },
+    {
+      "path": "entregables/consultas/dmq-04-cientificos-fuera-de-la-consulta.rq",
+      "sha256": "11814c3cb5ef401d3877dbcfdad7dcae56ee3bee9bb73f0a7d62b48db179a5be",
+      "source": "queries/zona9/dmq-04-cientificos-fuera-de-la-consulta.rq",
+      "execution_status": "historical; current reproduction not claimed"
+    },
+    {
+      "path": "entregables/consultas/dmq-05-conteos-oficiales.rq",
+      "sha256": "44a072c958cb37bd251a226edbbf52fafe7d1e4be5abef61999af9355a273451",
+      "source": "queries/zona9/dmq-05-conteos-oficiales.rq",
+      "execution_status": "historical; current reproduction not claimed"
+    }
+  ],
+  "note": "Four original team documents copied byte-for-byte; external directory referenced only. DOCX with unlicensed map remains untracked pending provenance. No museum data imported or changed."
 }

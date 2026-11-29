@@ -1,0 +1,17 @@
+# Mapa Vivo · Zona 9 (DMQ) · conteos
+# Instituciones únicas por capa. Resultado del 28-11-2026: 0 en alcance oficial,
+# 19 museos genéricos u otras clases detectados por territorio o coordenadas.
+SELECT ?capa (COUNT(DISTINCT ?item) AS ?instituciones) (SUM(?conCoord) AS ?conCoordenadas) WHERE {
+  { SELECT ?item (MAX(?s) AS ?sci) (MAX(?k) AS ?conCoord) WHERE {
+      { ?item wdt:P17 wd:Q736 . } UNION { VALUES ?area { wd:Q2900 wd:Q2466472 } ?item wdt:P131 ?area . }
+      ?item wdt:P31 ?t . VALUES ?raiz { wd:Q33506 wd:Q148319 wd:Q588140 } ?t wdt:P279* ?raiz .
+      OPTIONAL { ?item wdt:P625 ?c . }
+      OPTIONAL { VALUES ?area2 { wd:Q2900 wd:Q2466472 } ?item wdt:P131/wdt:P131* ?area2 . BIND(1 AS ?enTerritorio) }
+      BIND(IF(BOUND(?c), geof:latitude(?c), 99) AS ?lat) BIND(IF(BOUND(?c), geof:longitude(?c), 99) AS ?lon)
+      FILTER(BOUND(?enTerritorio) || (?lat > -0.60 && ?lat < 0.28 && ?lon > -78.95 && ?lon < -78.16))
+      OPTIONAL { VALUES ?raizSci { wd:Q588140 wd:Q148319 } ?t wdt:P279* ?raizSci . BIND(1 AS ?sci0) }
+      BIND(COALESCE(?sci0, 0) AS ?s) BIND(IF(BOUND(?c), 1, 0) AS ?k)
+    } GROUP BY ?item }
+  BIND(IF(?sci = 1, "Alcance oficial (ciencia o planetario)", "Museo genérico / otra clase") AS ?capa)
+}
+GROUP BY ?capa

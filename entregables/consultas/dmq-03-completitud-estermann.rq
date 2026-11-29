@@ -1,0 +1,26 @@
+# Mapa Vivo · Zona 9 (DMQ) · completitud de fichas (marco de Beat Estermann)
+# 7 campos: país, etiqueta+descripción es, etiqueta+descripción en, entidad territorial,
+# dirección, coordenadas y tipo específico (distinto de «museo» Q33506).
+# Incluye las fichas conciliadas sin territorio ni coordenadas (VALUES), que ninguna
+# consulta territorial puede encontrar.
+SELECT ?item ?itemLabel ?pais ?esCompleto ?enCompleto ?territorio ?direccion ?coordenadas ?tipoEspecifico
+       ((?pais + ?esCompleto + ?enCompleto + ?territorio + ?direccion + ?coordenadas + ?tipoEspecifico) AS ?campos7) WHERE {
+  { SELECT DISTINCT ?item WHERE {
+      { ?item wdt:P17 wd:Q736 . } UNION { VALUES ?area { wd:Q2900 wd:Q2466472 } ?item wdt:P131 ?area . }
+      ?item wdt:P31 ?t . VALUES ?raiz { wd:Q33506 wd:Q148319 wd:Q588140 } ?t wdt:P279* ?raiz .
+      OPTIONAL { ?item wdt:P625 ?c . }
+      OPTIONAL { VALUES ?area2 { wd:Q2900 wd:Q2466472 } ?item wdt:P131/wdt:P131* ?area2 . BIND(1 AS ?enTerritorio) }
+      BIND(IF(BOUND(?c), geof:latitude(?c), 99) AS ?lat) BIND(IF(BOUND(?c), geof:longitude(?c), 99) AS ?lon)
+      FILTER(BOUND(?enTerritorio) || (?lat > -0.60 && ?lat < 0.28 && ?lon > -78.95 && ?lon < -78.16))
+    } }
+  UNION { VALUES ?item { wd:Q22111683 wd:Q5334343 wd:Q111164741 } }
+  BIND(IF(EXISTS { ?item wdt:P17 [] }, 1, 0) AS ?pais)
+  BIND(IF(EXISTS { ?item rdfs:label ?a FILTER(LANG(?a)="es") } && EXISTS { ?item schema:description ?b FILTER(LANG(?b)="es") }, 1, 0) AS ?esCompleto)
+  BIND(IF(EXISTS { ?item rdfs:label ?c FILTER(LANG(?c)="en") } && EXISTS { ?item schema:description ?d FILTER(LANG(?d)="en") }, 1, 0) AS ?enCompleto)
+  BIND(IF(EXISTS { ?item wdt:P131 [] }, 1, 0) AS ?territorio)
+  BIND(IF(EXISTS { ?item wdt:P6375 [] }, 1, 0) AS ?direccion)
+  BIND(IF(EXISTS { ?item wdt:P625 [] }, 1, 0) AS ?coordenadas)
+  BIND(IF(EXISTS { ?item wdt:P31 ?e FILTER(?e != wd:Q33506) }, 1, 0) AS ?tipoEspecifico)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+}
+ORDER BY ?campos7
