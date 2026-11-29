@@ -5,3 +5,5 @@ data/raw/** -text whitespace=cr-at-eol
 *.py text eol=lf
 public/fonts/** -text -whitespace
 public/geography/** -text whitespace=cr-at-eol
+release/research/*.json text eol=lf
+release/research/**/*.json text eol=lf
