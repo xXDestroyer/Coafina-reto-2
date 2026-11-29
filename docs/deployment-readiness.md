@@ -1,3 +1,5 @@
+> Estado vigente 29/11/2026: consultar [correcciones y preparación de Vercel](deployment-update-report.md) y [contrato de datos de publicación](../release/README.md). Ahora existen build:review (privado, con 41 fichas) y build:release (bloqueado hasta disponer de datos redistribuibles aprobados). Los párrafos siguientes conservan el diagnóstico anterior; el Word definitivo ya fue importado y probado.
+
 # Preparación pública: sin despliegue realizado
 
 Actualización 29/11/2026: el entorno local ya carga Word definitivo, 41 instituciones,
@@ -27,7 +29,7 @@ licencia pendiente. Auditar contenido de dist antes de publicar.
 
 Los endpoints /research/zona9 funcionan únicamente en Vite DEV y con lista blanca
 de archivos. Producción no incluye master61, Word, parroquias ni contactos privados.
-Por tanto, los 45 registros externos y módulos de investigación no están disponibles
+Por tanto, los registros externos y módulos de investigación no están disponibles
 en un build público hasta preparar un dataset derivado autorizado y revisado.
 La máscara DMQ sí tiene fallback público con procedencia y funciona sin backend.
 
@@ -45,8 +47,7 @@ Es un diálogo por turnos configurados, no un modelo de IA general ni un agente 
 llama a museos. Mantener alternativa textual y revisión del resumen.
 
 Pendientes: prueba humana con micrófono y altavoz reales, revisión completa con
-lector de pantalla, localización de todos los paneles secundarios y prueba con
-el Word definitivo. La aplicación respeta movimiento reducido existente y
+lector de pantalla, localización de todos los paneles secundarios y comprobación del paquete público definitivo. La aplicación respeta movimiento reducido existente y
 mantiene foco visible; estas comprobaciones no equivalen a certificación WCAG.
 
 En el navegador automatizado de esta etapa no están disponibles SpeechRecognition ni speechSynthesis. Se comprobó la selección del modo y la alternativa escrita; no se certifica una conversación de audio ejecutada.

@@ -15,3 +15,7 @@ output/research/
 !output/research/.gitkeep
 output/screenshots/
 docs/screenshots/
+
+dist-review/
+release/research/
+.vercel/

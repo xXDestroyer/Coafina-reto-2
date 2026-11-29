@@ -7,7 +7,10 @@
     "dev": "vite --host 127.0.0.1",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "test": "node --experimental-strip-types --test tests/domain.test.ts tests/research.test.ts tests/taxonomy.test.ts tests/home.test.ts tests/integration.test.ts tests/zona9.test.ts tests/refinement.test.ts tests/final-data.test.ts"
+    "test": "node --experimental-strip-types --test tests/domain.test.ts tests/research.test.ts tests/taxonomy.test.ts tests/home.test.ts tests/integration.test.ts tests/zona9.test.ts tests/refinement.test.ts tests/final-data.test.ts tests/release.test.mjs",
+    "build:review": "tsc --noEmit && vite build --mode review",
+    "preview:review": "vite preview --host 127.0.0.1 --outDir dist-review",
+    "build:release": "tsc --noEmit && vite build --mode release"
   },
   "dependencies": {
     "leaflet": "^1.9.4",

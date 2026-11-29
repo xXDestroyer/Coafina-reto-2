@@ -1,3 +1,5 @@
+> Actualización de interfaz y despliegue (29/11/2026): [informe y pasos para el proyecto Vercel existente](docs/deployment-update-report.md). El inventario final se puede revisar con `npm.cmd run build:review` y `npm.cmd run preview:review`. Esa compilación es privada y no debe publicarse. `build:release` requiere un paquete de datos con derechos revisados; el build ordinario no contiene las 41 fichas.
+
 # Mapa Vivo
 
 ## Estado actual de Zona 9

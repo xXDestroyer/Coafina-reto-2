@@ -1,7 +1,9 @@
 import { defineConfig } from 'vite';
 import { readFile } from 'node:fs/promises';
+// @ts-ignore Node build helper, independently tested with node:test.
+import {releaseAssets} from './scripts/release-data.mjs';
 // A local research route only. Private original files are NEVER copied to dist/.
-export default defineConfig({ base: './', server:{fs:{deny:['**/.git/**','**/.env*','**/data/private/**','**/data/external/**','**/data/research/**']}}, plugins:[{
+export default defineConfig(({mode})=>({ build:{outDir:mode==='review'?'dist-review':'dist'}, base: './', server:{fs:{deny:['**/.git/**','**/.env*','**/data/private/**','**/data/external/**','**/data/research/**']}}, plugins:[{name:'reviewed-production-data',generateBundle(){for(const asset of releaseAssets(mode))this.emitFile(asset);}}, {
   name:'local-research-workspace',
   configureServer(server) {
     server.middlewares.use('/research/zona9/',async(req,res)=>{const file=(req.url||'').split('?')[0].replace(/^\//,'');if(req.method!=='GET'||!['master.json','boundary.geojson','parishes.geojson','languages.json','protocol.json','word-preview.json','word-research.json','final-integration.json','territories.json'].includes(file)){res.statusCode=404;res.end('{}');return;}try{res.setHeader('Content-Type','application/json; charset=utf-8');res.setHeader('Cache-Control','no-store');res.end(await readFile(new URL('./data/research/zona9/'+file,import.meta.url)));}catch{res.statusCode=404;res.end('{}');}});
@@ -12,4 +14,4 @@ export default defineConfig({ base: './', server:{fs:{deny:['**/.git/**','**/.en
       catch {res.statusCode=404;res.end(JSON.stringify({error:'Local research not imported. Run python -m pipeline.research.'}));}
     });
   }
-}] });
+}] }));
