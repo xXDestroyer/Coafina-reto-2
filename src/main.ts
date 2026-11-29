@@ -347,7 +347,7 @@ function setView(table: boolean) {
   document.querySelector<HTMLElement>('#table-container')!.hidden = !table;
   document.querySelector('#map-view')!.classList.toggle('selected', !table);
   document.querySelector('#table-view')!.classList.toggle('selected', table);
-  if (!table) requestAnimationFrame(() => map?.invalidateSize());
+  if (!table) requestAnimationFrame(refreshVisibleMap);
   updateResults();updateURL();
 }
 

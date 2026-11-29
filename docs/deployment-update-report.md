@@ -30,7 +30,8 @@ https://github.com/xXDestroyer/Coafina-reto-2.git
 - Corregido mínimo de las filas Grid: en ventanas bajas la navegación ya no
   impone una altura que corte el explorador. Móvil usa columnas `minmax(0,1fr)`.
 - Corregido reencuadre al mostrar un mapa inicializado estando oculto tras cambiar
-  idioma en el listado móvil. No se alteran coordenadas ni algoritmos de comparación.
+  idioma en el listado móvil o iniciar en tabla y volver a mapa. No se alteran
+  coordenadas ni algoritmos de comparación.
 - Sin geometría parroquial redistribuible, el filtro conserva las parroquias
   documentadas del inventario; no las infiere ni inventa polígonos.
 
