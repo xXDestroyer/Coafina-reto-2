@@ -1,5 +1,4 @@
-> Consolidación vigente (29/11/2026): [informe final](docs/final-consolidation-report.md), [tabla de QID](docs/qid-consolidation.csv) y [registro de redistribución](docs/redistribution-register.md). Se mantienen 41 instituciones y hay **26 propuestas únicas, 0 verificadas**, tras normalizar una redirección de clase de Wikidata. `npm.cmd run build` y `build:release` exigen permisos documentados. Para revisar el candidato reducido: `npm.cmd run build:candidate` y `npm.cmd run preview:candidate`; **no desplegar dist-candidate ni dist-review**.
-
+> Estado vigente de cierre (29/11/2026): [informe](docs/project-closing-report.md), [hechos para el pitch](docs/pitch-facts.md), [derechos del perfil público](docs/public-release-rights.md) y [despliegue A/B](docs/deploy-public.md). **41 instituciones, 29 candidatos únicos, 0 verificados por el equipo.** Cinco instituciones reúnen siete acciones con respaldo documental; una octava acción requiere evidencia territorial. El perfil factual público pasa `build:release`; los documentos originales siguen internos. No se ha publicado ni desplegado este cierre.
 
 # Mapa Vivo
 
@@ -14,7 +13,7 @@ y 16 QID conservados, sin confundir existencia del QID con identidad verificada.
 Jokabel publicó sus nuevos aportes en el repositorio oficial, rama
 `jokabel/zona9-auditoria`, commit `f44ecc2`, [PR 1](https://github.com/xXDestroyer/Coafina-reto-2/pull/1).
 Se preservó su autoría mediante cherry-pick y se adaptaron los borradores, matriz,
-consultas y enlaces a la aplicación. Se conservan 27 borradores de entrada y 26 únicos tras consolidación, **0
+consultas y enlaces a la aplicación. Se conservan 27 borradores de entrada y la cohorte consolidada anterior de 26; la integración documental final produce 29 candidatos únicos, **0
 verificados**, con identidades, fuentes y modelado pendientes de revisión humana.
 
 ```powershell
@@ -22,8 +21,9 @@ npm.cmd run dev
 # Abrir la URL que indique Vite; normalmente http://127.0.0.1:5173/
 ```
 
-La investigación completa se sirve únicamente en desarrollo local. Word y
-derivados no se publican mientras sus permisos estén pendientes. Consulte el
+La investigación completa se sirve únicamente en desarrollo local. El perfil público
+contiene hechos seleccionados, referencias e introducciones originales ES/EN bajo CC BY 4.0;
+no contiene Word ni párrafos importados. Consulte el
 [informe final](docs/zona9-final-integration-report.md) y la
 [auditoría previa](docs/zona9-final-preintegration-audit.md) para datos, conflictos,
 commits, pruebas, limitaciones y reproducción del pipeline. Los informes anteriores
@@ -231,8 +231,9 @@ La comparación externa y la revisión funcionan localmente. Participación tien
 exportación de borradores, sin recepción remota. Persistencia compartida,
 autenticación y Supabase siguen pendientes. No se edita Wikidata.
 
-No se ha configurado un remoto Git, publicado un sitio ni elegido una licencia
-para el código en nombre del equipo. Los datos estructurados de Wikidata son CC0;
+Los apartados históricos siguientes conservan el contexto de cada etapa. Existe un remoto
+oficial y un despliegue anterior; este cierre no los modifica ni elige una licencia
+general para el código en nombre del equipo. Los datos estructurados de Wikidata son CC0;
 el directorio y las fotografías conservan sus condiciones independientes.
 # Integración local de investigación — Jokabel Rojas
 

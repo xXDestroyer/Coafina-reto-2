@@ -21,3 +21,12 @@ release/research/
 .vercel/
 
 dist-candidate/
+
+# Original research retained locally; not part of the public source tree.
+/deliverables/zona9/Matriz_Auditoria_Zona9_DMQ.xlsx
+/deliverables/zona9/conciliacion-qid-dmq.csv
+/deliverables/zona9/propuestas-zona9.json
+/deliverables/zona9/propuestas-zona9.csv
+/deliverables/zona9/pagina/index.html
+
+.integration-local/

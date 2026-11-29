@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "reviewer": "Codex · technical content and privacy review under Ariel’s recorded minimal-profile instruction",
+  "reviewed_at": "2026-11-29T15:01:14.156514+00:00",
+  "files": {
+    "zona9/master.json": {
+      "sha256": "06721febeaa15ba9ec29c5f794ebdfb6cf7b4beaea041b6be57f824af0814cfd",
+      "license": "CC0-1.0 for Wikidata fields; CC-BY-4.0 for new editorial texts; individual factual metadata and references without blanket relicensing",
+      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; only factual selection and newly written summaries, no source narratives or original documents",
+      "privacy_reviewed": true,
+      "components": {
+        "wikidata": "CC0-1.0",
+        "new_texts": "CC-BY-4.0, Mapa Vivo — Eternal Horizon",
+        "external_facts": "Individually referenced factual assertions in a new schema; no licence to the original document or compilation is asserted"
+      }
+    },
+    "zona9/word-research.json": {
+      "sha256": "e182726782b627eaac39dab633b064b3e90fe0266d9d4284daa730f2b98f1e18",
+      "license": "CC0-1.0 for Wikidata fields; CC-BY-4.0 for new editorial texts; individual factual metadata and references without blanket relicensing",
+      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; only factual selection and newly written summaries, no source narratives or original documents",
+      "privacy_reviewed": true,
+      "components": {
+        "wikidata": "CC0-1.0",
+        "new_texts": "CC-BY-4.0, Mapa Vivo — Eternal Horizon",
+        "external_facts": "Individually referenced factual assertions in a new schema; no licence to the original document or compilation is asserted"
+      }
+    },
+    "zona9/final-integration.json": {
+      "sha256": "71cd625ab18bba1283087805ce58e6e2172b36ed4d1ab8e461f01149a234461a",
+      "license": "CC0-1.0 for Wikidata fields; CC-BY-4.0 for new editorial texts; individual factual metadata and references without blanket relicensing",
+      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; only factual selection and newly written summaries, no source narratives or original documents",
+      "privacy_reviewed": true,
+      "components": {
+        "wikidata": "CC0-1.0",
+        "new_texts": "CC-BY-4.0, Mapa Vivo — Eternal Horizon",
+        "external_facts": "Individually referenced factual assertions in a new schema; no licence to the original document or compilation is asserted"
+      }
+    },
+    "zona9/territories.json": {
+      "sha256": "f6b42af7abb3eba93c93ddabd56df45b55b45701b028ca66a293f3e563c08334",
+      "license": "CC0-1.0 for Wikidata fields; CC-BY-4.0 for new editorial texts; individual factual metadata and references without blanket relicensing",
+      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; only factual selection and newly written summaries, no source narratives or original documents",
+      "privacy_reviewed": true,
+      "components": {
+        "wikidata": "CC0-1.0",
+        "new_texts": "CC-BY-4.0, Mapa Vivo — Eternal Horizon",
+        "external_facts": "Individually referenced factual assertions in a new schema; no licence to the original document or compilation is asserted"
+      }
+    },
+    "zona9/consolidation.json": {
+      "sha256": "c1396743618de058623b16fb57f5343045dc822642529e5510b8f10dfd594375",
+      "license": "CC0-1.0 for Wikidata fields; CC-BY-4.0 for new editorial texts; individual factual metadata and references without blanket relicensing",
+      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; only factual selection and newly written summaries, no source narratives or original documents",
+      "privacy_reviewed": true,
+      "components": {
+        "wikidata": "CC0-1.0",
+        "new_texts": "CC-BY-4.0, Mapa Vivo — Eternal Horizon",
+        "external_facts": "Individually referenced factual assertions in a new schema; no licence to the original document or compilation is asserted"
+      }
+    },
+    "ec.json": {
+      "sha256": "2fcfe917c43be95f3daf71543f8f826dd9b06cf1541b57cbadccaaf8399c923b",
+      "license": "CC0-1.0 for Wikidata fields; CC-BY-4.0 for new editorial texts; individual factual metadata and references without blanket relicensing",
+      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; only factual selection and newly written summaries, no source narratives or original documents",
+      "privacy_reviewed": true,
+      "components": {
+        "wikidata": "CC0-1.0",
+        "new_texts": "CC-BY-4.0, Mapa Vivo — Eternal Horizon",
+        "external_facts": "Individually referenced factual assertions in a new schema; no licence to the original document or compilation is asserted"
+      }
+    },
+    "integration.json": {
+      "sha256": "5b3bc6c6f372f2ccfb8755bb1c0e78ea4dd979c2e01d2f5e386450c738e9935a",
+      "license": "CC0-1.0 for Wikidata fields; CC-BY-4.0 for new editorial texts; individual factual metadata and references without blanket relicensing",
+      "rights_evidence": "config/publication-policy.json; docs/public-release-rights.md; only factual selection and newly written summaries, no source narratives or original documents",
+      "privacy_reviewed": true,
+      "components": {
+        "wikidata": "CC0-1.0",
+        "new_texts": "CC-BY-4.0, Mapa Vivo — Eternal Horizon",
+        "external_facts": "Individually referenced factual assertions in a new schema; no licence to the original document or compilation is asserted"
+      }
+    }
+  },
+  "distribution_approved": true,
+  "approval_scope": "Content eligibility for the factual minimal profile only; not deployment authorisation, not third-party author permission, not museum verification"
+}

@@ -1,0 +1,1571 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-11-28T15:47:11.841699+00:00",
+  "contributor": "Jokabel Rojas",
+  "commit": "78f53ab58e90a471de9d0f9c87d7f2ba66705751",
+  "license": "redistribution-unverified",
+  "countries": {
+    "ec": {
+      "matrix": [
+        {
+          "id": "public:EC114",
+          "qid": null,
+          "name": "Museo Abya Yala",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC114"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC115",
+          "qid": null,
+          "name": "Museo Aeronáutico y del Espacio",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC115"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC116",
+          "qid": "Q18416960",
+          "name": "Museo Alberto Mena Caamaño",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC116"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC117",
+          "qid": "Q126546688",
+          "name": "Centro Cultural Antiguo Círculo Militar",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC117"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC118",
+          "qid": null,
+          "name": "Museo Antropológico Antonio Santiana",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC118"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC122",
+          "qid": "Q18416972",
+          "name": "Museo Casa de Sucre",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC122"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC123",
+          "qid": null,
+          "name": "Centro Cívico Cultural, Museo y Biblioteca Mariscal Sucre",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC123"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC127",
+          "qid": "Q6033890",
+          "name": "Museo de Arte Precolombino Casa del Alabado",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC127"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC128",
+          "qid": null,
+          "name": "Museo de Artesanías del Ecuador Mindalae",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC128"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC129",
+          "qid": null,
+          "name": "Museo Ecuatoriano de Ciencias Naturales",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC129"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC130",
+          "qid": "Q6034022",
+          "name": "Museo de Historia Natural Gustavo Orcés V.",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC130"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC131",
+          "qid": null,
+          "name": "Museo de Instrumentos Musicales Pedro Pablo Traversari de la CCE",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC131"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC132",
+          "qid": null,
+          "name": "Museo de la Biblioteca Ecuatoriana Aurelio Espinoza Pólit",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC132"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC133",
+          "qid": "Q19896440",
+          "name": "Museo de la Ciudad",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC133"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC134",
+          "qid": null,
+          "name": "Museo de la Escuela Nacional de Enfermería Iralda Benítez de Núñez",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC134"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC135",
+          "qid": null,
+          "name": "Museo de la Presidencia",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC135"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC136",
+          "qid": "Q122840060",
+          "name": "Museo de Sitio La Florida",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC136"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC137",
+          "qid": null,
+          "name": "Museo de Sitio y Parque Arqueológico y Ecológico Rumipamba",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC137"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC139",
+          "qid": "Q2581892",
+          "name": "Museo del Observatorio Astronómico",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC139"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC141",
+          "qid": null,
+          "name": "Museo del Tren de Chimbacalle",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC141"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC142",
+          "qid": null,
+          "name": "Museo Etnográfico de la CCE Benjamín Carrión",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC142"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC143",
+          "qid": null,
+          "name": "Museo Etnográfico José Mejía Lequerica",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC143"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC146",
+          "qid": null,
+          "name": "Casa Museo Guayasamín",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC146"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC151",
+          "qid": null,
+          "name": "Museo Interactivo de Ciencia (MIC)",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC151"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC152",
+          "qid": "Q111164741",
+          "name": "Museo Jacinto Jijón y Caamaño",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC152"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC153",
+          "qid": null,
+          "name": "Casa Museo María Augusta Urrutia",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC153"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC154",
+          "qid": "Q18418370",
+          "name": "Centro Cultural Metropolitano",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC154"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC158",
+          "qid": "Q17374407",
+          "name": "Museo Nacional del Ecuador (MuNa)",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC158"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC159",
+          "qid": "Q5334343",
+          "name": "Museo Nacional de la Historia de la Medicina Eduardo Estrella",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC159"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC160",
+          "qid": "Q56324110",
+          "name": "Museo Numismático del Ecuador",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC160"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC161",
+          "qid": null,
+          "name": "Museo Olga Fisch",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC161"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC162",
+          "qid": null,
+          "name": "Centro Cultural – Planetario del Instituto Geográfico Militar",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC162"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC163",
+          "qid": null,
+          "name": "Museo Templete de los Héroes y Parque Geodésico",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC163"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC164",
+          "qid": "Q131313857",
+          "name": "Museo Templo de la Patria",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC164"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC166",
+          "qid": null,
+          "name": "Museo Universitario (MUCE)",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC166"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC167",
+          "qid": "Q111109459",
+          "name": "Museo Weilbauer",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC167"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC168",
+          "qid": null,
+          "name": "Yaku Parque Museo del Agua",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC168"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC170",
+          "qid": null,
+          "name": "Museo de Sitio y Centro Ceremonial Tulipe",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC170"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC172",
+          "qid": null,
+          "name": "Museo Etnográfico Mitad del Mundo",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC172"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC173",
+          "qid": "Q21869596",
+          "name": "Museo Intiñán",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC173"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        },
+        {
+          "id": "public:EC175",
+          "qid": null,
+          "name": "Museo Escuela del Pasillo",
+          "country": "ec",
+          "original": {
+            "ID fuente externa": "EC175"
+          },
+          "state": "pending-review",
+          "needs": [
+            "Identidad y vigencia pendientes"
+          ],
+          "provenance": {
+            "source": "Factual public reconciliation; original Jokabel documents remain internal",
+            "reference": "https://github.com/xXDestroyer/Coafina-reto-2/commit/f44ecc2"
+          }
+        }
+      ],
+      "omissions": [],
+      "outside": [
+        {
+          "qid": "Q2581892",
+          "labels": {
+            "es": "Observatorio Astronómico de Quito",
+            "en": "Quito Astronomical Observatory"
+          },
+          "descriptions": {
+            "es": null,
+            "en": null
+          },
+          "aliases": {
+            "es": [],
+            "en": []
+          },
+          "scope_roots": [],
+          "types": [
+            {
+              "qid": "Q1254933",
+              "label": "observatorio astronómico"
+            }
+          ],
+          "countries": [
+            {
+              "qid": "Q736",
+              "label": "Ecuador"
+            }
+          ],
+          "territories": [
+            {
+              "qid": "Q2900",
+              "label": "Quito"
+            }
+          ],
+          "operators": [],
+          "subjects": [],
+          "addresses": [],
+          "websites": [
+            "https://oaq.epn.edu.ec/"
+          ],
+          "images": [],
+          "inception": [],
+          "coordinates": [
+            {
+              "latitude": -0.214944444,
+              "longitude": -78.502583333,
+              "precision": null,
+              "globe": "http://www.wikidata.org/entity/Q2"
+            }
+          ],
+          "claim_states": {},
+          "revision_id": null,
+          "modified": null,
+          "review_status": "unreviewed",
+          "country_membership": "search-unconfirmed",
+          "selection_country_qid": "Q736",
+          "audit_status": "outside-query",
+          "audit_note": "El directorio registra su museo; la ficha no es de museo (propuesta MV-06)."
+        }
+      ],
+      "overrides": {
+        "Q6034022": {
+          "primary_discipline": "CN07",
+          "secondary_disciplines": [
+            "CN03",
+            "CN05"
+          ],
+          "branches": [],
+          "tags": [
+            "historia natural",
+            "colecciones científicas"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+              "detail": "p. 170: tipología «Ciencias e Historia Natural»; EPN"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q23072880": {
+          "primary_discipline": "CN07",
+          "secondary_disciplines": [
+            "CN03"
+          ],
+          "branches": [],
+          "tags": [
+            "ciencias naturales"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Wikidata",
+              "detail": "nombre oficial «Museo Ecuatoriano de Ciencias Naturales»; sucesión INABIO por verificar"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q22111683": {
+          "primary_discipline": "CN03",
+          "secondary_disciplines": [
+            "CN07"
+          ],
+          "branches": [],
+          "tags": [
+            "zoología",
+            "colección QCAZ"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Segovia et al., Colecciones biológicas en el Ecuador",
+              "detail": "colección QCAZ de la PUCE, 1973"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q5334343": {
+          "primary_discipline": "CA01",
+          "secondary_disciplines": [
+            "CS06"
+          ],
+          "branches": [],
+          "tags": [
+            "historia de la medicina"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+              "detail": "p. 199: «Historia / Ciencia y Tecnología»; Ministerio de Salud Pública"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q2581892": {
+          "primary_discipline": "CN04",
+          "secondary_disciplines": [
+            "CS06"
+          ],
+          "branches": [],
+          "tags": [
+            "observatorio",
+            "astronomía"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+              "detail": "p. 179: «Museo del Observatorio Astronómico», Ciencia y Tecnología"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q47113507": {
+          "primary_discipline": "CN03",
+          "secondary_disciplines": [
+            "CN07"
+          ],
+          "branches": [],
+          "tags": [
+            "zoología"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Wikidata",
+              "detail": "museo de historia natural; nombre «Museo de Zoología»"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q17623108": {
+          "primary_discipline": "CA01",
+          "secondary_disciplines": [
+            "CN03"
+          ],
+          "branches": [],
+          "tags": [
+            "neuropatología",
+            "anatomía"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+              "detail": "p. 294: «Museo de Neuropatología», Ciencia y tecnología; INCN"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q96755274": {
+          "primary_discipline": "CN07",
+          "secondary_disciplines": [
+            "CN03"
+          ],
+          "branches": [],
+          "tags": [
+            "historia natural",
+            "museo universitario"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+              "detail": "p. 235: Historia natural; Universidad Nacional Pedro Ruiz Gallo"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q27866011": {
+          "primary_discipline": "CA05",
+          "secondary_disciplines": [
+            "CN01",
+            "CA02"
+          ],
+          "branches": [],
+          "tags": [
+            "electricidad",
+            "energía"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+              "detail": "p. 289: Ciencia y tecnología; Electroperú"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q137921910": {
+          "primary_discipline": "CN03",
+          "secondary_disciplines": [
+            "CN07"
+          ],
+          "branches": [],
+          "tags": [
+            "zoología",
+            "museo universitario"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Gutiérrez Ramos, Sciéndo (UNT)",
+              "detail": "Museo de Zoología fundado en 1938 en la Universidad Nacional de Trujillo"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q16609778": {
+          "primary_discipline": "CN01",
+          "secondary_disciplines": [
+            "CS06"
+          ],
+          "branches": [],
+          "tags": [
+            "historia de la ciencia",
+            "instrumentos"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+              "detail": "p. 316: Gabinete de Física de la UNMSM; Ciencia y tecnología"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q105693367": {
+          "primary_discipline": null,
+          "secondary_disciplines": [
+            "CA02",
+            "CN05"
+          ],
+          "branches": [
+            "CA",
+            "CN"
+          ],
+          "tags": [
+            "artes y ciencias",
+            "museo universitario UNI"
+          ],
+          "multidisciplinary": true,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+              "detail": "p. 280: museo de la Universidad Nacional de Ingeniería; artes y ciencias"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q141943015": {
+          "primary_discipline": null,
+          "secondary_disciplines": [
+            "CN01",
+            "CN03",
+            "CA02"
+          ],
+          "branches": [
+            "CN",
+            "CA"
+          ],
+          "tags": [
+            "museo interactivo",
+            "acuario"
+          ],
+          "multidisciplinary": true,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+              "detail": "p. 318: primer museo interactivo de ciencia y tecnología del país"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q68736714": {
+          "primary_discipline": "CN05",
+          "secondary_disciplines": [
+            "CS05"
+          ],
+          "branches": [],
+          "tags": [
+            "mineralogía"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+              "detail": "p. 256: Arqueológica y ciencias naturales"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q27888295": {
+          "primary_discipline": "CS02",
+          "secondary_disciplines": [
+            "CS05",
+            "CN07"
+          ],
+          "branches": [
+            "CS",
+            "CN"
+          ],
+          "tags": [
+            "antropología",
+            "historia natural"
+          ],
+          "multidisciplinary": true,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+              "detail": "Histórica y ciencias naturales (Ranrahirca)"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q24886220": {
+          "primary_discipline": null,
+          "secondary_disciplines": [
+            "CS05",
+            "CS06",
+            "CN08"
+          ],
+          "branches": [
+            "CS",
+            "CN"
+          ],
+          "tags": [
+            "humedales de Ite",
+            "desierto y mar"
+          ],
+          "multidisciplinary": true,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+              "detail": "p. 430: Arqueológica, histórica y ciencias naturales"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q112859116": {
+          "primary_discipline": null,
+          "secondary_disciplines": [
+            "CN01",
+            "CA02"
+          ],
+          "branches": [
+            "CN",
+            "CA"
+          ],
+          "tags": [
+            "ciencia y tecnología",
+            "museo interactivo"
+          ],
+          "multidisciplinary": true,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "VTV / DPL News 2023",
+              "detail": "16 áreas temáticas de ciencia y tecnología; Fundacite-Mérida"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q3791776": {
+          "primary_discipline": "CN04",
+          "secondary_disciplines": [],
+          "branches": [],
+          "tags": [
+            "planetario"
+          ],
+          "multidisciplinary": false,
+          "institution_type": "PL",
+          "evidence": [
+            {
+              "source": "La Patilla, 14-10-2023",
+              "detail": "observación pública del eclipse en el Planetario Humboldt"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q47067496": {
+          "primary_discipline": "CN03",
+          "secondary_disciplines": [
+            "CN07"
+          ],
+          "branches": [],
+          "tags": [
+            "biología"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Wikidata",
+              "detail": "catálogo de tipos del Museo de Biología de LUZ (MBLUZ)"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q47151399": {
+          "primary_discipline": "CN03",
+          "secondary_disciplines": [],
+          "branches": [],
+          "tags": [
+            "biología"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Wikidata",
+              "detail": "nombre «Centro Museo de Biología de la UCV»"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q65161205": {
+          "primary_discipline": "CN07",
+          "secondary_disciplines": [
+            "CN05"
+          ],
+          "branches": [],
+          "tags": [
+            "paleontología"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Wikidata",
+              "detail": "nombre «Museo de Paleontología de la UNMSM»"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q47067834": {
+          "primary_discipline": "CN07",
+          "secondary_disciplines": [
+            "CN03"
+          ],
+          "branches": [],
+          "tags": [
+            "historia natural"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Wikidata",
+              "detail": "nombre: Museo de Historia Natural de la UNSAAC"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q47163995": {
+          "primary_discipline": "CN03",
+          "secondary_disciplines": [
+            "CN08"
+          ],
+          "branches": [],
+          "tags": [
+            "biodiversidad"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Wikidata",
+              "detail": "nombre «Museo de Biodiversidad del Perú»; sitio mubi-peru.org"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q18417005": {
+          "primary_discipline": "CN07",
+          "secondary_disciplines": [],
+          "branches": [],
+          "tags": [
+            "ciencias naturales"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Wikidata",
+              "detail": "nombre «Museo de Ciencias Naturales de Chiclayo»"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q15528948": {
+          "primary_discipline": "CN03",
+          "secondary_disciplines": [
+            "CA01",
+            "CS02"
+          ],
+          "branches": [],
+          "tags": [
+            "etnobotánica"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Wikidata",
+              "detail": "descripción «museo etnobotánico en Cusco»"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q5098175": {
+          "primary_discipline": null,
+          "secondary_disciplines": [
+            "CN01",
+            "CA02"
+          ],
+          "branches": [
+            "CN",
+            "CA"
+          ],
+          "tags": [
+            "museo de niños",
+            "ciencia y tecnología"
+          ],
+          "multidisciplinary": true,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Revista de la Fundación Museo de los Niños (Dialnet)",
+              "detail": "museo de ciencia y tecnología para niños, Caracas"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q133279031": {
+          "primary_discipline": "CA06",
+          "secondary_disciplines": [
+            "CS06"
+          ],
+          "branches": [],
+          "tags": [
+            "buque museo",
+            "lago Titicaca"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+              "detail": "p. 396: Buque Museo Yavarí"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        },
+        "Q1876154": {
+          "primary_discipline": "CN07",
+          "secondary_disciplines": [
+            "CN03",
+            "CS02"
+          ],
+          "branches": [],
+          "tags": [
+            "historia natural"
+          ],
+          "multidisciplinary": false,
+          "institution_type": null,
+          "evidence": [
+            {
+              "source": "Wikidata",
+              "detail": "museo de historia natural"
+            }
+          ],
+          "reviewed_on": "2026-11-27"
+        }
+      },
+      "workspace": {
+        "schema_version": "2.0",
+        "generated_at": "2026-11-28T15:47:11.841699+00:00",
+        "country_qid": "Q736",
+        "privacy": "local-research-only",
+        "records": [],
+        "matches": [],
+        "unmatched": [],
+        "proposals": [
+          {
+            "id": "JR-MV-04-P31",
+            "qid": "Q6034022",
+            "institution_name": "Museo de Historia Natural Gustavo Orcés V.",
+            "external_id": null,
+            "property": "P31",
+            "current_value": "museo (Q33506)",
+            "proposed_value": "Q1970365",
+            "proposed_class_qid": "Q1970365",
+            "source_urls": [
+              "https://www.epn.edu.ec/wp-content/uploads/2021/06/CARTA-INVITACION.pdf"
+            ],
+            "evidence": "Dato sugerido para P31: \"Q1970365\". Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+            "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+            "status": "needs-evidence",
+            "reviewer": "",
+            "reviewed_at": null,
+            "review_history": [],
+            "identity_confirmed": false,
+            "independent_source_confirmed": false,
+            "source_content_checked": false,
+            "source_date": "2026-11-27",
+            "source_family": "Jokabel Rojas / 78f53ab / MV-04",
+            "contributions": [
+              {
+                "contributor": "Jokabel Rojas",
+                "original_id": "MV-04",
+                "commit": "78f53ab58e90a471de9d0f9c87d7f2ba66705751",
+                "original": null
+              }
+            ],
+            "missing_evidence": [
+              "Revisión humana documentada",
+              "Confirmar el valor individual de P31"
+            ]
+          },
+          {
+            "id": "JR-MV-04-P131",
+            "qid": "Q6034022",
+            "institution_name": "Museo de Historia Natural Gustavo Orcés V.",
+            "external_id": null,
+            "property": "P131",
+            "current_value": "museo (Q33506)",
+            "proposed_value": null,
+            "proposed_class_qid": null,
+            "source_urls": [
+              "https://www.epn.edu.ec/wp-content/uploads/2021/06/CARTA-INVITACION.pdf"
+            ],
+            "evidence": "Dato sugerido para P131: null. Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+            "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+            "status": "needs-evidence",
+            "reviewer": "",
+            "reviewed_at": null,
+            "review_history": [],
+            "identity_confirmed": false,
+            "independent_source_confirmed": false,
+            "source_content_checked": false,
+            "source_date": "2026-11-27",
+            "source_family": "Jokabel Rojas / 78f53ab / MV-04",
+            "contributions": [
+              {
+                "contributor": "Jokabel Rojas",
+                "original_id": "MV-04",
+                "commit": "78f53ab58e90a471de9d0f9c87d7f2ba66705751",
+                "original": null
+              }
+            ],
+            "missing_evidence": [
+              "Revisión humana documentada",
+              "Confirmar el valor individual de P131"
+            ]
+          },
+          {
+            "id": "JR-MV-05-P31",
+            "qid": "Q5334343",
+            "institution_name": "Museo Nacional de Medicina Eduardo Estrella",
+            "external_id": null,
+            "property": "P31",
+            "current_value": "museo nacional (Q17431399); sin coordenadas",
+            "proposed_value": "Q3329663",
+            "proposed_class_qid": "Q3329663",
+            "source_urls": [],
+            "evidence": "Dato sugerido para P31: \"Q3329663\". Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+            "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+            "status": "needs-evidence",
+            "reviewer": "",
+            "reviewed_at": null,
+            "review_history": [],
+            "identity_confirmed": false,
+            "independent_source_confirmed": false,
+            "source_content_checked": false,
+            "source_date": "2026-11-27",
+            "source_family": "Jokabel Rojas / 78f53ab / MV-05",
+            "contributions": [
+              {
+                "contributor": "Jokabel Rojas",
+                "original_id": "MV-05",
+                "commit": "78f53ab58e90a471de9d0f9c87d7f2ba66705751",
+                "original": null
+              }
+            ],
+            "missing_evidence": [
+              "Revisión humana documentada",
+              "Confirmar el valor individual de P31",
+              "URL/documento y página verificables de la fuente independiente"
+            ]
+          },
+          {
+            "id": "JR-MV-05-P131",
+            "qid": "Q5334343",
+            "institution_name": "Museo Nacional de Medicina Eduardo Estrella",
+            "external_id": null,
+            "property": "P131",
+            "current_value": "museo nacional (Q17431399); sin coordenadas",
+            "proposed_value": null,
+            "proposed_class_qid": null,
+            "source_urls": [],
+            "evidence": "Dato sugerido para P131: null. Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+            "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+            "status": "needs-evidence",
+            "reviewer": "",
+            "reviewed_at": null,
+            "review_history": [],
+            "identity_confirmed": false,
+            "independent_source_confirmed": false,
+            "source_content_checked": false,
+            "source_date": "2026-11-27",
+            "source_family": "Jokabel Rojas / 78f53ab / MV-05",
+            "contributions": [
+              {
+                "contributor": "Jokabel Rojas",
+                "original_id": "MV-05",
+                "commit": "78f53ab58e90a471de9d0f9c87d7f2ba66705751",
+                "original": null
+              }
+            ],
+            "missing_evidence": [
+              "Revisión humana documentada",
+              "Confirmar el valor individual de P131",
+              "URL/documento y página verificables de la fuente independiente"
+            ]
+          },
+          {
+            "id": "JR-MV-05-P6375",
+            "qid": "Q5334343",
+            "institution_name": "Museo Nacional de Medicina Eduardo Estrella",
+            "external_id": null,
+            "property": "P6375",
+            "current_value": "museo nacional (Q17431399); sin coordenadas",
+            "proposed_value": null,
+            "proposed_class_qid": null,
+            "source_urls": [],
+            "evidence": "Dato sugerido para P6375: null. Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+            "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+            "status": "needs-evidence",
+            "reviewer": "",
+            "reviewed_at": null,
+            "review_history": [],
+            "identity_confirmed": false,
+            "independent_source_confirmed": false,
+            "source_content_checked": false,
+            "source_date": "2026-11-27",
+            "source_family": "Jokabel Rojas / 78f53ab / MV-05",
+            "contributions": [
+              {
+                "contributor": "Jokabel Rojas",
+                "original_id": "MV-05",
+                "commit": "78f53ab58e90a471de9d0f9c87d7f2ba66705751",
+                "original": null
+              }
+            ],
+            "missing_evidence": [
+              "Revisión humana documentada",
+              "Confirmar el valor individual de P6375",
+              "URL/documento y página verificables de la fuente independiente"
+            ]
+          },
+          {
+            "id": "JR-MV-06-P31",
+            "qid": "Q2581892",
+            "institution_name": "Observatorio Astronómico de Quito",
+            "external_id": null,
+            "property": "P31",
+            "current_value": "observatorio astronómico (Q1254933); sin descripción",
+            "proposed_value": "Q26958712",
+            "proposed_class_qid": "Q26958712",
+            "source_urls": [
+              "https://oaq.epn.edu.ec/"
+            ],
+            "evidence": "Dato sugerido para P31: \"Q26958712\". Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+            "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+            "status": "needs-evidence",
+            "reviewer": "",
+            "reviewed_at": null,
+            "review_history": [],
+            "identity_confirmed": false,
+            "independent_source_confirmed": false,
+            "source_content_checked": false,
+            "source_date": "2026-11-27",
+            "source_family": "Jokabel Rojas / 78f53ab / MV-06",
+            "contributions": [
+              {
+                "contributor": "Jokabel Rojas",
+                "original_id": "MV-06",
+                "commit": "78f53ab58e90a471de9d0f9c87d7f2ba66705751",
+                "original": null
+              }
+            ],
+            "missing_evidence": [
+              "Revisión humana documentada",
+              "Confirmar el valor individual de P31"
+            ]
+          }
+        ],
+        "findings": [],
+        "reports": []
+      },
+      "queryAudit": []
+    }
+  }
+}

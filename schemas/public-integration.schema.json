@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Public factual DMQ integration (no full directory)",
+  "type": "object",
+  "required": [
+    "version",
+    "contributor",
+    "commit",
+    "countries"
+  ],
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "countries": {
+      "type": "object",
+      "required": [
+        "ec"
+      ],
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "matrix",
+          "omissions",
+          "workspace",
+          "outside"
+        ],
+        "properties": {
+          "matrix": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "qid",
+                "name",
+                "original",
+                "state",
+                "provenance"
+              ],
+              "properties": {
+                "qid": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "pattern": "^Q[1-9][0-9]*$"
+                },
+                "state": {
+                  "const": "pending-review"
+                },
+                "original": {
+                  "type": "object",
+                  "required": [
+                    "ID fuente externa"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "ID fuente externa": {
+                      "type": "string",
+                      "pattern": "^EC[0-9]+$"
+                    }
+                  }
+                }
+              }
+            },
+            "minItems": 41,
+            "maxItems": 41
+          },
+          "omissions": {
+            "type": "array"
+          },
+          "outside": {
+            "type": "array"
+          },
+          "workspace": {
+            "type": "object",
+            "required": [
+              "records",
+              "matches",
+              "proposals",
+              "privacy"
+            ],
+            "properties": {
+              "privacy": {
+                "const": "local-research-only"
+              },
+              "records": {
+                "type": "array",
+                "maxItems": 0
+              },
+              "matches": {
+                "type": "array",
+                "maxItems": 0
+              },
+              "reports": {
+                "type": "array",
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      },
+      "maxProperties": 1
+    }
+  }
+}

@@ -1,17 +1,59 @@
 {
-  "status": "original-editorial-awaiting-team-publication-approval",
+  "status": "original-editorial-CC-BY-4.0-authorized-by-project-owner",
   "consulted_at": "2026-11-29",
   "note": "Redacción nueva basada en las fuentes indicadas; no son traducciones revisadas por Cynthia ni propuestas de descripción para Wikidata.",
   "institutions": {
     "EC130": {
       "es": "El museo de historia natural de la Escuela Politécnica Nacional vincula sus colecciones y actividades educativas con la biodiversidad y la conservación. Su página institucional presenta investigación biológica y divulgación dirigidas al público.",
       "en": "The natural history museum of Escuela Politécnica Nacional connects its collections and educational activities with biodiversity and conservation. Its institutional page presents biological research and public science outreach.",
-      "sources": ["https://www.epn.edu.ec/museo/"]
+      "sources": [
+        "https://www.epn.edu.ec/museo/"
+      ]
     },
     "EC151": {
       "es": "El Museo Interactivo de Ciencia forma parte de la Fundación Museos de la Ciudad. Su portal reúne información de exposiciones y agenda, así como reservas y condiciones de visita.",
       "en": "Museo Interactivo de Ciencia is part of Fundación Museos de la Ciudad. Its website provides exhibition and programme information, along with reservations and visitor information.",
-      "sources": ["https://fundacionmuseosquito.gob.ec/museo-interactivo-de-ciencia/"]
+      "sources": [
+        "https://fundacionmuseosquito.gob.ec/museo-interactivo-de-ciencia/"
+      ]
+    },
+    "EC159": {
+      "es": "El Museo Nacional de Historia de la Medicina Eduardo Estrella presenta colecciones relacionadas con la evolución de la medicina en Ecuador. El Ministerio de Salud y la red municipal documentan sus muestras y su sede en el antiguo Hospital Eugenio Espejo.",
+      "en": "Museo Nacional de Historia de la Medicina Eduardo Estrella presents collections about the development of medicine in Ecuador. The Ministry of Health and the municipal museum network document its exhibitions and its location in the former Eugenio Espejo Hospital.",
+      "sources": [
+        "https://www.salud.gob.ec/la-historia-y-evolucion-de-la-medicina-nacional-en-un-solo-museo/",
+        "https://museosquito.gob.ec/espacios/museo-nacional-de-la-historia-de-la-medicina-eduardo-estrella/"
+      ]
+    },
+    "EC127": {
+      "es": "Casa del Alabado conserva una colección de objetos arqueológicos de culturas del Ecuador antiguo. Su página de colección permite conocer los materiales y contextos culturales representados.",
+      "en": "Casa del Alabado holds archaeological objects from cultures of ancient Ecuador. Its collection page introduces the materials and cultural contexts represented.",
+      "sources": [
+        "https://alabado.org/coleccion/"
+      ]
+    },
+    "EC133": {
+      "es": "El Museo de la Ciudad aborda la historia y la memoria social de Quito. Funciona en el antiguo Hospital San Juan de Dios, según su ficha en la red municipal de museos.",
+      "en": "Museo de la Ciudad explores the history and social memory of Quito. Its municipal museum network entry places it in the former San Juan de Dios Hospital.",
+      "sources": [
+        "https://museosquito.gob.ec/espacios/museo-de-la-ciudad/"
+      ]
+    },
+    "EC122": {
+      "es": "El Museo Casa de Sucre interpreta la antigua vivienda familiar de Antonio José de Sucre y su contexto histórico. La ficha municipal describe una propuesta museográfica vinculada a la vida doméstica y los procesos de independencia.",
+      "en": "Museo Casa de Sucre interprets the former family home of Antonio José de Sucre and its historical context. The municipal entry describes displays about domestic life and the independence period.",
+      "sources": [
+        "https://museosquito.gob.ec/espacios/museo-casa-de-sucre/"
+      ]
+    },
+    "EC173": {
+      "es": "La ficha municipal ubica el Museo de Sitio Intiñán en San Antonio de Pichincha, junto a la Mitad del Mundo. Su identificación territorial más precisa en Wikidata continúa en revisión.",
+      "en": "The municipal entry locates Museo de Sitio Intiñán in San Antonio de Pichincha, near Mitad del Mundo. Its more precise territorial identification in Wikidata remains under review.",
+      "sources": [
+        "https://museosquito.gob.ec/espacios/museo-de-sitio-intinan/"
+      ]
     }
-  }
+  },
+  "license": "CC-BY-4.0",
+  "attribution": "Mapa Vivo — Eternal Horizon"
 }

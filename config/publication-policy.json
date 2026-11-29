@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "profile": "factual-minimum-v1",
+  "original_text_license": "CC-BY-4.0",
+  "attribution": "Mapa Vivo — Eternal Horizon",
+  "authorization": {
+    "by": "Ariel",
+    "date": "2026-11-29",
+    "statement": "CC BY 4.0, con atribución a Mapa Vivo — Eternal Horizon",
+    "scope": "Only newly written project texts; no grant of third-party or team-member copyrights is inferred."
+  },
+  "facts_policy": "Publish individually selected factual identifiers, names, coordinates and source links in a new project schema; no original document, full directory, original cells or copied narrative. No blanket CC0 claim.",
+  "wikidata_license": "CC0-1.0",
+  "source_documents": "Internal only. Links and bibliographic identifiers do not redistribute the documents.",
+  "team_code": "Copyright remains with respective contributors; no general software sublicense is assigned.",
+  "remote_publication_authorized": false
+}

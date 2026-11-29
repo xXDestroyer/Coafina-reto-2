@@ -7,10 +7,10 @@
     "dev": "vite --host 127.0.0.1",
     "build": "npm run build:release",
     "preview": "vite preview --host 127.0.0.1",
-    "test": "node --experimental-strip-types --test tests/domain.test.ts tests/research.test.ts tests/taxonomy.test.ts tests/home.test.ts tests/integration.test.ts tests/zona9.test.ts tests/refinement.test.ts tests/final-data.test.ts tests/release.test.mjs tests/final-selection.test.ts tests/public-candidate.test.ts",
+    "test": "node --experimental-strip-types --test tests/domain.test.ts tests/research.test.ts tests/taxonomy.test.ts tests/home.test.ts tests/integration.test.ts tests/zona9.test.ts tests/refinement.test.ts tests/final-data.test.ts tests/release.test.mjs tests/final-selection.test.ts tests/public-candidate.test.ts tests/closing.test.ts",
     "build:review": "tsc --noEmit && vite build --mode review",
     "preview:review": "vite preview --host 127.0.0.1 --outDir dist-review",
-    "build:release": "tsc --noEmit && vite build --mode release",
+    "build:release": "tsc --noEmit && vite build --mode release && node scripts/audit-public.mjs",
     "build:candidate": "tsc --noEmit && vite build --mode candidate",
     "preview:candidate": "vite preview --host 127.0.0.1 --outDir dist-candidate",
     "consolidate": "node --experimental-strip-types scripts/consolidate-proposals.ts && python -m pipeline.consolidation",
@@ -25,5 +25,8 @@
     "@types/leaflet.markercluster": "^1.5.6",
     "typescript": "~5.9.3",
     "vite": "^6.4.1"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }

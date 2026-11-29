@@ -1,3 +1,5 @@
+> Este informe conserva un estado anterior. Estado de cierre: [informe vigente](project-closing-report.md), [perfil factual y licencias](public-release-rights.md) y [despliegue](deploy-public.md). No se redistribuyen los originales; el perfil nuevo tiene revisión propia.
+
 # Consolidación de contribuciones y preparación pública
 
 29 de noviembre de 2026 · America/Guayaquil. Rama `codex/zona9-final-data`, base

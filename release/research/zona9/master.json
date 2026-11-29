@@ -1,0 +1,4149 @@
+{
+  "version": "zona9-1.0",
+  "generated_at": "2026-11-28T21:22:53.472973+00:00",
+  "territory": "zona9",
+  "selectionVersion": "final41",
+  "records": [
+    {
+      "id": "EC114",
+      "name": "Museo Abya Yala",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS05",
+        "CS02"
+      ],
+      "primaryDiscipline": "CS05",
+      "classification": "CS05 · CS02",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Mariscal Sucre",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": "2026-11-27",
+      "normalizedName": "museo abya yala",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [
+        {
+          "latitude": -0.20767319444444,
+          "longitude": -78.488920611111,
+          "identity_confirmed": false
+        }
+      ],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 2,
+        "page": 154
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "identity-pending",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-amazonico-abya-yala-a2f0065d9",
+            "https://www.ups.edu.ec/museo-abyayala",
+            "https://repositorio.uasb.edu.ec/items/3cf4a5e8-7375-4c8f-aa18-303f4f9a72f2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC115",
+      "name": "Museo Aeronáutico y del Espacio",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Revisar núcleo científico",
+      "disciplines": [
+        "CS06",
+        "CA06",
+        "CA08"
+      ],
+      "primaryDiscipline": null,
+      "classification": "CS06 · CA06 · CA08",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "La Concepción",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo aeronautico y del espacio",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 3,
+        "page": 155
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "La Concepción",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS06",
+        "CA06",
+        "CA08"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://www.fae.mil.ec/museo-aeronautico-y-del-espacio/",
+            "https://www.fae.mil.ec/fuerza-aerea-ecuatoriana-invita-a-visitar-el-museo-aeronautico-y-del-espacio/",
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-aeronautico-espacio-af1d78c07#google_vignette",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC116",
+      "name": "Museo Alberto Mena Caamaño",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS06"
+      ],
+      "primaryDiscipline": "CS06",
+      "classification": "CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Centro Histórico",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": "Q18416960",
+      "capturedAt": "2026-11-27",
+      "normalizedName": "museo alberto mena caamano",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [
+        {
+          "latitude": -0.2198662,
+          "longitude": -78.5131179,
+          "identity_confirmed": false
+        }
+      ],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 4,
+        "page": 156
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q18416960",
+        "raw": "Q18416960",
+        "candidates": [
+          "Q18416960"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2390190527,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://devueltaalcentro.com/locales/museo-de-cera-o-mena-caamano/",
+            "https://cultura.quito.gob.ec/?p=2877",
+            "https://pam.quito.gob.ec/MDMQ_Tramites/Operativas/FrmFichaTramite?codtt=376",
+            "https://www.wikidata.org/wiki/Q18416960",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC117",
+      "name": "Centro Cultural Antiguo Círculo Militar",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS06"
+      ],
+      "primaryDiscipline": "CS06",
+      "classification": "CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Centro Histórico",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": "Q126546688",
+      "capturedAt": null,
+      "normalizedName": "centro cultural antiguo circulo militar",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 5,
+        "page": 157
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q126546688",
+        "raw": "Q126546688",
+        "candidates": [
+          "Q126546688"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2540307728,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false,
+        "identity_note": "Entidad compartida con observatorio/palacio; no se afirma una ficha museística independiente."
+      },
+      "parishCandidate": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/antiguo-circulo-militar/",
+            "https://micequito.ec/venues/antiguo-circulo-militar/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC118",
+      "name": "Museo Antropológico Antonio Santiana",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS05",
+        "CS02"
+      ],
+      "primaryDiscipline": "CS05",
+      "classification": "CS05 · CS02",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Belisario Quevedo",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo antropologico antonio santiana",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 6,
+        "page": 158
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Belisario Quevedo",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS05",
+        "CS02"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-antropologico-antonio-santiana/",
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-antropologico-antonio-santiana-ab40e5ea4",
+            "https://www.facebook.com/MuseoAntonioSantianaUCE/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC119",
+      "name": "Registro histórico excluido · EC119",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC119",
+      "originalInclusion": "Excluido — arte",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 7,
+        "page": 159
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC120",
+      "name": "Registro histórico excluido · EC120",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": "2026-11-27",
+      "normalizedName": "EC120",
+      "originalInclusion": "Excluido — arte",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 8,
+        "page": 160
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC121",
+      "name": "Registro histórico excluido · EC121",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": "2026-11-27",
+      "normalizedName": "EC121",
+      "originalInclusion": "Excluido — arte",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 9,
+        "page": 161
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC122",
+      "name": "Museo Casa de Sucre",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS06"
+      ],
+      "primaryDiscipline": "CS06",
+      "classification": "CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Centro Histórico",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": "Q18416972",
+      "capturedAt": "2026-11-27",
+      "normalizedName": "museo casa de sucre",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [
+        {
+          "latitude": -0.221667,
+          "longitude": -78.5131,
+          "identity_confirmed": false
+        }
+      ],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 10,
+        "page": 162
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q18416972",
+        "raw": "Q18416972",
+        "candidates": [
+          "Q18416972"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2422374189,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-casa-de-sucre/",
+            "https://visitquito.ec/es/travel/cultura/museo-de-la-defensa-casa-de-sucre/",
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-casa-sucre-acb787cad",
+            "https://www.wikidata.org/wiki/Q18416972",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC123",
+      "name": "Centro Cívico Cultural, Museo y Biblioteca Mariscal Sucre",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS06"
+      ],
+      "primaryDiscipline": "CS06",
+      "classification": "CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Chillogallo",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "centro civico cultural, museo y biblioteca mariscal sucre",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 11,
+        "page": 163
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Chillogallo",
+        "qid": "Q5099109",
+        "raw": "Q5099109",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://remab.culturaypatrimonio.gob.ec/perfilrepositorio?hash=bae2285d33997d54239102f8ed806e68",
+            "https://www.facebook.com/CentroCivicoCulturalMariscalSucre/about/",
+            "https://museosquito.gob.ec/espacios/centro-civico-cultural-museo-y-biblioteca-mariscal-sucre/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC124",
+      "name": "Registro histórico excluido · EC124",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC124",
+      "originalInclusion": "Excluido — arte",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 12,
+        "page": 164
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC125",
+      "name": "Registro histórico excluido · EC125",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC125",
+      "originalInclusion": "Excluido — arte",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 13,
+        "page": 165
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC126",
+      "name": "Registro histórico excluido · EC126",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC126",
+      "originalInclusion": "Excluido — arte",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 14,
+        "page": 166
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC127",
+      "name": "Museo de Arte Precolombino Casa del Alabado",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS05"
+      ],
+      "primaryDiscipline": "CS05",
+      "classification": "CS05",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Centro Histórico",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": "Q6033890",
+      "capturedAt": "2026-11-27",
+      "normalizedName": "museo de arte precolombino casa del alabado",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [
+        {
+          "latitude": -0.221258,
+          "longitude": -78.515822,
+          "identity_confirmed": false
+        }
+      ],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 15,
+        "page": 167
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q6033890",
+        "raw": "Q6033890",
+        "candidates": [
+          "Q6033890"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2377493453,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS05"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://alabado.org/planifica-tu-visita/",
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-casa-alabado-ab06b9465",
+            "https://www.wikidata.org/wiki/Q6033890",
+            "https://museosquito.gob.ec/espacios/museo-de-arte-precolombino-casa-del-albado/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC128",
+      "name": "Museo de Artesanías del Ecuador Mindalae",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS02",
+        "CS06"
+      ],
+      "primaryDiscipline": "CS02",
+      "classification": "CS02 · CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Mariscal Sucre",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo de artesanias del ecuador mindalae",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 16,
+        "page": 168
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS02",
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://mindalae.com.ec/",
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-etnohistorico-mindalae-a6b4m0l2j",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC129",
+      "name": "Museo Ecuatoriano de Ciencias Naturales",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Candidato núcleo científico",
+      "disciplines": [
+        "CN07"
+      ],
+      "primaryDiscipline": "CN07",
+      "classification": "CN07",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Iñaquito",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo de ciencias naturales",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 17,
+        "page": 169
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Iñaquito",
+        "qid": "Q4886828",
+        "raw": "Q4886828",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CN07"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://juntanza.org/museo-ecuatoriano-de-ciencias-naturales/",
+            "https://museosdelacuidaddequito.wordpress.com/2017/05/12/museo-ecuatoriano-de-ciencias-naturales/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC130",
+      "name": "Museo de Historia Natural Gustavo Orcés V.",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Candidato núcleo científico",
+      "disciplines": [
+        "CN07",
+        "CN03",
+        "CN05"
+      ],
+      "primaryDiscipline": "CN07",
+      "classification": "CN07 · CN03 · CN05",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Mariscal Sucre",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": "https://www.epn.edu.ec/museo/",
+      "qidCandidate": "Q6034022",
+      "capturedAt": "2026-11-27",
+      "normalizedName": "museo de historia natural gustavo orces v.",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [
+        {
+          "latitude": -0.210394,
+          "longitude": -78.492844,
+          "identity_confirmed": false
+        }
+      ],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 18,
+        "page": 170
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q6034022",
+        "raw": "Q6034022",
+        "candidates": [
+          "Q6034022"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2492211494,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CN07",
+        "CN03",
+        "CN05"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://www.epn.edu.ec/museo/",
+            "https://museosquito.gob.ec/espacios/museo-de-historia-natural-gustavo-orces-v/",
+            "https://www.wikidata.org/wiki/Q6034022",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC131",
+      "name": "Museo de Instrumentos Musicales Pedro Pablo Traversari de la CCE",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS02"
+      ],
+      "primaryDiscipline": "CS02",
+      "classification": "CS02",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Itchimbia",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo de instrumentos musicales pedro pablo traversari de la cce",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 19,
+        "page": 171
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Itchimbia",
+        "qid": "Q6094307",
+        "raw": "Q6094307",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS02"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://www.museos-cce.com/museo-casa",
+            "https://www.gob.ec/cce/tramites/acceso-visitas-guiadas-museos-cce",
+            "https://museosquito.gob.ec/espacios/museo-casa-cce/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC132",
+      "name": "Museo de la Biblioteca Ecuatoriana Aurelio Espinoza Pólit",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS06"
+      ],
+      "primaryDiscipline": "CS06",
+      "classification": "CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Cotocollao",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo de la biblioteca ecuatoriana aurelio espinoza polit",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 20,
+        "page": 172
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Cotocollao",
+        "qid": "Q5175417",
+        "raw": "Q5175417",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/biblioteca-ecuatoriana-aurelio-espinosa-polit/",
+            "https://beaep.ec/contacto/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC133",
+      "name": "Museo de la Ciudad",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS06"
+      ],
+      "primaryDiscipline": "CS06",
+      "classification": "CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Centro Histórico (barrio San Roque)",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": "Q19896440",
+      "capturedAt": "2026-11-27",
+      "normalizedName": "museo de la ciudad",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [
+        {
+          "latitude": -0.223056,
+          "longitude": -78.515,
+          "identity_confirmed": false
+        }
+      ],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 21,
+        "page": 173
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q19896440",
+        "raw": "Q19896440",
+        "candidates": [
+          "Q19896440"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2441970116,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Centro Histórico (barrio San Roque)",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "http://museosquito.gob.ec",
+            "http://fundacionmuseosquito.gob.ec",
+            "https://museosquito.gob.ec/espacios/museo-de-la-ciudad/",
+            "https://www.wikidata.org/wiki/Q19896440",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC134",
+      "name": "Museo de la Escuela Nacional de Enfermería Iralda Benítez de Núñez",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Revisar núcleo científico",
+      "disciplines": [
+        "CS06"
+      ],
+      "primaryDiscipline": "CS06",
+      "classification": "CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Itchimbía",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo de la escuela nacional de enfermeria iralda benitez de nunez",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 22,
+        "page": 174
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Itchimbía",
+        "qid": "Q6094307",
+        "raw": "Q6094307",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-de-enfermeria-iralda-benitez-de-nunez/",
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-escuela-enfermeria-auw4fonjl",
+            "https://www.uce.edu.ec/web/muce",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC135",
+      "name": "Museo de la Presidencia",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS06"
+      ],
+      "primaryDiscipline": "CS06",
+      "classification": "CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Centro Histórico",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo de la presidencia",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 23,
+        "page": 175
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC136",
+      "name": "Museo de Sitio La Florida",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS05"
+      ],
+      "primaryDiscipline": "CS05",
+      "classification": "CS05",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Sector La Florida Alta (San Vicente); parroquia por verificar",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": "Q122840060",
+      "capturedAt": "2026-11-27",
+      "normalizedName": "museo de sitio la florida",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [
+        {
+          "latitude": -0.14696625626572288,
+          "longitude": -78.50736107920429,
+          "identity_confirmed": false
+        }
+      ],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 24,
+        "page": 176
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q122840060",
+        "raw": "Q122840060",
+        "candidates": [
+          "Q122840060"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2404626821,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Sector La Florida Alta (San Vicente); parroquia por verificar",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS05"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-de-sitio-la-florida/",
+            "https://www.wikidata.org/wiki/Q122840060",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC137",
+      "name": "Museo de Sitio y Parque Arqueológico y Ecológico Rumipamba",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Revisar núcleo científico",
+      "disciplines": [
+        "CS05",
+        "CN08"
+      ],
+      "primaryDiscipline": null,
+      "classification": "CS05 · CN08",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Rumipamba",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo de sitio y parque arqueologico y ecologico rumipamba",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 25,
+        "page": 177
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Rumipamba",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS05",
+        "CN08"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/parque-arqueologico-y-ecologico-rumipamba/",
+            "https://patrimonio.quito.gob.ec/?p=4994",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC138",
+      "name": "Registro histórico excluido · EC138",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC138",
+      "originalInclusion": "Excluido — religioso (revisar foco)",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 26,
+        "page": 178
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC139",
+      "name": "Museo del Observatorio Astronómico",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Candidato núcleo científico",
+      "disciplines": [
+        "CN04",
+        "CN01"
+      ],
+      "primaryDiscipline": "CN04",
+      "classification": "CN04 · CN01",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Itchimbía (Parque La Alameda)",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": "Q2581892",
+      "capturedAt": null,
+      "normalizedName": "museo del observatorio astronomico",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 27,
+        "page": 179
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q2581892",
+        "raw": "Q2581892",
+        "candidates": [
+          "Q2581892"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2479271575,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false,
+        "identity_note": "Entidad compartida con observatorio/palacio; no se afirma una ficha museística independiente."
+      },
+      "parishCandidate": {
+        "name": "Itchimbía (Parque La Alameda)",
+        "qid": "Q6094307",
+        "raw": "Q6094307",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CN04",
+        "CN01"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://oaq.epn.edu.ec/museo/index.php/horario-y-tarifas",
+            "https://museosquito.gob.ec/espacios/museo-del-observatorio-astronomico-de-quito/",
+            "https://www.facebook.com/OAQEcuador/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC140",
+      "name": "Registro histórico excluido · EC140",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC140",
+      "originalInclusion": "Excluido — religioso (revisar foco)",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 28,
+        "page": 180
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC141",
+      "name": "Museo del Tren de Chimbacalle",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Revisar núcleo científico",
+      "disciplines": [
+        "CS06",
+        "CA06"
+      ],
+      "primaryDiscipline": null,
+      "classification": "CS06 · CA06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Chimbacalle",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo del tren de chimbacalle",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 29,
+        "page": 181
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Chimbacalle",
+        "qid": "Q113459520",
+        "raw": "Q113459520",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS06",
+        "CA06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-tren-chimbacalle-cerrado-temporalmente-a5e0a5da2",
+            "https://trenecuador.org/tren-crucero/chimbacalle/",
+            "https://www.facebook.com/FerrocarrilECU/?locale=es_LA",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC142",
+      "name": "Museo Etnográfico de la CCE Benjamín Carrión",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS02"
+      ],
+      "primaryDiscipline": "CS02",
+      "classification": "CS02",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Mariscal Sucre",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo etnografico de la cce benjamin carrion",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 30,
+        "page": 182
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS02"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://www.gob.ec/cce/tramites/acceso-visitas-guiadas-museos-cce",
+            "https://www.gob.ec/cce/tramites/acceso-colecciones-museos-cce",
+            "https://www.museos-cce.com/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC143",
+      "name": "Museo Etnográfico José Mejía Lequerica",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS02"
+      ],
+      "primaryDiscipline": "CS02",
+      "classification": "CS02",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Centro Histórico",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo etnografico jose mejia lequerica",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 31,
+        "page": 183
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS02"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/etnografico-mejia-cerrado-temporalmente-a1cbed84a",
+            "https://museosquito.wordpress.com/contactos/",
+            "http://museosdequito-nadiapovea.blogspot.com/p/museo-etnografico-jose-mejia-lequerica.html",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC144",
+      "name": "Registro histórico excluido · EC144",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC144",
+      "originalInclusion": "Excluido — religioso (revisar foco)",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 32,
+        "page": 184
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC145",
+      "name": "Registro histórico excluido · EC145",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": "2026-11-27",
+      "normalizedName": "EC145",
+      "originalInclusion": "Excluido — religioso (revisar foco)",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 33,
+        "page": 185
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC146",
+      "name": "Casa Museo Guayasamín",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS05"
+      ],
+      "primaryDiscipline": "CS05",
+      "classification": "CS05",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Iñaquito (barrio Bellavista)",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "casa museo guayasamin",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 34,
+        "page": 186
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Iñaquito (barrio Bellavista)",
+        "qid": "Q4886828",
+        "raw": "Q4886828",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS05"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://www.guayasamin.org/contacto.html",
+            "https://www.instagram.com/fundacion.guayasamin/",
+            "https://museosquito.gob.ec/espacios/fundacion-guayasamin/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC147",
+      "name": "Registro histórico excluido · EC147",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC147",
+      "originalInclusion": "Excluido — religioso (revisar foco)",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 35,
+        "page": 187
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC148",
+      "name": "Registro histórico excluido · EC148",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC148",
+      "originalInclusion": "Excluido — religioso (revisar foco)",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 36,
+        "page": 188
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC149",
+      "name": "Registro histórico excluido · EC149",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC149",
+      "originalInclusion": "Excluido — religioso (revisar foco)",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 37,
+        "page": 189
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC150",
+      "name": "Registro histórico excluido · EC150",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Candidato núcleo científico",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC150",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 38,
+        "page": 190
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC151",
+      "name": "Museo Interactivo de Ciencia (MIC)",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Candidato núcleo científico",
+      "disciplines": [
+        "CN01",
+        "CA02",
+        "CF01"
+      ],
+      "primaryDiscipline": "CN01",
+      "classification": "CN01 · CA02 · CF01",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Chimbacalle",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": "https://fundacionmuseosquito.gob.ec/museo-interactivo-de-ciencia/",
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo interactivo de ciencia (mic)",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 39,
+        "page": 191
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "identity-pending",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Chimbacalle",
+        "qid": "Q113459520",
+        "raw": "Q113459520",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CN01",
+        "CA02",
+        "CF01"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://fundacionmuseosquito.gob.ec/quienes-somos/",
+            "https://fundacionmuseosquito.gob.ec/museo-interactivo-de-ciencia/",
+            "https://tienda.fundacionmuseosquito.gob.ec/producto/museo-interactivo-de-ciencia/",
+            "https://museosquito.gob.ec/espacios/museo-interactivo-de-ciencia/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC152",
+      "name": "Museo Jacinto Jijón y Caamaño",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS05",
+        "CS06"
+      ],
+      "primaryDiscipline": "CS05",
+      "classification": "CS05 · CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Mariscal Sucre",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": "Q111164741",
+      "capturedAt": "2026-11-27",
+      "normalizedName": "museo jacinto jijon y caamano",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 40,
+        "page": 192
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q111164741",
+        "raw": "Q111164741",
+        "candidates": [
+          "Q111164741"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2012984897,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS05",
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://www.wikidata.org/wiki/Q111164741",
+            "https://www.puce.edu.ec/centro-cultural/museo-jacinto-jijon-y-caamano/",
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-jacinto-jijon-caamano-puce-ae29de674",
+            "https://www.puce.edu.ec/investigacion/public/centroC/MUSEOS-001-PUCE",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC153",
+      "name": "Casa Museo María Augusta Urrutia",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS06"
+      ],
+      "primaryDiscipline": "CS06",
+      "classification": "CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Centro Histórico",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "casa museo maria augusta urrutia",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 41,
+        "page": 193
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "identity-pending",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/casa-museo-maria-augusta-urrutia/",
+            "https://fmdj.org/cultura1.html",
+            "https://www.instagram.com/museourrutia/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC154",
+      "name": "Centro Cultural Metropolitano",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS06"
+      ],
+      "primaryDiscipline": "CS06",
+      "classification": "CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Centro Histórico",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": "Q18418370",
+      "capturedAt": null,
+      "normalizedName": "centro cultural metropolitano",
+      "originalInclusion": "Excluido — arte",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 42,
+        "page": 194
+      },
+      "educationalDecision": {
+        "id": "EC154",
+        "inclusion": "provisional-included",
+        "disciplines": [
+          "CS06"
+        ],
+        "primaryDiscipline": "CS06",
+        "tags": [
+          "patrimonio-cultural",
+          "arte"
+        ],
+        "multidisciplinary": true,
+        "institutionalTypeProposed": "Centro cultural interdisciplinario",
+        "status": "preliminary-team-decision",
+        "evidence": "Clasificación educativa preliminar del equipo; no equivale a un tipo oficial de Wikidata.",
+        "source": "Directorio Nacional de Museos 2019, p. 194; decisión del equipo en esta etapa",
+        "reference": "config/territory-overrides.json#EC154",
+        "historicalNote": "Pendiente de validación institucional.",
+        "qid": null,
+        "coordinates": null
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q18418370",
+        "raw": "Q18418370",
+        "candidates": [
+          "Q18418370"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2312709442,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS06",
+        "MD"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/centro-cultural-metropolitano/",
+            "https://www.quitoinforma.gob.ec/2025/01/09/el-arte-y-la-memoria-componen-varias-exposiciones-del-centro-cultural-metropolitano/",
+            "https://www.facebook.com/centroculturalq/",
+            "https://cultura.quito.gob.ec/?p=5651",
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/galerias-centros-culturales/centro-cultural-metropolitano-quito-a3d9bposy",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC155",
+      "name": "Registro histórico excluido · EC155",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC155",
+      "originalInclusion": "Excluido — arte",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 43,
+        "page": 195
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC156",
+      "name": "Registro histórico excluido · EC156",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC156",
+      "originalInclusion": "Excluido — religioso (revisar foco)",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 44,
+        "page": 196
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC157",
+      "name": "Registro histórico excluido · EC157",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC157",
+      "originalInclusion": "Excluido — arte",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 45,
+        "page": 197
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC158",
+      "name": "Museo Nacional del Ecuador (MuNa)",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS05",
+        "CS02",
+        "CS06"
+      ],
+      "primaryDiscipline": "CS05",
+      "classification": "CS05 · CS02 · CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Mariscal Sucre",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": "Q17374407",
+      "capturedAt": "2026-11-27",
+      "normalizedName": "museo nacional del ecuador (muna)",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [
+        {
+          "latitude": -0.21,
+          "longitude": -78.495,
+          "identity_confirmed": false
+        }
+      ],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 46,
+        "page": 198
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q17374407",
+        "raw": "Q17374407",
+        "candidates": [
+          "Q17374407"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2520030041,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS05",
+        "CS02",
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://www.wikidata.org/wiki/Q17374407",
+            "https://museosquito.gob.ec/espacios/museo-nacional-del-ecuador/",
+            "https://muna.culturaypatrimonio.gob.ec/contacto/",
+            "https://www.culturaypatrimonio.gob.ec/museo-nacional-quito-provincia-de-pichincha/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC159",
+      "name": "Museo Nacional de la Historia de la Medicina Eduardo Estrella",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Candidato núcleo científico",
+      "disciplines": [
+        "CA01",
+        "CS06"
+      ],
+      "primaryDiscipline": "CA01",
+      "classification": "CA01 · CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Centro Histórico",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": "https://www.salud.gob.ec/la-historia-y-evolucion-de-la-medicina-nacional-en-un-solo-museo/",
+      "qidCandidate": "Q5334343",
+      "capturedAt": "2026-11-27",
+      "normalizedName": "museo nacional de la historia de la medicina eduardo estrella",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 47,
+        "page": 199
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q5334343",
+        "raw": "Q5334343",
+        "candidates": [
+          "Q5334343"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2422471415,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CA01",
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://www.wikidata.org/wiki/Q5334343",
+            "https://museosquito.gob.ec/espacios/museo-nacional-del-ecuador/",
+            "https://muna.culturaypatrimonio.gob.ec/contacto/",
+            "https://www.culturaypatrimonio.gob.ec/museo-nacional-quito-provincia-de-pichincha/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC160",
+      "name": "Museo Numismático del Ecuador",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS06",
+        "CS03"
+      ],
+      "primaryDiscipline": "CS06",
+      "classification": "CS06 · CS03",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Centro Histórico",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": "Q56324110",
+      "capturedAt": null,
+      "normalizedName": "museo numismatico",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 48,
+        "page": 200
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q56324110",
+        "raw": "Q56324110",
+        "candidates": [
+          "Q56324110"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2551175107,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS06",
+        "CS03"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://museodelamoneda.bce.fin.ec/index.php/contacto.html",
+            "https://museodelamoneda.bce.fin.ec/",
+            "https://www.facebook.com/museobce/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC161",
+      "name": "Museo Olga Fisch",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS05",
+        "CS02"
+      ],
+      "primaryDiscipline": "CS05",
+      "classification": "CS05 · CS02",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Mariscal Sucre",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo olga fisch",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 49,
+        "page": 201
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS05",
+        "CS02"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://museodelamoneda.bce.fin.ec/index.php/contacto.html",
+            "https://museodelamoneda.bce.fin.ec/",
+            "https://www.facebook.com/museobce/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC162",
+      "name": "Centro Cultural – Planetario del Instituto Geográfico Militar",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Candidato núcleo científico",
+      "disciplines": [
+        "CN04"
+      ],
+      "primaryDiscipline": "CN04",
+      "classification": "CN04",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Itchimbía",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "centro cultural - planetario del instituto geografico militar",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 50,
+        "page": 202
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Itchimbía",
+        "qid": "Q6094307",
+        "raw": "Q6094307",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CN04",
+        "PL"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "http://www.geograficomilitar.gob.ec/",
+            "http://www.geograficomilitar.gob.ec/centro-cultural-pedro-vicente-maldonado-planetario/",
+            "https://www.facebook.com/GeograficoMilitarEcuador/posts/-%F0%9D%90%95%F0%9D%90%A2%F0%9D%90%AC%F0%9D%90%A2%F0%9D%90%AD%F0%9D%90%9A-%F0%9D%90%9E%F0%9D%90%A5-%F0%9D%90%8F%F0%9D%90%A5%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%AD%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%A2%F0%9D%90%A8-%F0%9D%90%9D%F0%9D%90%9E%F0%9D%90%A5-%F0%9D%90%88%F0%9D%90%86%F0%9D%90%8C-a-partir-del-20-de-julio-de-2026-%F0%9D%90%87%F0%9D%90%A8%F0%9D%90%AB%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%AC-%F0%9D%90%9D%F0%9D%90%9E-%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%9C/1363151232629838/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC163",
+      "name": "Museo Templete de los Héroes y Parque Geodésico",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS05",
+        "CS06"
+      ],
+      "primaryDiscipline": null,
+      "classification": "CS05 · CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Iñaquito",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo templete de los heroes y parque geodesico",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 51,
+        "page": 203
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Iñaquito",
+        "qid": "Q4886828",
+        "raw": "Q4886828",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS05",
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-templete-heroes-aaap8l73n",
+            "https://comil1.gescolar.ec/",
+            "https://museos.culturaypatrimonio.gob.ec/siem/index.php/museos/catastro/category/241-193museotempletedelosheroesnacionalescolegiomilitareloy",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC164",
+      "name": "Museo Templo de la Patria",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS06"
+      ],
+      "primaryDiscipline": "CS06",
+      "classification": "CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "La Libertad",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": "Q131313857",
+      "capturedAt": null,
+      "normalizedName": "museo templo de la patria",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 52,
+        "page": 204
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q131313857",
+        "raw": "Q131313857",
+        "candidates": [
+          "Q131313857"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2346861174,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "La Libertad",
+        "qid": "Q9018667",
+        "raw": "Q9018667",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-templo-de-la-patria/",
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-templo-patria-cima-libertad-aa516710a",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC165",
+      "name": "Registro histórico excluido · EC165",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC165",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 53,
+        "page": 205
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC166",
+      "name": "Museo Universitario (MUCE)",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Revisar núcleo científico",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Belisario Quevedo",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo universitario (muce)",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 54,
+        "page": 206
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Belisario Quevedo",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://www.uce.edu.ec/web/muce",
+            "https://elmuce.wordpress.com/contact/",
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/galerias-centros-culturales/centro-cultural-museo-universitario-aqb2io1mc",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC167",
+      "name": "Museo Weilbauer",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS05"
+      ],
+      "primaryDiscipline": "CS05",
+      "classification": "CS05",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Mariscal Sucre",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": "Q111109459",
+      "capturedAt": "2026-11-27",
+      "normalizedName": "museo weilbauer",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 55,
+        "page": 207
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q111109459",
+        "raw": "Q111109459",
+        "candidates": [
+          "Q111109459"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2490363153,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS05"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-arqueologico-weilbauer-porras/",
+            "https://www.wikidata.org/wiki/Q111109459",
+            "https://conexion.puce.edu.ec/vive-una-experiencia-sensorial-en-el-museo-weilbauer/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC168",
+      "name": "Yaku Parque Museo del Agua",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Candidato núcleo científico",
+      "disciplines": [
+        "CN08",
+        "CN02",
+        "CN01"
+      ],
+      "primaryDiscipline": "CN08",
+      "classification": "CN08 · CN02 · CN01",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "San Juan",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": "https://fundacionmuseosquito.gob.ec/quienes-somos/",
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "yaku parque museo del agua",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 56,
+        "page": 208
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "San Juan",
+        "qid": "Q113442119",
+        "raw": "Q113442119",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CN08",
+        "CN02",
+        "CN01"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://fundacionmuseosquito.gob.ec/quienes-somos/",
+            "https://fundacionmuseosquito.gob.ec/yaku-parque-museo-del-agua/",
+            "https://tienda.fundacionmuseosquito.gob.ec/producto/yaku-parque-museo-del-agua/",
+            "https://www.facebook.com/yakuquito/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC169",
+      "name": "Registro histórico excluido · EC169",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Revisar núcleo científico",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC169",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 57,
+        "page": 209
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC170",
+      "name": "Museo de Sitio y Centro Ceremonial Tulipe",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS05",
+        "CS02"
+      ],
+      "primaryDiscipline": "CS05",
+      "classification": "CS05 · CS02",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Nanegalito",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo de sitio y centro ceremonial tulipe",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 58,
+        "page": 210
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "identity-pending",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Nanegalito",
+        "qid": "Q13190138",
+        "raw": "Q13190138",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS05",
+        "CS02"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://patrimonio.quito.gob.ec/?p=4991",
+            "https://museosquito.gob.ec/espacios/complejo-arqueologico-tulipe/",
+            "https://www.facebook.com/patrimonioquito/posts/museospatrimonio-empez%C3%B3-el-feriado-y-estamos-listos-para-recibirte-en-nuestros-m/1622079353282975/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC172",
+      "name": "Museo Etnográfico Mitad del Mundo",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Revisar núcleo científico",
+      "disciplines": [
+        "CS02"
+      ],
+      "primaryDiscipline": "CS02",
+      "classification": "CS02",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "San Antonio de Pichincha",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo etnografico mitad del mundo",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 59,
+        "page": 212
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "San Antonio de Pichincha",
+        "qid": "Q1002025",
+        "raw": "Q1002025",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS02"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://mitaddelmundo.gob.ec/contacto/",
+            "https://mitaddelmundo.gob.ec/tienda-boletos/entrada-a-ciudad-mitad-del-mundo/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC173",
+      "name": "Museo Intiñán",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS02"
+      ],
+      "primaryDiscipline": "CS02",
+      "classification": "CS02",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "San Antonio de Pichincha",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": "Q21869596",
+      "capturedAt": "2026-11-27",
+      "normalizedName": "museo intinan",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [
+        {
+          "latitude": -0.00071380555555556,
+          "longitude": -78.454411111111,
+          "identity_confirmed": false
+        }
+      ],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 60,
+        "page": 213
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q21869596",
+        "raw": "Q21869596",
+        "candidates": [
+          "Q21869596"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2475701866,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "San Antonio de Pichincha",
+        "qid": "Q1002025",
+        "raw": "Q1002025",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS02"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://museosquito.gob.ec/espacios/museo-de-sitio-intinan/",
+            "https://www.wikidata.org/wiki/Q21869596",
+            "https://www.facebook.com/museointinan/?locale=es_LA",
+            "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-intinan-mitad-mundo-aaeaa5de2",
+            "https://www.instagram.com/museo_intinan/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC174",
+      "name": "Registro histórico excluido · EC174",
+      "inclusion": "provisional-excluded",
+      "officialCandidate": "Complementario",
+      "disciplines": [],
+      "primaryDiscipline": null,
+      "classification": null,
+      "province": "",
+      "canton": "",
+      "city": "",
+      "parish": null,
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "EC174",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 61,
+        "page": 214
+      },
+      "selectionFinal": false,
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [],
+      "educationalDecision": null
+    },
+    {
+      "id": "EC175",
+      "name": "Museo Escuela del Pasillo",
+      "inclusion": "provisional-included",
+      "officialCandidate": "Complementario",
+      "disciplines": [
+        "CS06"
+      ],
+      "primaryDiscipline": "CS06",
+      "classification": "CS06",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "city": "Quito",
+      "parish": "Centro Histórico",
+      "address": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "source": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "additionalSource": null,
+      "qidCandidate": null,
+      "capturedAt": null,
+      "normalizedName": "museo escuela del pasillo",
+      "originalInclusion": "Incluido — educativo",
+      "identityConfirmed": false,
+      "coordinatesCandidate": [],
+      "phones": [],
+      "contactVerified": false,
+      "historical": true,
+      "sourceDate": "2019",
+      "reviewState": "pending-investigation",
+      "provenance": {
+        "file": "Mapa_Vivo_Zona_9_Quito.xlsx",
+        "sha256": "b86e41b8ac0db8eb1ae9dd83cca8a38d90b3d3b897958c7f24f5b3902d3c9d86",
+        "sheet": "Inventario DMQ",
+        "row": 62,
+        "page": 215
+      },
+      "selectionFinal": true,
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parishCandidate": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "wordEducationalCodes": [
+        "CS06"
+      ],
+      "original": {},
+      "wordBaseline": {},
+      "researchSources": [
+        {
+          "text": "Referencias documentales de la ficha; respaldo de cada campo pendiente de revisión.",
+          "urls": [
+            "https://www.museopasillo.gob.ec/contacto/",
+            "https://www.gob.ec/pr/tramites/ingreso-museos-presidencia-republica-0",
+            "https://www.instagram.com/museopasilloec/",
+            "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+          ]
+        }
+      ]
+    }
+  ],
+  "proposalsOriginal": [
+    {
+      "ID": "EC130",
+      "QID": "Q6034022",
+      "Propiedad": "P31",
+      "Valor captura": "Q33506",
+      "Valor propuesto": "Q1970365",
+      "Acción manual": "Añadir tipo específico; revisar si mantener genérico",
+      "Fuente": "https://www.epn.edu.ec/museo/",
+      "Evidencia resumida": "Comparación de investigación; evidencia independiente pendiente.",
+      "Justificación": "Comparación de investigación; evidencia independiente pendiente.",
+      "Estado": "Candidato respaldado; revalidar ficha y jerarquía"
+    },
+    {
+      "ID": "EC130",
+      "QID": "Q6034022",
+      "Propiedad": "Descripción es",
+      "Valor captura": "Ausente en captura",
+      "Valor propuesto": null,
+      "Acción manual": "Añadir descripción breve original",
+      "Fuente": "https://www.epn.edu.ec/museo/",
+      "Evidencia resumida": "Comparación de investigación; evidencia independiente pendiente.",
+      "Justificación": "Comparación de investigación; evidencia independiente pendiente.",
+      "Estado": "Candidato respaldado; revalidar"
+    },
+    {
+      "ID": "EC130",
+      "QID": "Q6034022",
+      "Propiedad": "P131",
+      "Valor captura": "Ausente en captura",
+      "Valor propuesto": "Q2900",
+      "Acción manual": "Añadir Quito si se confirma nivel territorial apropiado",
+      "Fuente": "https://www.epn.edu.ec/museo/",
+      "Evidencia resumida": "Comparación de investigación; evidencia independiente pendiente.",
+      "Justificación": "Comparación de investigación; evidencia independiente pendiente.",
+      "Estado": "Candidato respaldado; revalidar"
+    },
+    {
+      "ID": "EC159",
+      "QID": "Q5334343",
+      "Propiedad": "P31",
+      "Valor captura": "Q17431399",
+      "Valor propuesto": "Q26958986",
+      "Acción manual": "Añadir museo de medicina; conservar museo nacional si procede",
+      "Fuente": "https://www.salud.gob.ec/la-historia-y-evolucion-de-la-medicina-nacional-en-un-solo-museo/",
+      "Evidencia resumida": "Comparación de investigación; evidencia independiente pendiente.",
+      "Justificación": "Comparación de investigación; evidencia independiente pendiente.",
+      "Estado": "Candidato respaldado; revalidar clase y ficha"
+    },
+    {
+      "ID": "EC159",
+      "QID": "Q5334343",
+      "Propiedad": "Descripción es",
+      "Valor captura": "museo nacional ecuatoriano",
+      "Valor propuesto": null,
+      "Acción manual": "Precisar descripción original",
+      "Fuente": "https://www.salud.gob.ec/la-historia-y-evolucion-de-la-medicina-nacional-en-un-solo-museo/",
+      "Evidencia resumida": "Comparación de investigación; evidencia independiente pendiente.",
+      "Justificación": "Comparación de investigación; evidencia independiente pendiente.",
+      "Estado": "Candidato respaldado; revalidar"
+    },
+    {
+      "ID": "EC159",
+      "QID": "Q5334343",
+      "Propiedad": "P625",
+      "Valor captura": "Ausente en captura",
+      "Valor propuesto": "Pendiente",
+      "Acción manual": "Obtener coordenadas verificadas del recinto",
+      "Fuente": "https://www.salud.gob.ec/la-historia-y-evolucion-de-la-medicina-nacional-en-un-solo-museo/",
+      "Evidencia resumida": "Comparación de investigación; evidencia independiente pendiente.",
+      "Justificación": "Comparación de investigación; evidencia independiente pendiente.",
+      "Estado": "Pendiente; no editar"
+    },
+    {
+      "ID": "EC151",
+      "QID": null,
+      "Propiedad": "P31",
+      "Valor captura": "No evaluado",
+      "Valor propuesto": "Q588140",
+      "Acción manual": "Identificar QID y comprobar clasificación",
+      "Fuente": "https://museosquito.gob.ec/espacios/museo-interactivo-de-ciencia/",
+      "Evidencia resumida": "Comparación de investigación; evidencia independiente pendiente.",
+      "Justificación": "Comparación de investigación; evidencia independiente pendiente.",
+      "Estado": "Pendiente QID; no editar"
+    },
+    {
+      "ID": "EC162",
+      "QID": null,
+      "Propiedad": "P31",
+      "Valor captura": "No evaluado",
+      "Valor propuesto": "Q148319",
+      "Acción manual": "Identificar QID y comprobar tipo",
+      "Fuente": "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+      "Evidencia resumida": "Comparación de investigación; evidencia independiente pendiente.",
+      "Justificación": "Comparación de investigación; evidencia independiente pendiente.",
+      "Estado": "Pendiente QID y fuente adicional"
+    },
+    {
+      "ID": "EC130",
+      "QID": "Q6034022",
+      "Propiedad": "P2936",
+      "Valor captura": "No evaluado",
+      "Valor propuesto": "Q1740805 (solo si probado)",
+      "Acción manual": "Consultar al museo sobre servicios en kichwa",
+      "Fuente": "https://www.secretariapueblosynacionalidades.gob.ec/wp-content/uploads/2024/07/PLAN-DECENAL-DE-REVITALIZACION-Y-REVALORIZACION-DEL-USO-DE-LAS-LENGUAS-DE-LAS-NACIONALIDADES-DEL-ECUADOR2.pdf",
+      "Evidencia resumida": "Comparación de investigación; evidencia independiente pendiente.",
+      "Justificación": "Comparación de investigación; evidencia independiente pendiente.",
+      "Estado": "Hipótesis; no editar"
+    }
+  ],
+  "public_profile": "factual-minimum-v1",
+  "report": {
+    "historical": 61,
+    "included": 41,
+    "excluded": 20,
+    "selectionVersion": "final41"
+  },
+  "license": "Factual metadata with source references; new editorial texts CC BY 4.0; no blanket data license"
+}

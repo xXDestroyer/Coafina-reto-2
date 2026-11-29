@@ -3,7 +3,7 @@
   "realCallsEnabled": false,
   "recordingEnabled": false,
   "reviewIntervalsMonths": {"hours":3,"prices":3,"phone":6,"languages":6,"address":12,"collections":12},
-  "introduction": "Soy el asistente de inteligencia artificial de Mapa Vivo, del equipo Eternal Horizon. Queremos confirmar información institucional pública. Puede terminar en cualquier momento. No grabamos esta demostración.",
+  "introduction": "Soy el asistente de demostración de Mapa Vivo, del equipo Eternal Horizon. Queremos confirmar información institucional pública. Puede terminar en cualquier momento. No grabamos esta demostración.",
   "questions": [
     {"field":"name","label":"Nombre oficial","question":"¿Cuál es el nombre oficial de la institución?"},
     {"field":"operatingStatus","label":"Funcionamiento","question":"¿Cuál es su estado de funcionamiento actual?"},

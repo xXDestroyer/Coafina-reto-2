@@ -1,0 +1,379 @@
+{
+  "version": 1,
+  "source_commit": "f44ecc2",
+  "api_capture_at": "2026-11-29T14:19:09.786698+00:00",
+  "historical_claims": {
+    "records": 61,
+    "with_qid": 26,
+    "new_vs_book": 11,
+    "identity_states": {
+      "confirmado": 20,
+      "sin-ficha": 35,
+      "probable": 6
+    },
+    "audited": 22,
+    "mean_fields_7": 4.181818181818182,
+    "complete_7": 0,
+    "matrix_sheets": [
+      "Resumen",
+      "Conciliación",
+      "Completitud",
+      "Propuestas",
+      "Omisiones",
+      "Consultas SPARQL",
+      "Metodología"
+    ],
+    "matrix_physical_rows": {
+      "xl/worksheets/sheet1.xml": 24,
+      "xl/worksheets/sheet2.xml": 62,
+      "xl/worksheets/sheet3.xml": 24,
+      "xl/worksheets/sheet4.xml": 12,
+      "xl/worksheets/sheet5.xml": 16,
+      "xl/worksheets/sheet6.xml": 6,
+      "xl/worksheets/sheet7.xml": 10
+    }
+  },
+  "current": {
+    "historical": 61,
+    "selected": 41,
+    "reconciliation": {
+      "identity-pending": 4,
+      "not-located": 21,
+      "document-retained": 16
+    },
+    "api_existing_new_ids": 11,
+    "newly_resolved_institutions": 0,
+    "already_retained_in_selected": 5
+  },
+  "qid_comparison": [
+    {
+      "id": "EC117",
+      "museum": "Centro Cultural Antiguo Círculo Militar",
+      "word_qid": "Q126546688",
+      "word_state": "Q126546688",
+      "jokabel_qid": "Q126546688",
+      "entity_label": "Palacio del Antiguo Círculo Militar",
+      "entity_types": [
+        "Q16560",
+        "Q33506"
+      ],
+      "api_exists": true,
+      "api_revision": 2540307728,
+      "evidence_url": "https://www.wikidata.org/wiki/Q126546688",
+      "checked_at": "2026-11-29T14:19:09.786698+00:00",
+      "decision": "retained-related-entity",
+      "justification": "Palacio y museo: conservar la cautela sobre una ficha museística independiente.",
+      "identity_verified": false
+    },
+    {
+      "id": "EC132",
+      "museum": "Museo de la Biblioteca Ecuatoriana Aurelio Espinoza Pólit",
+      "word_qid": null,
+      "word_state": "NO EXISTE",
+      "jokabel_qid": "Q62593087",
+      "entity_label": "Biblioteca Ecuatoriana Aurelio Espinosa Pólit",
+      "entity_types": [
+        "Q7075"
+      ],
+      "api_exists": true,
+      "api_revision": 2532982312,
+      "evidence_url": "https://www.wikidata.org/wiki/Q62593087",
+      "checked_at": "2026-11-29T14:19:09.786698+00:00",
+      "decision": "related-not-adopted",
+      "justification": "La API identifica una biblioteca; no prueba una ficha separada del museo.",
+      "identity_verified": false
+    },
+    {
+      "id": "EC139",
+      "museum": "Museo del Observatorio Astronómico",
+      "word_qid": "Q2581892",
+      "word_state": "Q2581892",
+      "jokabel_qid": "Q2581892",
+      "entity_label": "Observatorio Astronómico de Quito",
+      "entity_types": [
+        "Q1254933"
+      ],
+      "api_exists": true,
+      "api_revision": 2479271575,
+      "evidence_url": "https://www.wikidata.org/wiki/Q2581892",
+      "checked_at": "2026-11-29T14:19:09.786698+00:00",
+      "decision": "retained-related-entity",
+      "justification": "Observatorio: ya conservado con advertencia; no confirma una entidad museística separada.",
+      "identity_verified": false
+    },
+    {
+      "id": "EC147",
+      "museum": "Iglesia Museo Catedral Primada de Quito",
+      "word_qid": null,
+      "word_state": "Fuera de las 41 fichas",
+      "jokabel_qid": "Q5758380",
+      "entity_label": "Catedral Metropolitana de Quito",
+      "entity_types": [
+        "Q2977"
+      ],
+      "api_exists": true,
+      "api_revision": 2469329365,
+      "evidence_url": "https://www.wikidata.org/wiki/Q5758380",
+      "checked_at": "2026-11-29T14:19:09.786698+00:00",
+      "decision": "outside-selection-related",
+      "justification": "Catedral: preservar en inventario histórico; fuera de las 41 instituciones.",
+      "identity_verified": false
+    },
+    {
+      "id": "EC148",
+      "museum": "Iglesia Museo de la Compañía de Jesús",
+      "word_qid": null,
+      "word_state": "Fuera de las 41 fichas",
+      "jokabel_qid": "Q3075573",
+      "entity_label": "iglesia de la Compañía",
+      "entity_types": [
+        "Q56395672"
+      ],
+      "api_exists": true,
+      "api_revision": 2560688607,
+      "evidence_url": "https://www.wikidata.org/wiki/Q3075573",
+      "checked_at": "2026-11-29T14:19:09.786698+00:00",
+      "decision": "outside-selection-related",
+      "justification": "Iglesia: no convertir automáticamente en museo; fuera de la selección actual.",
+      "identity_verified": false
+    },
+    {
+      "id": "EC150",
+      "museum": "Instituto Nacional de Biodiversidad",
+      "word_qid": null,
+      "word_state": "Fuera de las 41 fichas",
+      "jokabel_qid": "Q56569631",
+      "entity_label": "Instituto Nacional de Biodiversidad",
+      "entity_types": [
+        "Q43229"
+      ],
+      "api_exists": true,
+      "api_revision": 2572773814,
+      "evidence_url": "https://www.wikidata.org/wiki/Q56569631",
+      "checked_at": "2026-11-29T14:19:09.786698+00:00",
+      "decision": "outside-selection-related",
+      "justification": "Organismo INABIO: no equiparar al Museo Ecuatoriano de Ciencias Naturales.",
+      "identity_verified": false
+    },
+    {
+      "id": "EC154",
+      "museum": "Centro Cultural Metropolitano",
+      "word_qid": "Q18418370",
+      "word_state": "Q18418370",
+      "jokabel_qid": "Q18418370",
+      "entity_label": "Centro Cultural Metropolitano",
+      "entity_types": [
+        "Q1329623"
+      ],
+      "api_exists": true,
+      "api_revision": 2312709442,
+      "evidence_url": "https://www.wikidata.org/wiki/Q18418370",
+      "checked_at": "2026-11-29T14:19:09.786698+00:00",
+      "decision": "already-retained",
+      "justification": "Centro cultural ya conservado; no pertenece automáticamente al núcleo científico.",
+      "identity_verified": false
+    },
+    {
+      "id": "EC156",
+      "museum": "Museo Monacal Santa Catalina de Siena",
+      "word_qid": null,
+      "word_state": "Fuera de las 41 fichas",
+      "jokabel_qid": "Q6021392",
+      "entity_label": "Monasterio de Santa Catalina de Siena (Quito)",
+      "entity_types": [
+        "Q44613"
+      ],
+      "api_exists": true,
+      "api_revision": 2324612385,
+      "evidence_url": "https://www.wikidata.org/wiki/Q6021392",
+      "checked_at": "2026-11-29T14:19:09.786698+00:00",
+      "decision": "outside-selection-related",
+      "justification": "Monasterio: no prueba una ficha museística independiente; fuera de la selección.",
+      "identity_verified": false
+    },
+    {
+      "id": "EC160",
+      "museum": "Museo Numismático",
+      "word_qid": "Q56324110",
+      "word_state": "Q56324110",
+      "jokabel_qid": "Q56324110",
+      "entity_label": "Museo Numismático del Ecuador",
+      "entity_types": [
+        "Q33506"
+      ],
+      "api_exists": true,
+      "api_revision": 2551175107,
+      "evidence_url": "https://www.wikidata.org/wiki/Q56324110",
+      "checked_at": "2026-11-29T14:19:09.786698+00:00",
+      "decision": "already-retained",
+      "justification": "La entidad se describe como museo; el QID ya estaba conservado en el Word, sin nueva aprobación humana.",
+      "identity_verified": false
+    },
+    {
+      "id": "EC164",
+      "museum": "Museo Templo de la Patria",
+      "word_qid": "Q131313857",
+      "word_state": "Q131313857",
+      "jokabel_qid": "Q131313857",
+      "entity_label": "Templo de la Patria",
+      "entity_types": [
+        "Q24699794"
+      ],
+      "api_exists": true,
+      "api_revision": 2346861174,
+      "evidence_url": "https://www.wikidata.org/wiki/Q131313857",
+      "checked_at": "2026-11-29T14:19:09.786698+00:00",
+      "decision": "retained-related-entity",
+      "justification": "P31 edificio de museo: mantener pendiente la distinción entre sede e institución.",
+      "identity_verified": false
+    },
+    {
+      "id": "EC170",
+      "museum": "Museo de Sitio y Centro Ceremonial Tulipe",
+      "word_qid": null,
+      "word_state": "POR VERIFICAR",
+      "jokabel_qid": "Q116753992",
+      "entity_label": "Tulipe",
+      "entity_types": [
+        "Q839954"
+      ],
+      "api_exists": true,
+      "api_revision": 2558341182,
+      "evidence_url": "https://www.wikidata.org/wiki/Q116753992",
+      "checked_at": "2026-11-29T14:19:09.786698+00:00",
+      "decision": "related-not-adopted",
+      "justification": "Sitio arqueológico: no adoptar como identidad del museo de sitio sin evidencia adicional.",
+      "identity_verified": false
+    }
+  ],
+  "queries": [
+    {
+      "file": "dmq-01-mapa-museos-por-capa.rq",
+      "sha256": "7a8a3bb07ab96351c6f7e57d0a0cf7d5c615a8312cb5f6d430ad859cab4b93cd",
+      "status": "historical-not-reproduced",
+      "error": null,
+      "at": null,
+      "historical_at": "2026-11-28",
+      "current_reproduced": false,
+      "share_link_matches_file": true,
+      "table_preserves_unlocated": false,
+      "note": "Territorio por P131 o rectángulo: preselección, no recorte administrativo exacto.",
+      "link": {
+        "wdqs": "https://query.wikidata.org/#%23defaultView%3AMap%0A%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20Jokabel%20Rojas%20%C2%B7%20consulta%20verificada%20el%2028-11-2026%0A%23%20Todos%20los%20museos%20y%20planetarios%20de%20Wikidata%20en%20el%20Distrito%20Metropolitano%20de%20Quito%2C%0A%23%20coloreados%20por%20capa%3A%20%C2%ABAlcance%20oficial%C2%BB%20%28museo%20de%20ciencias%20Q588140%20o%20planetario%0A%23%20Q148319%20y%20subclases%29%20o%20%C2%ABMuseo%20gen%C3%A9rico%20%2F%20otra%20clase%C2%BB.%0A%23%20Detecci%C3%B3n%20territorial%20robusta%3A%20P131%20hacia%20Quito%20%28Q2900%29%20o%20DMQ%20%28Q2466472%29%2C%20o%20bien%0A%23%20coordenadas%20dentro%20del%20rect%C3%A1ngulo%20envolvente%20del%20l%C3%ADmite%20DMQ%20%28PUGS%202024%29%3B%20los%20puntos%20se%20comprueban%20despu%C3%A9s%20contra%20el%20pol%C3%ADgono.%20Evita%20P131%2B%20desde%20el%20territorio%2C%20que%0A%23%20agota%20el%20tiempo%20de%20WDQS%20%28504%29.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3Fcoord%20%3Flayer%20%28GROUP_CONCAT%28DISTINCT%20%3FtipoLabel%3B%20separator%3D%22%3B%20%22%29%20AS%20%3Ftipos%29%20WHERE%20%7B%0A%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%3Fitem%20wdt%3AP31%20%3Ftipo%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20%3Fitem%20wdt%3AP625%20%3Fcoord%20.%0A%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20BIND%28geof%3Alatitude%28%3Fcoord%29%20AS%20%3Flat%29%20BIND%28geof%3Alongitude%28%3Fcoord%29%20AS%20%3Flon%29%0A%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20OPTIONAL%20%7B%20VALUES%20%3FraizSci%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3FraizSci%20.%20BIND%281%20AS%20%3Fsci%29%20%7D%0A%20%20BIND%28IF%28BOUND%28%3Fsci%29%2C%20%22Alcance%20oficial%20%28ciencia%20o%20planetario%29%22%2C%20%22Museo%20gen%C3%A9rico%20%2F%20otra%20clase%22%29%20AS%20%3Flayer%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%3Fitem%20rdfs%3Alabel%20%3FitemLabel%20.%20%3Ftipo%20rdfs%3Alabel%20%3FtipoLabel%20.%20%7D%0A%7D%0AGROUP%20BY%20%3Fitem%20%3FitemLabel%20%3Fcoord%20%3Flayer%0A",
+        "embed": "https://query.wikidata.org/embed.html#%23defaultView%3AMap%0A%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20Jokabel%20Rojas%20%C2%B7%20consulta%20verificada%20el%2028-11-2026%0A%23%20Todos%20los%20museos%20y%20planetarios%20de%20Wikidata%20en%20el%20Distrito%20Metropolitano%20de%20Quito%2C%0A%23%20coloreados%20por%20capa%3A%20%C2%ABAlcance%20oficial%C2%BB%20%28museo%20de%20ciencias%20Q588140%20o%20planetario%0A%23%20Q148319%20y%20subclases%29%20o%20%C2%ABMuseo%20gen%C3%A9rico%20%2F%20otra%20clase%C2%BB.%0A%23%20Detecci%C3%B3n%20territorial%20robusta%3A%20P131%20hacia%20Quito%20%28Q2900%29%20o%20DMQ%20%28Q2466472%29%2C%20o%20bien%0A%23%20coordenadas%20dentro%20del%20rect%C3%A1ngulo%20envolvente%20del%20l%C3%ADmite%20DMQ%20%28PUGS%202024%29%3B%20los%20puntos%20se%20comprueban%20despu%C3%A9s%20contra%20el%20pol%C3%ADgono.%20Evita%20P131%2B%20desde%20el%20territorio%2C%20que%0A%23%20agota%20el%20tiempo%20de%20WDQS%20%28504%29.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3Fcoord%20%3Flayer%20%28GROUP_CONCAT%28DISTINCT%20%3FtipoLabel%3B%20separator%3D%22%3B%20%22%29%20AS%20%3Ftipos%29%20WHERE%20%7B%0A%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%3Fitem%20wdt%3AP31%20%3Ftipo%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20%3Fitem%20wdt%3AP625%20%3Fcoord%20.%0A%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20BIND%28geof%3Alatitude%28%3Fcoord%29%20AS%20%3Flat%29%20BIND%28geof%3Alongitude%28%3Fcoord%29%20AS%20%3Flon%29%0A%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20OPTIONAL%20%7B%20VALUES%20%3FraizSci%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3FraizSci%20.%20BIND%281%20AS%20%3Fsci%29%20%7D%0A%20%20BIND%28IF%28BOUND%28%3Fsci%29%2C%20%22Alcance%20oficial%20%28ciencia%20o%20planetario%29%22%2C%20%22Museo%20gen%C3%A9rico%20%2F%20otra%20clase%22%29%20AS%20%3Flayer%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%3Fitem%20rdfs%3Alabel%20%3FitemLabel%20.%20%3Ftipo%20rdfs%3Alabel%20%3FtipoLabel%20.%20%7D%0A%7D%0AGROUP%20BY%20%3Fitem%20%3FitemLabel%20%3Fcoord%20%3Flayer%0A"
+      }
+    },
+    {
+      "file": "dmq-02-tabla-con-y-sin-coordenadas.rq",
+      "sha256": "38c2bb2fc1a5d35ce94ec9f1dabdbe2adc017a8e93c082ee20f644a370474c5a",
+      "status": "historical-not-reproduced",
+      "error": null,
+      "at": null,
+      "historical_at": "2026-11-28",
+      "current_reproduced": false,
+      "share_link_matches_file": true,
+      "table_preserves_unlocated": true,
+      "note": "Territorio por P131 o rectángulo: preselección, no recorte administrativo exacto.",
+      "link": {
+        "wdqs": "https://query.wikidata.org/#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20tabla%20compartible%20%C2%B7%20verificada%20el%2028-11-2026%0A%23%20Misma%20detecci%C3%B3n%20que%20el%20mapa%2C%20pero%20las%20coordenadas%20son%20OPCIONALES%3A%20la%20tabla%0A%23%20conserva%20las%20instituciones%20sin%20ubicaci%C3%B3n.%20%C2%ABalcanceOficial%C2%BB%20%3D%201%20si%20pertenece%20a%20la%0A%23%20jerarqu%C3%ADa%20de%20museo%20de%20ciencias%20%28Q588140%29%20o%20planetario%20%28Q148319%29.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3FitemDescription%20%28MAX%28%3FesCiencia%29%20AS%20%3FalcanceOficial%29%20%28SAMPLE%28%3Fcoord%29%20AS%20%3Fcoordenadas%29%0A%20%20%20%20%20%20%20%28GROUP_CONCAT%28DISTINCT%20%3FtipoLabel%3B%20separator%3D%22%3B%20%22%29%20AS%20%3Ftipos%29%20WHERE%20%7B%0A%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%3Fitem%20wdt%3AP31%20%3Ftipo%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fcoord%20.%20%7D%0A%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20BIND%28IF%28BOUND%28%3Fcoord%29%2C%20geof%3Alatitude%28%3Fcoord%29%2C%2099%29%20AS%20%3Flat%29%20BIND%28IF%28BOUND%28%3Fcoord%29%2C%20geof%3Alongitude%28%3Fcoord%29%2C%2099%29%20AS%20%3Flon%29%0A%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20OPTIONAL%20%7B%20VALUES%20%3FraizSci%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3FraizSci%20.%20BIND%281%20AS%20%3Fsci%29%20%7D%0A%20%20BIND%28COALESCE%28%3Fsci%2C%200%29%20AS%20%3FesCiencia%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%0A%20%20%20%20%3Fitem%20rdfs%3Alabel%20%3FitemLabel%20%3B%20schema%3Adescription%20%3FitemDescription%20.%20%3Ftipo%20rdfs%3Alabel%20%3FtipoLabel%20.%20%7D%0A%7D%0AGROUP%20BY%20%3Fitem%20%3FitemLabel%20%3FitemDescription%0AORDER%20BY%20DESC%28%3FalcanceOficial%29%20%3FitemLabel%0A",
+        "embed": "https://query.wikidata.org/embed.html#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20tabla%20compartible%20%C2%B7%20verificada%20el%2028-11-2026%0A%23%20Misma%20detecci%C3%B3n%20que%20el%20mapa%2C%20pero%20las%20coordenadas%20son%20OPCIONALES%3A%20la%20tabla%0A%23%20conserva%20las%20instituciones%20sin%20ubicaci%C3%B3n.%20%C2%ABalcanceOficial%C2%BB%20%3D%201%20si%20pertenece%20a%20la%0A%23%20jerarqu%C3%ADa%20de%20museo%20de%20ciencias%20%28Q588140%29%20o%20planetario%20%28Q148319%29.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3FitemDescription%20%28MAX%28%3FesCiencia%29%20AS%20%3FalcanceOficial%29%20%28SAMPLE%28%3Fcoord%29%20AS%20%3Fcoordenadas%29%0A%20%20%20%20%20%20%20%28GROUP_CONCAT%28DISTINCT%20%3FtipoLabel%3B%20separator%3D%22%3B%20%22%29%20AS%20%3Ftipos%29%20WHERE%20%7B%0A%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%3Fitem%20wdt%3AP31%20%3Ftipo%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fcoord%20.%20%7D%0A%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20BIND%28IF%28BOUND%28%3Fcoord%29%2C%20geof%3Alatitude%28%3Fcoord%29%2C%2099%29%20AS%20%3Flat%29%20BIND%28IF%28BOUND%28%3Fcoord%29%2C%20geof%3Alongitude%28%3Fcoord%29%2C%2099%29%20AS%20%3Flon%29%0A%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20OPTIONAL%20%7B%20VALUES%20%3FraizSci%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3FraizSci%20.%20BIND%281%20AS%20%3Fsci%29%20%7D%0A%20%20BIND%28COALESCE%28%3Fsci%2C%200%29%20AS%20%3FesCiencia%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%0A%20%20%20%20%3Fitem%20rdfs%3Alabel%20%3FitemLabel%20%3B%20schema%3Adescription%20%3FitemDescription%20.%20%3Ftipo%20rdfs%3Alabel%20%3FtipoLabel%20.%20%7D%0A%7D%0AGROUP%20BY%20%3Fitem%20%3FitemLabel%20%3FitemDescription%0AORDER%20BY%20DESC%28%3FalcanceOficial%29%20%3FitemLabel%0A"
+      }
+    },
+    {
+      "file": "dmq-03-completitud-estermann.rq",
+      "sha256": "151efb93d003e4263abc94047ba12f4d89fc20de5878bb46f7a7d696d1194ca3",
+      "status": "historical-not-reproduced",
+      "error": null,
+      "at": null,
+      "historical_at": "2026-11-28",
+      "current_reproduced": false,
+      "share_link_matches_file": true,
+      "table_preserves_unlocated": false,
+      "note": "Territorio por P131 o rectángulo: preselección, no recorte administrativo exacto.",
+      "link": {
+        "wdqs": "https://query.wikidata.org/#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20completitud%20de%20fichas%20%28marco%20de%20Beat%20Estermann%29%0A%23%207%20campos%3A%20pa%C3%ADs%2C%20etiqueta%2Bdescripci%C3%B3n%20es%2C%20etiqueta%2Bdescripci%C3%B3n%20en%2C%20entidad%20territorial%2C%0A%23%20direcci%C3%B3n%2C%20coordenadas%20y%20tipo%20espec%C3%ADfico%20%28distinto%20de%20%C2%ABmuseo%C2%BB%20Q33506%29.%0A%23%20Incluye%20las%20fichas%20conciliadas%20sin%20territorio%20ni%20coordenadas%20%28VALUES%29%2C%20que%20ninguna%0A%23%20consulta%20territorial%20puede%20encontrar.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3Fpais%20%3FesCompleto%20%3FenCompleto%20%3Fterritorio%20%3Fdireccion%20%3Fcoordenadas%20%3FtipoEspecifico%0A%20%20%20%20%20%20%20%28%28%3Fpais%20%2B%20%3FesCompleto%20%2B%20%3FenCompleto%20%2B%20%3Fterritorio%20%2B%20%3Fdireccion%20%2B%20%3Fcoordenadas%20%2B%20%3FtipoEspecifico%29%20AS%20%3Fcampos7%29%20WHERE%20%7B%0A%20%20%7B%20SELECT%20DISTINCT%20%3Fitem%20WHERE%20%7B%0A%20%20%20%20%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%20%20%20%20%3Fitem%20wdt%3AP31%20%3Ft%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ft%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20%20%20%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fc%20.%20%7D%0A%20%20%20%20%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20%20%20%20%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alatitude%28%3Fc%29%2C%2099%29%20AS%20%3Flat%29%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alongitude%28%3Fc%29%2C%2099%29%20AS%20%3Flon%29%0A%20%20%20%20%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20%20%20%7D%20%7D%0A%20%20UNION%20%7B%20VALUES%20%3Fitem%20%7B%20wd%3AQ22111683%20wd%3AQ5334343%20wd%3AQ111164741%20%7D%20%7D%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP17%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fpais%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20rdfs%3Alabel%20%3Fa%20FILTER%28LANG%28%3Fa%29%3D%22es%22%29%20%7D%20%26%26%20EXISTS%20%7B%20%3Fitem%20schema%3Adescription%20%3Fb%20FILTER%28LANG%28%3Fb%29%3D%22es%22%29%20%7D%2C%201%2C%200%29%20AS%20%3FesCompleto%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20rdfs%3Alabel%20%3Fc%20FILTER%28LANG%28%3Fc%29%3D%22en%22%29%20%7D%20%26%26%20EXISTS%20%7B%20%3Fitem%20schema%3Adescription%20%3Fd%20FILTER%28LANG%28%3Fd%29%3D%22en%22%29%20%7D%2C%201%2C%200%29%20AS%20%3FenCompleto%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP131%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fterritorio%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP6375%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fdireccion%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP625%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fcoordenadas%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP31%20%3Fe%20FILTER%28%3Fe%20%21%3D%20wd%3AQ33506%29%20%7D%2C%201%2C%200%29%20AS%20%3FtipoEspecifico%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%7D%0A%7D%0AORDER%20BY%20%3Fcampos7%0A",
+        "embed": "https://query.wikidata.org/embed.html#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20completitud%20de%20fichas%20%28marco%20de%20Beat%20Estermann%29%0A%23%207%20campos%3A%20pa%C3%ADs%2C%20etiqueta%2Bdescripci%C3%B3n%20es%2C%20etiqueta%2Bdescripci%C3%B3n%20en%2C%20entidad%20territorial%2C%0A%23%20direcci%C3%B3n%2C%20coordenadas%20y%20tipo%20espec%C3%ADfico%20%28distinto%20de%20%C2%ABmuseo%C2%BB%20Q33506%29.%0A%23%20Incluye%20las%20fichas%20conciliadas%20sin%20territorio%20ni%20coordenadas%20%28VALUES%29%2C%20que%20ninguna%0A%23%20consulta%20territorial%20puede%20encontrar.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3Fpais%20%3FesCompleto%20%3FenCompleto%20%3Fterritorio%20%3Fdireccion%20%3Fcoordenadas%20%3FtipoEspecifico%0A%20%20%20%20%20%20%20%28%28%3Fpais%20%2B%20%3FesCompleto%20%2B%20%3FenCompleto%20%2B%20%3Fterritorio%20%2B%20%3Fdireccion%20%2B%20%3Fcoordenadas%20%2B%20%3FtipoEspecifico%29%20AS%20%3Fcampos7%29%20WHERE%20%7B%0A%20%20%7B%20SELECT%20DISTINCT%20%3Fitem%20WHERE%20%7B%0A%20%20%20%20%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%20%20%20%20%3Fitem%20wdt%3AP31%20%3Ft%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ft%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20%20%20%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fc%20.%20%7D%0A%20%20%20%20%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20%20%20%20%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alatitude%28%3Fc%29%2C%2099%29%20AS%20%3Flat%29%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alongitude%28%3Fc%29%2C%2099%29%20AS%20%3Flon%29%0A%20%20%20%20%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20%20%20%7D%20%7D%0A%20%20UNION%20%7B%20VALUES%20%3Fitem%20%7B%20wd%3AQ22111683%20wd%3AQ5334343%20wd%3AQ111164741%20%7D%20%7D%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP17%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fpais%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20rdfs%3Alabel%20%3Fa%20FILTER%28LANG%28%3Fa%29%3D%22es%22%29%20%7D%20%26%26%20EXISTS%20%7B%20%3Fitem%20schema%3Adescription%20%3Fb%20FILTER%28LANG%28%3Fb%29%3D%22es%22%29%20%7D%2C%201%2C%200%29%20AS%20%3FesCompleto%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20rdfs%3Alabel%20%3Fc%20FILTER%28LANG%28%3Fc%29%3D%22en%22%29%20%7D%20%26%26%20EXISTS%20%7B%20%3Fitem%20schema%3Adescription%20%3Fd%20FILTER%28LANG%28%3Fd%29%3D%22en%22%29%20%7D%2C%201%2C%200%29%20AS%20%3FenCompleto%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP131%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fterritorio%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP6375%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fdireccion%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP625%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fcoordenadas%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP31%20%3Fe%20FILTER%28%3Fe%20%21%3D%20wd%3AQ33506%29%20%7D%2C%201%2C%200%29%20AS%20%3FtipoEspecifico%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%7D%0A%7D%0AORDER%20BY%20%3Fcampos7%0A"
+      }
+    },
+    {
+      "file": "dmq-04-cientificos-fuera-de-la-consulta.rq",
+      "sha256": "11814c3cb5ef401d3877dbcfdad7dcae56ee3bee9bb73f0a7d62b48db179a5be",
+      "status": "pending-validation",
+      "error": "HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)",
+      "at": "2026-11-29T14:19:48.618883+00:00",
+      "historical_at": "2026-11-28",
+      "current_reproduced": false,
+      "share_link_matches_file": true,
+      "table_preserves_unlocated": false,
+      "note": "Territorio por P131 o rectángulo: preselección, no recorte administrativo exacto.",
+      "link": {
+        "wdqs": "https://query.wikidata.org/#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20instituciones%20cient%C3%ADficas%20que%20la%20consulta%20oficial%20no%20ve%0A%23%20Fichas%20conciliadas%20con%20el%20directorio%202019%20%2F%20Word%20biling%C3%BCe%20del%20equipo%3A%20museos%0A%23%20cient%C3%ADficos%20con%20P31%20gen%C3%A9rico%2C%20sin%20territorio%2C%20o%20con%20una%20clase%20que%20no%20es%20museo.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3FtipoLabel%20%3FterritorioLabel%20%3Fcoord%20%3FenAlcanceOficial%20WHERE%20%7B%0A%20%20VALUES%20%3Fitem%20%7B%20wd%3AQ6034022%20wd%3AQ23072880%20wd%3AQ22111683%20wd%3AQ5334343%20wd%3AQ2581892%20wd%3AQ56569631%20wd%3AQ60812562%20wd%3AQ5926850%20wd%3AQ131313857%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP31%20%3Ftipo%20.%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP131%20%3Fterritorio%20.%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fcoord%20.%20%7D%0A%20%20BIND%28IF%28EXISTS%20%7B%20VALUES%20%3Fr%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Fitem%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Fr%20%7D%2C%20%22s%C3%AD%22%2C%20%22no%22%29%20AS%20%3FenAlcanceOficial%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%7D%0A%7D%0A",
+        "embed": "https://query.wikidata.org/embed.html#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20instituciones%20cient%C3%ADficas%20que%20la%20consulta%20oficial%20no%20ve%0A%23%20Fichas%20conciliadas%20con%20el%20directorio%202019%20%2F%20Word%20biling%C3%BCe%20del%20equipo%3A%20museos%0A%23%20cient%C3%ADficos%20con%20P31%20gen%C3%A9rico%2C%20sin%20territorio%2C%20o%20con%20una%20clase%20que%20no%20es%20museo.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3FtipoLabel%20%3FterritorioLabel%20%3Fcoord%20%3FenAlcanceOficial%20WHERE%20%7B%0A%20%20VALUES%20%3Fitem%20%7B%20wd%3AQ6034022%20wd%3AQ23072880%20wd%3AQ22111683%20wd%3AQ5334343%20wd%3AQ2581892%20wd%3AQ56569631%20wd%3AQ60812562%20wd%3AQ5926850%20wd%3AQ131313857%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP31%20%3Ftipo%20.%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP131%20%3Fterritorio%20.%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fcoord%20.%20%7D%0A%20%20BIND%28IF%28EXISTS%20%7B%20VALUES%20%3Fr%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Fitem%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Fr%20%7D%2C%20%22s%C3%AD%22%2C%20%22no%22%29%20AS%20%3FenAlcanceOficial%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%7D%0A%7D%0A"
+      }
+    },
+    {
+      "file": "dmq-05-conteos-oficiales.rq",
+      "sha256": "44a072c958cb37bd251a226edbbf52fafe7d1e4be5abef61999af9355a273451",
+      "status": "pending-validation",
+      "error": "HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)",
+      "at": "2026-11-29T04:40:34.324513+00:00",
+      "historical_at": "2026-11-28",
+      "current_reproduced": false,
+      "share_link_matches_file": true,
+      "table_preserves_unlocated": false,
+      "note": "Territorio por P131 o rectángulo: preselección, no recorte administrativo exacto.",
+      "link": {
+        "wdqs": "https://query.wikidata.org/#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20conteos%0A%23%20Instituciones%20%C3%BAnicas%20por%20capa.%20Resultado%20del%2028-11-2026%3A%200%20en%20alcance%20oficial%2C%0A%23%2019%20museos%20gen%C3%A9ricos%20u%20otras%20clases%20detectados%20por%20territorio%20o%20coordenadas.%0ASELECT%20%3Fcapa%20%28COUNT%28DISTINCT%20%3Fitem%29%20AS%20%3Finstituciones%29%20%28SUM%28%3FconCoord%29%20AS%20%3FconCoordenadas%29%20WHERE%20%7B%0A%20%20%7B%20SELECT%20%3Fitem%20%28MAX%28%3Fs%29%20AS%20%3Fsci%29%20%28MAX%28%3Fk%29%20AS%20%3FconCoord%29%20WHERE%20%7B%0A%20%20%20%20%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%20%20%20%20%3Fitem%20wdt%3AP31%20%3Ft%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ft%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20%20%20%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fc%20.%20%7D%0A%20%20%20%20%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20%20%20%20%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alatitude%28%3Fc%29%2C%2099%29%20AS%20%3Flat%29%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alongitude%28%3Fc%29%2C%2099%29%20AS%20%3Flon%29%0A%20%20%20%20%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20%20%20%20%20OPTIONAL%20%7B%20VALUES%20%3FraizSci%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Ft%20wdt%3AP279%2A%20%3FraizSci%20.%20BIND%281%20AS%20%3Fsci0%29%20%7D%0A%20%20%20%20%20%20BIND%28COALESCE%28%3Fsci0%2C%200%29%20AS%20%3Fs%29%20BIND%28IF%28BOUND%28%3Fc%29%2C%201%2C%200%29%20AS%20%3Fk%29%0A%20%20%20%20%7D%20GROUP%20BY%20%3Fitem%20%7D%0A%20%20BIND%28IF%28%3Fsci%20%3D%201%2C%20%22Alcance%20oficial%20%28ciencia%20o%20planetario%29%22%2C%20%22Museo%20gen%C3%A9rico%20%2F%20otra%20clase%22%29%20AS%20%3Fcapa%29%0A%7D%0AGROUP%20BY%20%3Fcapa%0A",
+        "embed": "https://query.wikidata.org/embed.html#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20conteos%0A%23%20Instituciones%20%C3%BAnicas%20por%20capa.%20Resultado%20del%2028-11-2026%3A%200%20en%20alcance%20oficial%2C%0A%23%2019%20museos%20gen%C3%A9ricos%20u%20otras%20clases%20detectados%20por%20territorio%20o%20coordenadas.%0ASELECT%20%3Fcapa%20%28COUNT%28DISTINCT%20%3Fitem%29%20AS%20%3Finstituciones%29%20%28SUM%28%3FconCoord%29%20AS%20%3FconCoordenadas%29%20WHERE%20%7B%0A%20%20%7B%20SELECT%20%3Fitem%20%28MAX%28%3Fs%29%20AS%20%3Fsci%29%20%28MAX%28%3Fk%29%20AS%20%3FconCoord%29%20WHERE%20%7B%0A%20%20%20%20%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%20%20%20%20%3Fitem%20wdt%3AP31%20%3Ft%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ft%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20%20%20%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fc%20.%20%7D%0A%20%20%20%20%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20%20%20%20%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alatitude%28%3Fc%29%2C%2099%29%20AS%20%3Flat%29%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alongitude%28%3Fc%29%2C%2099%29%20AS%20%3Flon%29%0A%20%20%20%20%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20%20%20%20%20OPTIONAL%20%7B%20VALUES%20%3FraizSci%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Ft%20wdt%3AP279%2A%20%3FraizSci%20.%20BIND%281%20AS%20%3Fsci0%29%20%7D%0A%20%20%20%20%20%20BIND%28COALESCE%28%3Fsci0%2C%200%29%20AS%20%3Fs%29%20BIND%28IF%28BOUND%28%3Fc%29%2C%201%2C%200%29%20AS%20%3Fk%29%0A%20%20%20%20%7D%20GROUP%20BY%20%3Fitem%20%7D%0A%20%20BIND%28IF%28%3Fsci%20%3D%201%2C%20%22Alcance%20oficial%20%28ciencia%20o%20planetario%29%22%2C%20%22Museo%20gen%C3%A9rico%20%2F%20otra%20clase%22%29%20AS%20%3Fcapa%29%0A%7D%0AGROUP%20BY%20%3Fcapa%0A"
+      }
+    }
+  ],
+  "proposal_summary": {
+    "baseline": {
+      "total": 26,
+      "kinds": {
+        "existing-item": 17,
+        "creation": 4,
+        "identity": 0,
+        "uncertain": 5
+      },
+      "ids": [
+        "proposal-d140c8e020fdd59f",
+        "proposal-6c3aa2693a282649",
+        "proposal-e1a9bbb667345ca5",
+        "proposal-1c0b6cab1bc77abd",
+        "proposal-b654f39b0a319ba5",
+        "proposal-ca3517c06c49a486",
+        "proposal-25398197c587989c",
+        "JR-MV-06-P31",
+        "Z9-EC130-2",
+        "Z9-EC130-3",
+        "Z9-EC159-5",
+        "Z9-EC159-6",
+        "Z9-EC151-7",
+        "Z9-EC162-8",
+        "Z9-EC130-9",
+        "WORD-WF-0d6e33c2373bb19e52fac053",
+        "WORD-WF-98166580d256018d011794d7",
+        "WORD-WF-505d5e54327c5ca921f92a8c",
+        "JOKABEL-FINAL-Z9-02",
+        "JOKABEL-FINAL-Z9-04",
+        "JOKABEL-FINAL-Z9-05",
+        "JOKABEL-FINAL-Z9-06",
+        "JOKABEL-FINAL-Z9-07",
+        "JOKABEL-FINAL-Z9-08",
+        "JOKABEL-FINAL-Z9-09",
+        "JOKABEL-FINAL-Z9-10"
+      ]
+    },
+    "total": 29,
+    "verified": 0,
+    "kinds": {
+      "existing-item": 20,
+      "creation": 4,
+      "identity": 0,
+      "uncertain": 5
+    },
+    "conflicts": []
+  }
+}

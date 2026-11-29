@@ -54,3 +54,5 @@ html{scroll-padding-top:90px}body{background:var(--paper)}h1,h2,h3{color:var(--b
 .research-page .proposal-card,.research-page .proposal-topline{min-width:0;overflow-wrap:anywhere}
 .consolidation-panel td{overflow-wrap:anywhere}
 .consolidation-panel .table-container{height:auto;max-height:65vh;overflow:auto;padding:0;margin-block:20px;overscroll-behavior:contain}
+
+.closing-deliverables .table-container{height:auto;padding:0;margin-block:20px;max-height:65vh;overflow:auto}.closing-deliverables td{overflow-wrap:anywhere}.closing-deliverables .form-actions{display:flex;flex-wrap:wrap;gap:10px}

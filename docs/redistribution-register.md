@@ -1,3 +1,5 @@
+> Este informe conserva un estado anterior. Estado de cierre: [informe vigente](project-closing-report.md), [perfil factual y licencias](public-release-rights.md) y [despliegue](deploy-public.md). No se redistribuyen los originales; el perfil nuevo tiene revisión propia.
+
 # Registro de redistribución — 29/11/2026
 
 No se concede CC0 a todo Mapa Vivo. La publicación sigue pendiente; no se infiere

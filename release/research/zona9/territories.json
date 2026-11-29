@@ -1,0 +1,1025 @@
+{
+  "version": "1.0",
+  "parishes": [
+    {
+      "code": "170132",
+      "name": "TURUBAMBA",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170132",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170131",
+      "name": "SOLANDA",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170131",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170118",
+      "name": "LA ECUATORIANA",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170118",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170123",
+      "name": "MARISCAL SUCRE",
+      "kind": "urban",
+      "aliases": [
+        "Mariscal Sucre",
+        "Mariscal Sucre",
+        "Mariscal Sucre",
+        "Mariscal Sucre",
+        "Mariscal Sucre",
+        "Mariscal Sucre",
+        "Mariscal Sucre",
+        "Mariscal Sucre"
+      ],
+      "qid": "Q9029188",
+      "qid_candidates": [
+        "Q9029188"
+      ],
+      "geometry_code": "170123",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "document-and-api-signals",
+      "api_types": [
+        "Q618123",
+        "Q2579179"
+      ],
+      "identity_verified": false
+    },
+    {
+      "code": "170127",
+      "name": "RUMIPAMBA",
+      "kind": "urban",
+      "aliases": [
+        "Rumipamba"
+      ],
+      "qid": "Q113368616",
+      "qid_candidates": [
+        "Q113368616"
+      ],
+      "geometry_code": "170127",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "document-and-api-signals",
+      "api_types": [
+        "Q122709198"
+      ],
+      "identity_verified": false
+    },
+    {
+      "code": "170126",
+      "name": "QUITUMBE",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170126",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170154",
+      "name": "CALACALI",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170154",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170113",
+      "name": "ITCHIMBIA",
+      "kind": "urban",
+      "aliases": [
+        "Itchimbia",
+        "Itchimbía",
+        "Itchimbía (Parque La Alameda)",
+        "Itchimbía"
+      ],
+      "qid": "Q6094307",
+      "qid_candidates": [
+        "Q6094307"
+      ],
+      "geometry_code": "170113",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "document-and-api-signals",
+      "api_types": [
+        "Q54050",
+        "Q2579179"
+      ],
+      "identity_verified": false
+    },
+    {
+      "code": "170111",
+      "name": "GUAMANI",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170111",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170108",
+      "name": "CHILLOGALLO",
+      "kind": "urban",
+      "aliases": [
+        "Chillogallo"
+      ],
+      "qid": "Q5099109",
+      "qid_candidates": [
+        "Q5099109"
+      ],
+      "geometry_code": "170108",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "document-and-api-signals",
+      "api_types": [
+        "Q486972"
+      ],
+      "identity_verified": false
+    },
+    {
+      "code": "170122",
+      "name": "LA MENA",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170122",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170128",
+      "name": "SAN BARTOLO",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170128",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170121",
+      "name": "LA MAGDALENA",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170121",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170124",
+      "name": "PONCEANO",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170124",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170116",
+      "name": "LA ARGELIA",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170116",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170119",
+      "name": "LA FERROVIARIA",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170119",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170107",
+      "name": "CHILIBULO",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170107",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170115",
+      "name": "KENNEDY",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170115",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170109",
+      "name": "CHIMBACALLE",
+      "kind": "urban",
+      "aliases": [
+        "Chimbacalle",
+        "Chimbacalle"
+      ],
+      "qid": "Q113459520",
+      "qid_candidates": [
+        "Q113459520"
+      ],
+      "geometry_code": "170109",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "document-and-api-signals",
+      "api_types": [
+        "Q122709198"
+      ],
+      "identity_verified": false
+    },
+    {
+      "code": "170125",
+      "name": "PUENGASI",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170125",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170117",
+      "name": "LA CONCEPCION",
+      "kind": "urban",
+      "aliases": [
+        "La Concepción"
+      ],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170117",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170104",
+      "name": "COCHAPAMBA",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170104",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170120",
+      "name": "LA LIBERTAD",
+      "kind": "urban",
+      "aliases": [
+        "La Libertad"
+      ],
+      "qid": "Q9018667",
+      "qid_candidates": [
+        "Q9018667"
+      ],
+      "geometry_code": "170120",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "document-and-api-signals",
+      "api_types": [
+        "Q122709198"
+      ],
+      "identity_verified": false
+    },
+    {
+      "code": "170106",
+      "name": "COTOCOLLAO",
+      "kind": "urban",
+      "aliases": [
+        "Cotocollao"
+      ],
+      "qid": "Q5175417",
+      "qid_candidates": [
+        "Q5175417"
+      ],
+      "geometry_code": "170106",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "document-and-api-signals",
+      "api_types": [
+        "Q486972",
+        "Q2579179"
+      ],
+      "identity_verified": false
+    },
+    {
+      "code": "170129",
+      "name": "SAN ISIDRO DEL INCA",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170129",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170171",
+      "name": "NONO",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170171",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170172",
+      "name": "PACTO",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170172",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170161",
+      "name": "GUALEA",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170161",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170169",
+      "name": "NANEGALITO",
+      "kind": "rural",
+      "aliases": [
+        "Nanegalito"
+      ],
+      "qid": "Q13190138",
+      "qid_candidates": [
+        "Q13190138"
+      ],
+      "geometry_code": "170169",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "document-and-api-signals",
+      "api_types": [
+        "Q2579179"
+      ],
+      "identity_verified": false
+    },
+    {
+      "code": "170168",
+      "name": "NANEGAL",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170168",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170181",
+      "name": "SAN JOSE DE MINAS",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170181",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170103",
+      "name": "CENTRO HISTORICO",
+      "kind": "urban",
+      "aliases": [
+        "Centro Histórico",
+        "Centro Histórico",
+        "Centro Histórico",
+        "Centro Histórico",
+        "Centro Histórico (barrio San Roque)",
+        "Centro Histórico",
+        "Centro Histórico",
+        "Centro Histórico",
+        "Centro Histórico",
+        "Centro Histórico",
+        "Centro Histórico",
+        "Centro Histórico"
+      ],
+      "qid": "Q113453216",
+      "qid_candidates": [
+        "Q113453216"
+      ],
+      "geometry_code": "170103",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "document-and-api-signals",
+      "api_types": [
+        "Q122709198"
+      ],
+      "identity_verified": false
+    },
+    {
+      "code": "170101",
+      "name": "BELISARIO QUEVEDO",
+      "kind": "urban",
+      "aliases": [
+        "Belisario Quevedo",
+        "Belisario Quevedo"
+      ],
+      "qid": "Q113368748",
+      "qid_candidates": [
+        "Q113368748"
+      ],
+      "geometry_code": "170101",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "document-and-api-signals",
+      "api_types": [
+        "Q122709198",
+        "Q3257686"
+      ],
+      "identity_verified": false
+    },
+    {
+      "code": "170130",
+      "name": "SAN JUAN",
+      "kind": "urban",
+      "aliases": [
+        "San Juan"
+      ],
+      "qid": "Q113442119",
+      "qid_candidates": [
+        "Q113442119"
+      ],
+      "geometry_code": "170130",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "document-and-api-signals",
+      "api_types": [
+        "Q122709198"
+      ],
+      "identity_verified": false
+    },
+    {
+      "code": "170155",
+      "name": "CALDERON",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170155",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170163",
+      "name": "GUAYLLABAMBA",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170163",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170160",
+      "name": "EL QUINCHE",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170160",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170159",
+      "name": "CHECA",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170159",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170185",
+      "name": "YARUQUI",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170185",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170183",
+      "name": "TABABELA",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170183",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170179",
+      "name": "PUEMBO",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170179",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170166",
+      "name": "LLOA",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170166",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170165",
+      "name": "LLANO CHICO",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170165",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170186",
+      "name": "ZAMBIZA",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170186",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170170",
+      "name": "NAYON",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170170",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170157",
+      "name": "CUMBAYA",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170157",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170184",
+      "name": "TUMBACO",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170184",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170162",
+      "name": "GUANGOPOLO",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170162",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170164",
+      "name": "LA MERCED",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170164",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170151",
+      "name": "ALANGASI",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170151",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170176",
+      "name": "PINTAG",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170176",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170156",
+      "name": "CONOCOTO",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170156",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170152",
+      "name": "AMAGUAÑA",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170152",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170175",
+      "name": "PIFO",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170175",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170110",
+      "name": "EL CONDADO",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170110",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170177",
+      "name": "POMASQUI",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170177",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170114",
+      "name": "JIPIJAPA",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170114",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170112",
+      "name": "IÑAQUITO",
+      "kind": "urban",
+      "aliases": [
+        "Iñaquito",
+        "Iñaquito (barrio Bellavista)",
+        "Iñaquito"
+      ],
+      "qid": "Q4886828",
+      "qid_candidates": [
+        "Q4886828"
+      ],
+      "geometry_code": "170112",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "document-and-api-signals",
+      "api_types": [
+        "Q2579179"
+      ],
+      "identity_verified": false
+    },
+    {
+      "code": "170105",
+      "name": "COMITE DEL PUEBLO",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170105",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170174",
+      "name": "PERUCHO",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170174",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170102",
+      "name": "CARCELEN",
+      "kind": "urban",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170102",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170153",
+      "name": "ATAHUALPA",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170153",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170158",
+      "name": "CHAVEZPAMBA",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170158",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170178",
+      "name": "PUELLARO",
+      "kind": "rural",
+      "aliases": [],
+      "qid": null,
+      "qid_candidates": [],
+      "geometry_code": "170178",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "pending",
+      "api_types": [],
+      "identity_verified": false
+    },
+    {
+      "code": "170180",
+      "name": "SAN ANTONIO",
+      "kind": "rural",
+      "aliases": [
+        "San Antonio de Pichincha",
+        "San Antonio de Pichincha"
+      ],
+      "qid": "Q1002025",
+      "qid_candidates": [
+        "Q1002025"
+      ],
+      "geometry_code": "170180",
+      "geometry_file": "parishes.geojson",
+      "source": "https://geoquito.quito.gob.ec/server/rest/services/Hosted/Parroquias_DMQ/FeatureServer/0",
+      "state": "document-and-api-signals",
+      "api_types": [
+        "Q2579179"
+      ],
+      "identity_verified": false
+    }
+  ]
+}

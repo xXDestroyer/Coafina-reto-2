@@ -1,0 +1,4469 @@
+{
+  "version": "final-zona9-1.0",
+  "document": {
+    "file": "DATOS_MUSEOS_ZONA9_QID_CORREGIDOS.docx",
+    "sha256": "77ba7aacffbc5f13ebc780df7717ffd28075dd7352cda487f33c42efc42b43cd",
+    "license": "unverified-local-only"
+  },
+  "previewId": "45b71c8e0486232cf778009f1d64ef741c64e6294898ba69cafd30fbf9d5c1c8",
+  "word_report": {
+    "institutions": 41,
+    "sections": 82,
+    "spanishSections": 41,
+    "englishSections": 41,
+    "bilingual": 41,
+    "recognized": 41,
+    "newOrUnmapped": 0,
+    "facts": 1474,
+    "pending": 16,
+    "qidPending": 25,
+    "conflicts": 15,
+    "sourcesRecovered": 117,
+    "factsWithoutURL": 0,
+    "errors": 0,
+    "changesPendingApproval": 1458,
+    "newFields": 990,
+    "modifiedFields": 420,
+    "duplicateSections": 0
+  },
+  "document_reconciliation": {
+    "identity-pending": 4,
+    "not-located": 21,
+    "document-retained": 16
+  },
+  "institutions": [
+    {
+      "id": "EC114",
+      "name": "Museo Abya Yala",
+      "reconciliation": {
+        "status": "identity-pending",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.20760190803822673,
+        "longitude": -78.48912316537482
+      },
+      "source_urls": [
+        "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-amazonico-abya-yala-a2f0065d9",
+        "https://www.ups.edu.ec/museo-abyayala",
+        "https://repositorio.uasb.edu.ec/items/3cf4a5e8-7375-4c8f-aa18-303f4f9a72f2"
+      ],
+      "qid_types": [
+        "Q12104174",
+        "Q3329412"
+      ],
+      "jokabel": {
+        "id": "EC114",
+        "museo": "Museo Abya Yala",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Arqueología / Etnografía",
+        "pagina_directorio": "154",
+        "qid_libro": "Q2822134",
+        "qid_conciliado": "Q2822134",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "sí · P131",
+        "p31_actual": "editorial (Q2085381); museo (Q33506)",
+        "campos_7": "6",
+        "nota": "La ficha mezcla editorial y museo (P31 editorial + museo). Conviene separar."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "MARISCAL SUCRE"
+    },
+    {
+      "id": "EC115",
+      "name": "Museo Aeronáutico y del Espacio",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "La Concepción",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.1333133882681087,
+        "longitude": -78.4925139275708
+      },
+      "source_urls": [
+        "https://www.fae.mil.ec/museo-aeronautico-y-del-espacio/",
+        "https://www.fae.mil.ec/fuerza-aerea-ecuatoriana-invita-a-visitar-el-museo-aeronautico-y-del-espacio/",
+        "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-aeronautico-espacio-af1d78c07#google_vignette",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q16735822"
+      ],
+      "jokabel": {
+        "id": "EC115",
+        "museo": "Museo Aeronáutico y del Espacio",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Revisar núcleo científico",
+        "tipologia_2019": "Historia",
+        "pagina_directorio": "155",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "LA CONCEPCION"
+    },
+    {
+      "id": "EC116",
+      "name": "Museo Alberto Mena Caamaño",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q18416960",
+        "raw": "Q18416960",
+        "candidates": [
+          "Q18416960"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2390190527,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.21960565209204244,
+        "longitude": -78.51315861811823
+      },
+      "source_urls": [
+        "https://devueltaalcentro.com/locales/museo-de-cera-o-mena-caamano/",
+        "https://cultura.quito.gob.ec/?p=2877",
+        "https://pam.quito.gob.ec/MDMQ_Tramites/Operativas/FrmFichaTramite?codtt=376",
+        "https://www.wikidata.org/wiki/Q18416960",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q16735822",
+        "Q207694"
+      ],
+      "jokabel": {
+        "id": "EC116",
+        "museo": "Museo Alberto Mena Caamaño",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Historia / Arte",
+        "pagina_directorio": "156",
+        "qid_libro": "Q18416960",
+        "qid_conciliado": "Q18416960",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "sí · coordenadas",
+        "p31_actual": "museo (Q33506)",
+        "campos_7": "3",
+        "nota": ""
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "CENTRO HISTORICO"
+    },
+    {
+      "id": "EC117",
+      "name": "Centro Cultural Antiguo Círculo Militar",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q126546688",
+        "raw": "Q126546688",
+        "candidates": [
+          "Q126546688"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2540307728,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false,
+        "identity_note": "Entidad compartida con observatorio/palacio; no se afirma una ficha museística independiente."
+      },
+      "parish": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.2188767958661725,
+        "longitude": -78.5106664757883
+      },
+      "source_urls": [
+        "https://museosquito.gob.ec/espacios/antiguo-circulo-militar/",
+        "https://micequito.ec/venues/antiguo-circulo-militar/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q16735822"
+      ],
+      "jokabel": {
+        "id": "EC117",
+        "museo": "Centro Cultural Antiguo Círculo Militar",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Historia",
+        "pagina_directorio": "157",
+        "qid_libro": "",
+        "qid_conciliado": "Q126546688",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "sí · P131",
+        "p31_actual": "museo (Q33506); palacio (Q16560)",
+        "campos_7": "5",
+        "nota": "NUEVO QID: «Palacio del Antiguo Círculo Militar», palacio y museo en Quito (no estaba en el libro)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "CENTRO HISTORICO"
+    },
+    {
+      "id": "EC118",
+      "name": "Museo Antropológico Antonio Santiana",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Belisario Quevedo",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.19832880927830165,
+        "longitude": -78.5022061316134
+      },
+      "source_urls": [
+        "https://museosquito.gob.ec/espacios/museo-antropologico-antonio-santiana/",
+        "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-antropologico-antonio-santiana-ab40e5ea4",
+        "https://www.facebook.com/MuseoAntonioSantianaUCE/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q12104174",
+        "Q3329412",
+        "Q5473425"
+      ],
+      "jokabel": {
+        "id": "EC118",
+        "museo": "Museo Antropológico Antonio Santiana",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Arqueología / Antropología / Etnografía",
+        "pagina_directorio": "158",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "BELISARIO QUEVEDO"
+    },
+    {
+      "id": "EC122",
+      "name": "Museo Casa de Sucre",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q18416972",
+        "raw": "Q18416972",
+        "candidates": [
+          "Q18416972"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2422374189,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.221667,
+        "longitude": -78.5131
+      },
+      "source_urls": [
+        "https://museosquito.gob.ec/espacios/museo-casa-de-sucre/",
+        "https://visitquito.ec/es/travel/cultura/museo-de-la-defensa-casa-de-sucre/",
+        "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-casa-sucre-acb787cad",
+        "https://www.wikidata.org/wiki/Q18416972",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q16735822"
+      ],
+      "jokabel": {
+        "id": "EC122",
+        "museo": "Museo Casa de Sucre",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Historia",
+        "pagina_directorio": "162",
+        "qid_libro": "Q18416972",
+        "qid_conciliado": "Q18416972",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "sí · coordenadas",
+        "p31_actual": "museo (Q33506)",
+        "campos_7": "3",
+        "nota": ""
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "CENTRO HISTORICO"
+    },
+    {
+      "id": "EC123",
+      "name": "Centro Cívico Cultural, Museo y Biblioteca Mariscal Sucre",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Chillogallo",
+        "qid": "Q5099109",
+        "raw": "Q5099109",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.2757398116200927,
+        "longitude": -78.55409934326306
+      },
+      "source_urls": [
+        "https://remab.culturaypatrimonio.gob.ec/perfilrepositorio?hash=bae2285d33997d54239102f8ed806e68",
+        "https://www.facebook.com/CentroCivicoCulturalMariscalSucre/about/",
+        "https://museosquito.gob.ec/espacios/centro-civico-cultural-museo-y-biblioteca-mariscal-sucre/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q16735822"
+      ],
+      "jokabel": {
+        "id": "EC123",
+        "museo": "Centro Cívico Cultural, Museo y Biblioteca Mariscal Sucre",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Historia",
+        "pagina_directorio": "163",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "CHILLOGALLO"
+    },
+    {
+      "id": "EC127",
+      "name": "Museo de Arte Precolombino Casa del Alabado",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q6033890",
+        "raw": "Q6033890",
+        "candidates": [
+          "Q6033890"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2377493453,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.22119175212018083,
+        "longitude": -78.51592020462304
+      },
+      "source_urls": [
+        "https://alabado.org/planifica-tu-visita/",
+        "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-casa-alabado-ab06b9465",
+        "https://www.wikidata.org/wiki/Q6033890",
+        "https://museosquito.gob.ec/espacios/museo-de-arte-precolombino-casa-del-albado/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q3329412"
+      ],
+      "jokabel": {
+        "id": "EC127",
+        "museo": "Museo de Arte Precolombino Casa del Alabado",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Arqueología",
+        "pagina_directorio": "167",
+        "qid_libro": "Q6033890",
+        "qid_conciliado": "Q6033890",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "sí · P131",
+        "p31_actual": "museo de arte (Q207694); museo (Q33506)",
+        "campos_7": "6",
+        "nota": ""
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "CENTRO HISTORICO"
+    },
+    {
+      "id": "EC128",
+      "name": "Museo de Artesanías del Ecuador Mindalae",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.19866373665610015,
+        "longitude": -78.48763684695322
+      },
+      "source_urls": [
+        "https://mindalae.com.ec/",
+        "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-etnohistorico-mindalae-a6b4m0l2j",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q5473425",
+        "Q12104174",
+        "Q16735822"
+      ],
+      "jokabel": {
+        "id": "EC128",
+        "museo": "Museo de Artesanías del Ecuador Mindalae",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Antropología / Etnografía / Historia / Artes Aplicadas y de",
+        "pagina_directorio": "168",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "MARISCAL SUCRE"
+    },
+    {
+      "id": "EC129",
+      "name": "Museo Ecuatoriano de Ciencias Naturales",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Iñaquito",
+        "qid": "Q4886828",
+        "raw": "Q4886828",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.18590696666201087,
+        "longitude": -78.48563714695305
+      },
+      "source_urls": [
+        "https://juntanza.org/museo-ecuatoriano-de-ciencias-naturales/",
+        "https://museosdelacuidaddequito.wordpress.com/2017/05/12/museo-ecuatoriano-de-ciencias-naturales/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q1970365"
+      ],
+      "jokabel": {
+        "id": "EC129",
+        "museo": "Museo de Ciencias Naturales",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Candidato núcleo científico",
+        "tipologia_2019": "Ciencias e Historia Natural",
+        "pagina_directorio": "169",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "No es el Museo Ecuatoriano de Ciencias Naturales (Q23072880): este es el museo del Instituto Nacional Mejía."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "IÑAQUITO"
+    },
+    {
+      "id": "EC130",
+      "name": "Museo de Historia Natural Gustavo Orcés V.",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q6034022",
+        "raw": "Q6034022",
+        "candidates": [
+          "Q6034022"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2492211494,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.21131443824348162,
+        "longitude": -78.4901511009213
+      },
+      "source_urls": [
+        "https://www.epn.edu.ec/museo/",
+        "https://museosquito.gob.ec/espacios/museo-de-historia-natural-gustavo-orces-v/",
+        "https://www.wikidata.org/wiki/Q6034022",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q1970365"
+      ],
+      "jokabel": {
+        "id": "EC130",
+        "museo": "Museo de Historia Natural Gustavo Orcés V.",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Candidato núcleo científico",
+        "tipologia_2019": "Ciencias e Historia Natural",
+        "pagina_directorio": "170",
+        "qid_libro": "Q6034022",
+        "qid_conciliado": "Q6034022",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "sí · coordenadas",
+        "p31_actual": "museo (Q33506)",
+        "campos_7": "3",
+        "nota": "Misma sede: EPN, Ladrón de Guevara."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "MARISCAL SUCRE"
+    },
+    {
+      "id": "EC131",
+      "name": "Museo de Instrumentos Musicales Pedro Pablo Traversari de la CCE",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Itchimbia",
+        "qid": "Q6094307",
+        "raw": "Q6094307",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.210424953276851,
+        "longitude": -78.49499370277869
+      },
+      "source_urls": [
+        "https://www.museos-cce.com/museo-casa",
+        "https://www.gob.ec/cce/tramites/acceso-visitas-guiadas-museos-cce",
+        "https://museosquito.gob.ec/espacios/museo-casa-cce/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q5473425",
+        "Q207694"
+      ],
+      "jokabel": {
+        "id": "EC131",
+        "museo": "Museo de Instrumentos Musicales Pedro Pablo Traversari de la CCE",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Antropología / Arte",
+        "pagina_directorio": "171",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "ITCHIMBIA"
+    },
+    {
+      "id": "EC132",
+      "name": "Museo de la Biblioteca Ecuatoriana Aurelio Espinoza Pólit",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Cotocollao",
+        "qid": "Q5175417",
+        "raw": "Q5175417",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.11113847778269711,
+        "longitude": -78.49563986229377
+      },
+      "source_urls": [
+        "https://museosquito.gob.ec/espacios/biblioteca-ecuatoriana-aurelio-espinosa-polit/",
+        "https://beaep.ec/contacto/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q16735822",
+        "Q207694"
+      ],
+      "jokabel": {
+        "id": "EC132",
+        "museo": "Museo de la Biblioteca Ecuatoriana Aurelio Espinoza Pólit",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Historia / Arte",
+        "pagina_directorio": "172",
+        "qid_libro": "",
+        "qid_conciliado": "Q62593087",
+        "estado": "probable",
+        "detectado_por_consulta_dmq": "no",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "NUEVO QID: ficha de la biblioteca; el museo funciona dentro."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "PONCEANO"
+    },
+    {
+      "id": "EC133",
+      "name": "Museo de la Ciudad",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q19896440",
+        "raw": "Q19896440",
+        "candidates": [
+          "Q19896440"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2441970116,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Centro Histórico (barrio San Roque)",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.22257633840904023,
+        "longitude": -78.5150280316132
+      },
+      "source_urls": [
+        "http://museosquito.gob.ec",
+        "http://fundacionmuseosquito.gob.ec",
+        "https://museosquito.gob.ec/espacios/museo-de-la-ciudad/",
+        "https://www.wikidata.org/wiki/Q19896440",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q16735822"
+      ],
+      "jokabel": {
+        "id": "EC133",
+        "museo": "Museo de la Ciudad",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Historia",
+        "pagina_directorio": "173",
+        "qid_libro": "Q19896440",
+        "qid_conciliado": "Q19896440",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "sí · P131",
+        "p31_actual": "museo (Q33506)",
+        "campos_7": "5",
+        "nota": ""
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "CENTRO HISTORICO"
+    },
+    {
+      "id": "EC134",
+      "name": "Museo de la Escuela Nacional de Enfermería Iralda Benítez de Núñez",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Itchimbía",
+        "qid": "Q6094307",
+        "raw": "Q6094307",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.2149672095313381,
+        "longitude": -78.49911857394356
+      },
+      "source_urls": [
+        "https://museosquito.gob.ec/espacios/museo-de-enfermeria-iralda-benitez-de-nunez/",
+        "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-escuela-enfermeria-auw4fonjl",
+        "https://www.uce.edu.ec/web/muce",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q16735822"
+      ],
+      "jokabel": {
+        "id": "EC134",
+        "museo": "Museo de la Escuela Nacional de Enfermería Iralda Benítez de Núñez",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Revisar núcleo científico",
+        "tipologia_2019": "Historia",
+        "pagina_directorio": "174",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "ITCHIMBIA"
+    },
+    {
+      "id": "EC135",
+      "name": "Museo de la Presidencia",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.2198182259335816,
+        "longitude": -78.51262885675841
+      },
+      "source_urls": [
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q16735822"
+      ],
+      "jokabel": {
+        "id": "EC135",
+        "museo": "Museo de la Presidencia",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Historia",
+        "pagina_directorio": "175",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "CENTRO HISTORICO"
+    },
+    {
+      "id": "EC136",
+      "name": "Museo de Sitio La Florida",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q122840060",
+        "raw": "Q122840060",
+        "candidates": [
+          "Q122840060"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2404626821,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Sector La Florida Alta (San Vicente); parroquia por verificar",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.14696625626572288,
+        "longitude": -78.50736107920429
+      },
+      "source_urls": [
+        "https://museosquito.gob.ec/espacios/museo-de-sitio-la-florida/",
+        "https://www.wikidata.org/wiki/Q122840060",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q3329412"
+      ],
+      "jokabel": {
+        "id": "EC136",
+        "museo": "Museo de Sitio La Florida",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Arqueología",
+        "pagina_directorio": "176",
+        "qid_libro": "Q122840060",
+        "qid_conciliado": "Q122840060",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "sí · P131",
+        "p31_actual": "museo (Q33506)",
+        "campos_7": "4",
+        "nota": ""
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "COCHAPAMBA"
+    },
+    {
+      "id": "EC137",
+      "name": "Museo de Sitio y Parque Arqueológico y Ecológico Rumipamba",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Rumipamba",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.18140288026124018,
+        "longitude": -78.50096330277798
+      },
+      "source_urls": [
+        "https://museosquito.gob.ec/espacios/parque-arqueologico-y-ecologico-rumipamba/",
+        "https://patrimonio.quito.gob.ec/?p=4994",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q3329412"
+      ],
+      "jokabel": {
+        "id": "EC137",
+        "museo": "Museo de Sitio y Parque Arqueológico y Ecológico Rumipamba",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Revisar núcleo científico",
+        "tipologia_2019": "Arqueología",
+        "pagina_directorio": "177",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "RUMIPAMBA"
+    },
+    {
+      "id": "EC139",
+      "name": "Museo del Observatorio Astronómico",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q2581892",
+        "raw": "Q2581892",
+        "candidates": [
+          "Q2581892"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2479271575,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false,
+        "identity_note": "Entidad compartida con observatorio/palacio; no se afirma una ficha museística independiente."
+      },
+      "parish": {
+        "name": "Itchimbía (Parque La Alameda)",
+        "qid": "Q6094307",
+        "raw": "Q6094307",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.21477271217327923,
+        "longitude": -78.5024847586033
+      },
+      "source_urls": [
+        "https://oaq.epn.edu.ec/museo/index.php/horario-y-tarifas",
+        "https://museosquito.gob.ec/espacios/museo-del-observatorio-astronomico-de-quito/",
+        "https://www.facebook.com/OAQEcuador/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q588140",
+        "Q2398990"
+      ],
+      "jokabel": {
+        "id": "EC139",
+        "museo": "Museo del Observatorio Astronómico",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Candidato núcleo científico",
+        "tipologia_2019": "Ciencia y Tecnología",
+        "pagina_directorio": "179",
+        "qid_libro": "",
+        "qid_conciliado": "Q2581892",
+        "estado": "probable",
+        "detectado_por_consulta_dmq": "no",
+        "p31_actual": "observatorio astronómico (Q1254933)",
+        "campos_7": "4",
+        "nota": "NUEVO QID: la ficha describe el observatorio; el directorio registra el museo que funciona en él."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "ITCHIMBIA"
+    },
+    {
+      "id": "EC141",
+      "name": "Museo del Tren de Chimbacalle",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Chimbacalle",
+        "qid": "Q113459520",
+        "raw": "Q113459520",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.23823724106634953,
+        "longitude": -78.5150046586033
+      },
+      "source_urls": [
+        "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-tren-chimbacalle-cerrado-temporalmente-a5e0a5da2",
+        "https://trenecuador.org/tren-crucero/chimbacalle/",
+        "https://www.facebook.com/FerrocarrilECU/?locale=es_LA",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q16735822",
+        "Q588140",
+        "Q2398990"
+      ],
+      "jokabel": {
+        "id": "EC141",
+        "museo": "Museo del Tren de Chimbacalle",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Revisar núcleo científico",
+        "tipologia_2019": "Historia / Ciencia y Tecnología",
+        "pagina_directorio": "181",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "CHIMBACALLE"
+    },
+    {
+      "id": "EC142",
+      "name": "Museo Etnográfico de la CCE Benjamín Carrión",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.2049423872280666,
+        "longitude": -78.49793899487382
+      },
+      "source_urls": [
+        "https://www.gob.ec/cce/tramites/acceso-visitas-guiadas-museos-cce",
+        "https://www.gob.ec/cce/tramites/acceso-colecciones-museos-cce",
+        "https://www.museos-cce.com/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q12104174"
+      ],
+      "jokabel": {
+        "id": "EC142",
+        "museo": "Museo Etnográfico de la CCE Benjamín Carrión",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Etnografía",
+        "pagina_directorio": "182",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "MARISCAL SUCRE"
+    },
+    {
+      "id": "EC143",
+      "name": "Museo Etnográfico José Mejía Lequerica",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.21024710811337324,
+        "longitude": -78.49488506044828
+      },
+      "source_urls": [
+        "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/etnografico-mejia-cerrado-temporalmente-a1cbed84a",
+        "https://museosquito.wordpress.com/contactos/",
+        "http://museosdequito-nadiapovea.blogspot.com/p/museo-etnografico-jose-mejia-lequerica.html",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q12104174"
+      ],
+      "jokabel": {
+        "id": "EC143",
+        "museo": "Museo Etnográfico José Mejía Lequerica",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Etnografía",
+        "pagina_directorio": "183",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "ITCHIMBIA"
+    },
+    {
+      "id": "EC146",
+      "name": "Casa Museo Guayasamín",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Iñaquito (barrio Bellavista)",
+        "qid": "Q4886828",
+        "raw": "Q4886828",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.19039554641027212,
+        "longitude": -78.468759671165
+      },
+      "source_urls": [
+        "https://www.guayasamin.org/contacto.html",
+        "https://www.instagram.com/fundacion.guayasamin/",
+        "https://museosquito.gob.ec/espacios/fundacion-guayasamin/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q3329412",
+        "Q207694"
+      ],
+      "jokabel": {
+        "id": "EC146",
+        "museo": "Casa Museo Guayasamín",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Arqueología / Arte",
+        "pagina_directorio": "186",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "IÑAQUITO"
+    },
+    {
+      "id": "EC151",
+      "name": "Museo Interactivo de Ciencia (MIC)",
+      "reconciliation": {
+        "status": "identity-pending",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Chimbacalle",
+        "qid": "Q113459520",
+        "raw": "Q113459520",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.23586518113520594,
+        "longitude": -78.51576381811849
+      },
+      "source_urls": [
+        "https://fundacionmuseosquito.gob.ec/quienes-somos/",
+        "https://fundacionmuseosquito.gob.ec/museo-interactivo-de-ciencia/",
+        "https://tienda.fundacionmuseosquito.gob.ec/producto/museo-interactivo-de-ciencia/",
+        "https://museosquito.gob.ec/espacios/museo-interactivo-de-ciencia/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q588140",
+        "Q2398990"
+      ],
+      "jokabel": {
+        "id": "EC151",
+        "museo": "Museo Interactivo de Ciencia (MIC)",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Candidato núcleo científico",
+        "tipologia_2019": "Ciencia y Tecnología",
+        "pagina_directorio": "191",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "LA MAGDALENA"
+    },
+    {
+      "id": "EC152",
+      "name": "Museo Jacinto Jijón y Caamaño",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q111164741",
+        "raw": "Q111164741",
+        "candidates": [
+          "Q111164741"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2012984897,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.20956123821067754,
+        "longitude": -78.4921909181181
+      },
+      "source_urls": [
+        "https://www.wikidata.org/wiki/Q111164741",
+        "https://www.puce.edu.ec/centro-cultural/museo-jacinto-jijon-y-caamano/",
+        "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-jacinto-jijon-caamano-puce-ae29de674",
+        "https://www.puce.edu.ec/investigacion/public/centroC/MUSEOS-001-PUCE",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q3329412",
+        "Q207694",
+        "Q16735822"
+      ],
+      "jokabel": {
+        "id": "EC152",
+        "museo": "Museo Jacinto Jijón y Caamaño",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Arqueología / Historia / Arte",
+        "pagina_directorio": "192",
+        "qid_libro": "Q111164741",
+        "qid_conciliado": "Q111164741",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "no",
+        "p31_actual": "museo (Q33506)",
+        "campos_7": "2",
+        "nota": "Ficha sin P131 ni coordenadas: invisible en consultas territoriales."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "MARISCAL SUCRE"
+    },
+    {
+      "id": "EC153",
+      "name": "Casa Museo María Augusta Urrutia",
+      "reconciliation": {
+        "status": "identity-pending",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.22121160834215325,
+        "longitude": -78.51391753161302
+      },
+      "source_urls": [
+        "https://museosquito.gob.ec/espacios/casa-museo-maria-augusta-urrutia/",
+        "https://fmdj.org/cultura1.html",
+        "https://www.instagram.com/museourrutia/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q207694",
+        "Q16735822"
+      ],
+      "jokabel": {
+        "id": "EC153",
+        "museo": "Casa Museo María Augusta Urrutia",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Historia / Arte",
+        "pagina_directorio": "193",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "CENTRO HISTORICO"
+    },
+    {
+      "id": "EC154",
+      "name": "Centro Cultural Metropolitano",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q18418370",
+        "raw": "Q18418370",
+        "candidates": [
+          "Q18418370"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2312709442,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.2198279658259128,
+        "longitude": -78.51295006229343
+      },
+      "source_urls": [
+        "https://museosquito.gob.ec/espacios/centro-cultural-metropolitano/",
+        "https://www.quitoinforma.gob.ec/2025/01/09/el-arte-y-la-memoria-componen-varias-exposiciones-del-centro-cultural-metropolitano/",
+        "https://www.facebook.com/centroculturalq/",
+        "https://cultura.quito.gob.ec/?p=5651",
+        "https://pichinchaesturismo.com/es-ec/pichincha/quito/galerias-centros-culturales/centro-cultural-metropolitano-quito-a3d9bposy",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q1329623"
+      ],
+      "jokabel": {
+        "id": "EC154",
+        "museo": "Centro Cultural Metropolitano",
+        "alcance_educativo": "Excluido — arte",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Arte",
+        "pagina_directorio": "194",
+        "qid_libro": "",
+        "qid_conciliado": "Q18418370",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "no",
+        "p31_actual": "centro cultural (Q1329623)",
+        "campos_7": "5",
+        "nota": "NUEVO QID: P31 centro cultural."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "CENTRO HISTORICO"
+    },
+    {
+      "id": "EC158",
+      "name": "Museo Nacional del Ecuador (MuNa)",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q17374407",
+        "raw": "Q17374407",
+        "candidates": [
+          "Q17374407"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2520030041,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.2094765683215749,
+        "longitude": -78.49510484695388
+      },
+      "source_urls": [
+        "https://www.wikidata.org/wiki/Q17374407",
+        "https://museosquito.gob.ec/espacios/museo-nacional-del-ecuador/",
+        "https://muna.culturaypatrimonio.gob.ec/contacto/",
+        "https://www.culturaypatrimonio.gob.ec/museo-nacional-quito-provincia-de-pichincha/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q207694",
+        "Q16735822",
+        "Q5473425",
+        "Q3329412"
+      ],
+      "jokabel": {
+        "id": "EC158",
+        "museo": "Museo Nacional del Ecuador (MuNa)",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Arqueología / Antropología / Historia / Arte",
+        "pagina_directorio": "198",
+        "qid_libro": "Q17374407",
+        "qid_conciliado": "Q17374407",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "sí · coordenadas",
+        "p31_actual": "museo (Q33506)",
+        "campos_7": "3",
+        "nota": ""
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "ITCHIMBIA"
+    },
+    {
+      "id": "EC159",
+      "name": "Museo Nacional de la Historia de la Medicina Eduardo Estrella",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q5334343",
+        "raw": "Q5334343",
+        "candidates": [
+          "Q5334343"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2422471415,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.2156890958218442,
+        "longitude": -78.49883167394361
+      },
+      "source_urls": [
+        "https://www.wikidata.org/wiki/Q5334343",
+        "https://museosquito.gob.ec/espacios/museo-nacional-del-ecuador/",
+        "https://muna.culturaypatrimonio.gob.ec/contacto/",
+        "https://www.culturaypatrimonio.gob.ec/museo-nacional-quito-provincia-de-pichincha/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q3329663",
+        "Q16735822"
+      ],
+      "jokabel": {
+        "id": "EC159",
+        "museo": "Museo Nacional de la Historia de la Medicina Eduardo Estrella",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Candidato núcleo científico",
+        "tipologia_2019": "Historia / Ciencia y Tecnología",
+        "pagina_directorio": "199",
+        "qid_libro": "Q5334343",
+        "qid_conciliado": "Q5334343",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "no",
+        "p31_actual": "museo nacional (Q17431399)",
+        "campos_7": "4",
+        "nota": "Ficha sin P131 ni coordenadas: invisible en consultas territoriales."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "ITCHIMBIA"
+    },
+    {
+      "id": "EC160",
+      "name": "Museo Numismático del Ecuador",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q56324110",
+        "raw": "Q56324110",
+        "candidates": [
+          "Q56324110"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2551175107,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.22077365211272887,
+        "longitude": -78.5138755297683
+      },
+      "source_urls": [
+        "https://museodelamoneda.bce.fin.ec/index.php/contacto.html",
+        "https://museodelamoneda.bce.fin.ec/",
+        "https://www.facebook.com/museobce/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q16735822"
+      ],
+      "jokabel": {
+        "id": "EC160",
+        "museo": "Museo Numismático",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Historia",
+        "pagina_directorio": "200",
+        "qid_libro": "",
+        "qid_conciliado": "Q56324110",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "sí · P131",
+        "p31_actual": "museo (Q33506)",
+        "campos_7": "5",
+        "nota": "NUEVO QID: Museo Numismático del Ecuador (no estaba en el libro). El edificio es Q17505822."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "CENTRO HISTORICO"
+    },
+    {
+      "id": "EC161",
+      "name": "Museo Olga Fisch",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.20267431210293396,
+        "longitude": -78.48438327578829
+      },
+      "source_urls": [
+        "https://museodelamoneda.bce.fin.ec/index.php/contacto.html",
+        "https://museodelamoneda.bce.fin.ec/",
+        "https://www.facebook.com/museobce/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q207694",
+        "Q3329412",
+        "Q12104174"
+      ],
+      "jokabel": {
+        "id": "EC161",
+        "museo": "Museo Olga Fisch",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Arqueología / Etnografía / Arte",
+        "pagina_directorio": "201",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "IÑAQUITO"
+    },
+    {
+      "id": "EC162",
+      "name": "Centro Cultural – Planetario del Instituto Geográfico Militar",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Itchimbía",
+        "qid": "Q6094307",
+        "raw": "Q6094307",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.21486398426464692,
+        "longitude": -78.49369521161034
+      },
+      "source_urls": [
+        "http://www.geograficomilitar.gob.ec/",
+        "http://www.geograficomilitar.gob.ec/centro-cultural-pedro-vicente-maldonado-planetario/",
+        "https://www.facebook.com/GeograficoMilitarEcuador/posts/-%F0%9D%90%95%F0%9D%90%A2%F0%9D%90%AC%F0%9D%90%A2%F0%9D%90%AD%F0%9D%90%9A-%F0%9D%90%9E%F0%9D%90%A5-%F0%9D%90%8F%F0%9D%90%A5%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%AD%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%A2%F0%9D%90%A8-%F0%9D%90%9D%F0%9D%90%9E%F0%9D%90%A5-%F0%9D%90%88%F0%9D%90%86%F0%9D%90%8C-a-partir-del-20-de-julio-de-2026-%F0%9D%90%87%F0%9D%90%A8%F0%9D%90%AB%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%AC-%F0%9D%90%9D%F0%9D%90%9E-%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%9C/1363151232629838/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q148319"
+      ],
+      "jokabel": {
+        "id": "EC162",
+        "museo": "Centro Cultural - Planetario del Instituto Geográfico Militar",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Candidato núcleo científico",
+        "tipologia_2019": "Ciencia y Tecnología",
+        "pagina_directorio": "202",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "ITCHIMBIA"
+    },
+    {
+      "id": "EC163",
+      "name": "Museo Templete de los Héroes y Parque Geodésico",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Iñaquito",
+        "qid": "Q4886828",
+        "raw": "Q4886828",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.19598148591936754,
+        "longitude": -78.4902399821679
+      },
+      "source_urls": [
+        "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-templete-heroes-aaap8l73n",
+        "https://comil1.gescolar.ec/",
+        "https://museos.culturaypatrimonio.gob.ec/siem/index.php/museos/catastro/category/241-193museotempletedelosheroesnacionalescolegiomilitareloy",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q207694",
+        "Q3329412",
+        "Q16735822"
+      ],
+      "jokabel": {
+        "id": "EC163",
+        "museo": "Museo Templete de los Héroes y Parque Geodésico",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Arqueología / Historia / Arte",
+        "pagina_directorio": "203",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "IÑAQUITO"
+    },
+    {
+      "id": "EC164",
+      "name": "Museo Templo de la Patria",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q131313857",
+        "raw": "Q131313857",
+        "candidates": [
+          "Q131313857"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2346861174,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "La Libertad",
+        "qid": "Q9018667",
+        "raw": "Q9018667",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.21911415208336898,
+        "longitude": -78.52739261996342
+      },
+      "source_urls": [
+        "https://museosquito.gob.ec/espacios/museo-templo-de-la-patria/",
+        "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-templo-patria-cima-libertad-aa516710a",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q16735822"
+      ],
+      "jokabel": {
+        "id": "EC164",
+        "museo": "Museo Templo de la Patria",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Historia",
+        "pagina_directorio": "204",
+        "qid_libro": "",
+        "qid_conciliado": "Q131313857",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "no",
+        "p31_actual": "edificio de museo (Q24699794)",
+        "campos_7": "6",
+        "nota": "NUEVO QID: P31 «edificio de museo», por eso no aparece como museo."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "LA LIBERTAD"
+    },
+    {
+      "id": "EC166",
+      "name": "Museo Universitario (MUCE)",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Belisario Quevedo",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.20082429701312343,
+        "longitude": -78.50232084695311
+      },
+      "source_urls": [
+        "https://www.uce.edu.ec/web/muce",
+        "https://elmuce.wordpress.com/contact/",
+        "https://pichinchaesturismo.com/es-ec/pichincha/quito/galerias-centros-culturales/centro-cultural-museo-universitario-aqb2io1mc",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q588140",
+        "Q2398990"
+      ],
+      "jokabel": {
+        "id": "EC166",
+        "museo": "Museo Universitario (MUCE)",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Revisar núcleo científico",
+        "tipologia_2019": "Ciencia y Tecnología",
+        "pagina_directorio": "206",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "BELISARIO QUEVEDO"
+    },
+    {
+      "id": "EC167",
+      "name": "Museo Weilbauer",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q111109459",
+        "raw": "Q111109459",
+        "candidates": [
+          "Q111109459"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2490363153,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Mariscal Sucre",
+        "qid": "Q9029188",
+        "raw": "Q9029188",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.2097130683237568,
+        "longitude": -78.49216391442833
+      },
+      "source_urls": [
+        "https://museosquito.gob.ec/espacios/museo-arqueologico-weilbauer-porras/",
+        "https://www.wikidata.org/wiki/Q111109459",
+        "https://conexion.puce.edu.ec/vive-una-experiencia-sensorial-en-el-museo-weilbauer/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q3329412"
+      ],
+      "jokabel": {
+        "id": "EC167",
+        "museo": "Museo Weilbauer",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Arqueología",
+        "pagina_directorio": "207",
+        "qid_libro": "Q111109459",
+        "qid_conciliado": "Q111109459",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "sí · P131",
+        "p31_actual": "museo arqueológico (Q3329412); museo (Q33506)",
+        "campos_7": "4",
+        "nota": "Sin coordenadas."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "MARISCAL SUCRE"
+    },
+    {
+      "id": "EC168",
+      "name": "Yaku Parque Museo del Agua",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "San Juan",
+        "qid": "Q113442119",
+        "raw": "Q113442119",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.21672360824701845,
+        "longitude": -78.51928108743829
+      },
+      "source_urls": [
+        "https://fundacionmuseosquito.gob.ec/quienes-somos/",
+        "https://fundacionmuseosquito.gob.ec/yaku-parque-museo-del-agua/",
+        "https://tienda.fundacionmuseosquito.gob.ec/producto/yaku-parque-museo-del-agua/",
+        "https://www.facebook.com/yakuquito/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q588140",
+        "Q1970365"
+      ],
+      "jokabel": {
+        "id": "EC168",
+        "museo": "Yaku Parque Museo del Agua",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Candidato núcleo científico",
+        "tipologia_2019": "Ciencias e Historia Natural",
+        "pagina_directorio": "208",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "SAN JUAN"
+    },
+    {
+      "id": "EC170",
+      "name": "Museo de Sitio y Centro Ceremonial Tulipe",
+      "reconciliation": {
+        "status": "identity-pending",
+        "qid": null,
+        "raw": "POR VERIFICAR",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Nanegalito",
+        "qid": "Q13190138",
+        "raw": "Q13190138",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": 0.0875603069714796,
+        "longitude": -78.7367765316146
+      },
+      "source_urls": [
+        "https://patrimonio.quito.gob.ec/?p=4991",
+        "https://museosquito.gob.ec/espacios/complejo-arqueologico-tulipe/",
+        "https://www.facebook.com/patrimonioquito/posts/museospatrimonio-empez%C3%B3-el-feriado-y-estamos-listos-para-recibirte-en-nuestros-m/1622079353282975/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q3329412",
+        "Q12104174"
+      ],
+      "jokabel": {
+        "id": "EC170",
+        "museo": "Museo de Sitio y Centro Ceremonial Tulipe",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Arqueología / Etnografía",
+        "pagina_directorio": "210",
+        "qid_libro": "",
+        "qid_conciliado": "Q116753992",
+        "estado": "probable",
+        "detectado_por_consulta_dmq": "no",
+        "p31_actual": "yacimiento arqueológico (Q839954)",
+        "campos_7": "5",
+        "nota": "NUEVO QID: ficha del sitio arqueológico; el museo de sitio no tiene ficha propia."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "GUALEA"
+    },
+    {
+      "id": "EC172",
+      "name": "Museo Etnográfico Mitad del Mundo",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "San Antonio de Pichincha",
+        "qid": "Q1002025",
+        "raw": "Q1002025",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.0026872991176327054,
+        "longitude": -78.4551515927274
+      },
+      "source_urls": [
+        "https://mitaddelmundo.gob.ec/contacto/",
+        "https://mitaddelmundo.gob.ec/tienda-boletos/entrada-a-ciudad-mitad-del-mundo/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q12104174",
+        "Q588140",
+        "Q2398990"
+      ],
+      "jokabel": {
+        "id": "EC172",
+        "museo": "Museo Etnográfico Mitad del Mundo",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Revisar núcleo científico",
+        "tipologia_2019": "Etnografía / Ciencia y Tecnología",
+        "pagina_directorio": "212",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "SAN ANTONIO"
+    },
+    {
+      "id": "EC173",
+      "name": "Museo Intiñán",
+      "reconciliation": {
+        "status": "document-retained",
+        "qid": "Q21869596",
+        "raw": "Q21869596",
+        "candidates": [
+          "Q21869596"
+        ],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": true,
+        "api_revision": 2475701866,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "San Antonio de Pichincha",
+        "qid": "Q1002025",
+        "raw": "Q1002025",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.0007218656049672262,
+        "longitude": -78.45461804879865
+      },
+      "source_urls": [
+        "https://museosquito.gob.ec/espacios/museo-de-sitio-intinan/",
+        "https://www.wikidata.org/wiki/Q21869596",
+        "https://www.facebook.com/museointinan/?locale=es_LA",
+        "https://pichinchaesturismo.com/es-ec/pichincha/quito/museos/museo-intinan-mitad-mundo-aaeaa5de2",
+        "https://www.instagram.com/museo_intinan/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q12104174",
+        "Q5473425"
+      ],
+      "jokabel": {
+        "id": "EC173",
+        "museo": "Museo Intiñán",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Antropología / Etnografía",
+        "pagina_directorio": "213",
+        "qid_libro": "Q21869596",
+        "qid_conciliado": "Q21869596",
+        "estado": "confirmado",
+        "detectado_por_consulta_dmq": "sí · P131",
+        "p31_actual": "museo (Q33506)",
+        "campos_7": "5",
+        "nota": ""
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "SAN ANTONIO"
+    },
+    {
+      "id": "EC175",
+      "name": "Museo Escuela del Pasillo",
+      "reconciliation": {
+        "status": "not-located",
+        "qid": null,
+        "raw": "NO EXISTE",
+        "candidates": [],
+        "source": "final-word",
+        "evidence_state": "documented-not-automatically-verified",
+        "api_exists": false,
+        "api_revision": null,
+        "checked_at": "2026-11-29T04:33:47.839954+00:00",
+        "identity_verified": false
+      },
+      "parish": {
+        "name": "Centro Histórico",
+        "qid": "Q113453216",
+        "raw": "Q113453216",
+        "status": "document-candidate"
+      },
+      "coordinates": {
+        "latitude": -0.2218874205864165,
+        "longitude": -78.51422798243051
+      },
+      "source_urls": [
+        "https://www.museopasillo.gob.ec/contacto/",
+        "https://www.gob.ec/pr/tramites/ingreso-museos-presidencia-republica-0",
+        "https://www.instagram.com/museopasilloec/",
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "qid_types": [
+        "Q16735822"
+      ],
+      "jokabel": {
+        "id": "EC175",
+        "museo": "Museo Escuela del Pasillo",
+        "alcance_educativo": "Incluido — educativo",
+        "nucleo_cientifico": "Complementario",
+        "tipologia_2019": "Historia",
+        "pagina_directorio": "215",
+        "qid_libro": "",
+        "qid_conciliado": "",
+        "estado": "sin-ficha",
+        "detectado_por_consulta_dmq": "—",
+        "p31_actual": "",
+        "campos_7": "",
+        "nota": "Sin ficha tras búsqueda por etiqueta, texto completo y país Ecuador (28-11-2026)."
+      },
+      "inside_dmq": true,
+      "coordinate_parish": "CENTRO HISTORICO"
+    }
+  ],
+  "historical": 61,
+  "selected": 41,
+  "excluded": 20,
+  "removed": [
+    "EC150",
+    "EC165",
+    "EC169",
+    "EC174"
+  ],
+  "coordinates": 41,
+  "without_coordinates": 0,
+  "outside_dmq": 0,
+  "discrepancies": [
+    {
+      "id": "EC114",
+      "field": "institutionalQid",
+      "word": null,
+      "word_status": "identity-pending",
+      "jokabel": "Q2822134",
+      "jokabel_status": "confirmado",
+      "note": "La ficha mezcla editorial y museo (P31 editorial + museo). Conviene separar.",
+      "decision": "Retain Word active state; investigate identity rather than overriding with a related entity"
+    },
+    {
+      "id": "EC129",
+      "field": "institutionalIdentity",
+      "word_name": "Museo Ecuatoriano de Ciencias Naturales",
+      "historical_name": "Museo de Ciencias Naturales",
+      "jokabel_note": "No es el Museo Ecuatoriano de Ciencias Naturales (Q23072880): este es el museo del Instituto Nacional Mejía.",
+      "decision": "Do not link MECN Q23072880 automatically: research on the Instituto Nacional Mejía and MECN may refer to different institutions"
+    },
+    {
+      "id": "EC132",
+      "field": "institutionalQid",
+      "word": null,
+      "word_status": "not-located",
+      "jokabel": "Q62593087",
+      "jokabel_status": "probable",
+      "note": "NUEVO QID: ficha de la biblioteca; el museo funciona dentro.",
+      "decision": "Retain Word active state; investigate identity rather than overriding with a related entity"
+    },
+    {
+      "id": "EC170",
+      "field": "institutionalQid",
+      "word": null,
+      "word_status": "identity-pending",
+      "jokabel": "Q116753992",
+      "jokabel_status": "probable",
+      "note": "NUEVO QID: ficha del sitio arqueológico; el museo de sitio no tiene ficha propia.",
+      "decision": "Retain Word active state; investigate identity rather than overriding with a related entity"
+    },
+    {
+      "id": "EC132",
+      "field": "territory",
+      "written": "Cotocollao",
+      "coordinate_parish": "PONCEANO",
+      "inside_dmq": true,
+      "decision": "Pending review; written value and source coordinates retained"
+    },
+    {
+      "id": "EC136",
+      "field": "territory",
+      "written": "Sector La Florida Alta (San Vicente); parroquia por verificar",
+      "coordinate_parish": "COCHAPAMBA",
+      "inside_dmq": true,
+      "decision": "Pending review; written value and source coordinates retained"
+    },
+    {
+      "id": "EC143",
+      "field": "territory",
+      "written": "Centro Histórico",
+      "coordinate_parish": "ITCHIMBIA",
+      "inside_dmq": true,
+      "decision": "Pending review; written value and source coordinates retained"
+    },
+    {
+      "id": "EC151",
+      "field": "territory",
+      "written": "Chimbacalle",
+      "coordinate_parish": "LA MAGDALENA",
+      "inside_dmq": true,
+      "decision": "Pending review; written value and source coordinates retained"
+    },
+    {
+      "id": "EC158",
+      "field": "territory",
+      "written": "Mariscal Sucre",
+      "coordinate_parish": "ITCHIMBIA",
+      "inside_dmq": true,
+      "decision": "Pending review; written value and source coordinates retained"
+    },
+    {
+      "id": "EC159",
+      "field": "territory",
+      "written": "Centro Histórico",
+      "coordinate_parish": "ITCHIMBIA",
+      "inside_dmq": true,
+      "decision": "Pending review; written value and source coordinates retained"
+    },
+    {
+      "id": "EC161",
+      "field": "territory",
+      "written": "Mariscal Sucre",
+      "coordinate_parish": "IÑAQUITO",
+      "inside_dmq": true,
+      "decision": "Pending review; written value and source coordinates retained"
+    },
+    {
+      "id": "EC170",
+      "field": "territory",
+      "written": "Nanegalito",
+      "coordinate_parish": "GUALEA",
+      "inside_dmq": true,
+      "decision": "Pending review; written value and source coordinates retained"
+    }
+  ],
+  "discarded_qids": [
+    {
+      "id": "EC114",
+      "qid": "Q2822134",
+      "reason": "Identificador no adoptado como ficha institucional; revisar su relación con el museo.",
+      "source": {
+        "file": "DATOS_MUSEOS_ZONA9_QID_CORREGIDOS.docx",
+        "sha256": "77ba7aacffbc5f13ebc780df7717ffd28075dd7352cda487f33c42efc42b43cd",
+        "license": "unverified-local-only"
+      }
+    },
+    {
+      "id": "EC129",
+      "qid": "Q5495854",
+      "reason": "Identificador no adoptado como ficha institucional; revisar su relación con el museo.",
+      "source": "Final Word reconciliation annex",
+      "role": "previous-institutional-candidate-or-related-entity",
+      "decision": "Not used as institutional identifier; related role requires separate evidence"
+    },
+    {
+      "id": "EC135",
+      "qid": "Q3288157",
+      "reason": "Identificador no adoptado como ficha institucional; revisar su relación con el museo.",
+      "source": "Final Word reconciliation annex",
+      "role": "previous-institutional-candidate-or-related-entity",
+      "decision": "Not used as institutional identifier; related role requires separate evidence"
+    },
+    {
+      "id": "EC141",
+      "qid": "Q118521782",
+      "reason": "Identificador no adoptado como ficha institucional; revisar su relación con el museo.",
+      "source": "Final Word reconciliation annex",
+      "role": "previous-institutional-candidate-or-related-entity",
+      "decision": "Not used as institutional identifier; related role requires separate evidence"
+    },
+    {
+      "id": "EC142",
+      "qid": "Q386927",
+      "reason": "Identificador no adoptado como ficha institucional; revisar su relación con el museo.",
+      "source": "Final Word reconciliation annex",
+      "role": "previous-institutional-candidate-or-related-entity",
+      "decision": "Not used as institutional identifier; related role requires separate evidence"
+    },
+    {
+      "id": "EC146",
+      "qid": "Q5754392",
+      "reason": "Identificador no adoptado como ficha institucional; revisar su relación con el museo.",
+      "source": "Final Word reconciliation annex",
+      "role": "previous-institutional-candidate-or-related-entity",
+      "decision": "Not used as institutional identifier; related role requires separate evidence"
+    },
+    {
+      "id": "EC162",
+      "qid": "Q25415290",
+      "reason": "Identificador no adoptado como ficha institucional; revisar su relación con el museo.",
+      "source": "Final Word reconciliation annex",
+      "role": "previous-institutional-candidate-or-related-entity",
+      "decision": "Not used as institutional identifier; related role requires separate evidence"
+    },
+    {
+      "id": "EC151",
+      "qid": "Q124433624",
+      "reason": "Identificador no adoptado como ficha institucional; revisar su relación con el museo.",
+      "source": "Final Word reconciliation annex",
+      "role": "previous-institutional-candidate-or-related-entity",
+      "decision": "Not used as institutional identifier; related role requires separate evidence"
+    },
+    {
+      "id": "EC153",
+      "qid": "Q6003394",
+      "reason": "Identificador no adoptado como ficha institucional; revisar su relación con el museo.",
+      "source": "Final Word reconciliation annex",
+      "role": "previous-institutional-candidate-or-related-entity",
+      "decision": "Not used as institutional identifier; related role requires separate evidence"
+    },
+    {
+      "id": "EC170",
+      "qid": "Q116753992",
+      "reason": "Identificador no adoptado como ficha institucional; revisar su relación con el museo.",
+      "source": "Final Word reconciliation annex",
+      "role": "previous-institutional-candidate-or-related-entity",
+      "decision": "Not used as institutional identifier; related role requires separate evidence"
+    }
+  ],
+  "conflicts": [
+    {
+      "institutionId": "EC115",
+      "field": "foundationYear",
+      "kind": "internal-document-date-difference",
+      "fact_ids": [
+        "WF-7494111ebbb4b8b1113b6c8b",
+        "WF-5dba6b4344cc8b32df2a2018",
+        "WF-afec7748327a196e04a8b870"
+      ]
+    },
+    {
+      "institutionId": "EC137",
+      "field": "foundationYear",
+      "kind": "internal-document-date-difference",
+      "fact_ids": [
+        "WF-2401c211f97e58cd6abd3a8b",
+        "WF-9d6c5058ebc727adff6d6163",
+        "WF-4faaac21ca46cc3995ac2ca0"
+      ]
+    },
+    {
+      "institutionId": "EC143",
+      "field": "foundationYear",
+      "kind": "internal-document-date-difference",
+      "fact_ids": [
+        "WF-5c680ec8393c74deac32c51e",
+        "WF-3aec0e2b36ec61a9210e3aa9",
+        "WF-ade7eeac9cb92dbb8c4084bc"
+      ]
+    },
+    {
+      "institutionId": "EC146",
+      "field": "territory",
+      "kind": "bilingual-difference",
+      "fact_ids": [
+        "WF-ba824d2813898c76ea47615e",
+        "WF-17c6faa2987bdce57dc50cbc"
+      ]
+    },
+    {
+      "institutionId": "EC162",
+      "field": "foundationYear",
+      "kind": "internal-document-date-difference",
+      "fact_ids": [
+        "WF-9c7e197648de891102260fdb",
+        "WF-8a782329f1d75199c09176ff",
+        "WF-ef644dcf015ab7435a81e639"
+      ]
+    },
+    {
+      "institutionId": "EC162",
+      "field": "founder",
+      "kind": "planetarium-versus-administrator-identity",
+      "fact_ids": [
+        "WF-e985a80c1cfc3bb1586d6b7c",
+        "WF-3e84139c82686f8b87b56e21"
+      ]
+    },
+    {
+      "institutionId": "EC162",
+      "field": "foundationYear",
+      "kind": "planetarium-versus-administrator-identity",
+      "fact_ids": [
+        "WF-9c7e197648de891102260fdb",
+        "WF-8a782329f1d75199c09176ff"
+      ]
+    },
+    {
+      "institutionId": "EC153",
+      "field": "foundationYear",
+      "kind": "internal-document-date-difference",
+      "fact_ids": [
+        "WF-6639020f96564d36b80fb636",
+        "WF-7c3c758e34d254592ab79608",
+        "WF-6768b038cedc6cfba9963ff9"
+      ]
+    },
+    {
+      "institutionId": "EC117",
+      "field": "phone",
+      "kind": "bilingual-difference",
+      "fact_ids": [
+        "WF-046e565ac3ba4990b00c8550",
+        "WF-35f4e6d790e2652f66686182"
+      ]
+    },
+    {
+      "institutionId": "EC130",
+      "field": "phone",
+      "kind": "bilingual-difference",
+      "fact_ids": [
+        "WF-2ede717274cfa9b4051d9bf9",
+        "WF-141f140a8063933cd16157e3"
+      ]
+    },
+    {
+      "institutionId": "EC133",
+      "field": "territory",
+      "kind": "bilingual-difference",
+      "fact_ids": [
+        "WF-4a53a1fb9a0891d6ba4f1d95",
+        "WF-b28e59d3be1291be2c721362"
+      ]
+    },
+    {
+      "institutionId": "EC136",
+      "field": "territory",
+      "kind": "bilingual-difference",
+      "fact_ids": [
+        "WF-847310924ee326c42adf562b",
+        "WF-6424f14be5d8637e52b59be5"
+      ]
+    },
+    {
+      "institutionId": "EC139",
+      "field": "territory",
+      "kind": "bilingual-difference",
+      "fact_ids": [
+        "WF-033b8250b2e22a2e12febe7b",
+        "WF-de2c7e4fb22cc653a73a37ea"
+      ]
+    },
+    {
+      "institutionId": "EC173",
+      "field": "foundationYear",
+      "kind": "internal-document-date-difference",
+      "fact_ids": [
+        "WF-e574a72fc3eebc406388cdd6",
+        "WF-7fba562e19e750fe2644fdf4",
+        "WF-81b155128456150b2d99efe4"
+      ]
+    },
+    {
+      "institutionId": "EC154",
+      "field": "foundationYear",
+      "kind": "internal-document-date-difference",
+      "fact_ids": [
+        "WF-cab2cf5e5f35b11e25851243",
+        "WF-1299c2e1f10f550dd790fa1c",
+        "WF-f60511e4692961726abb1793"
+      ]
+    }
+  ],
+  "incorporated_facts": 1430,
+  "proposals": [
+    {
+      "id": "JOKABEL-FINAL-Z9-01",
+      "qid": "Q6034022",
+      "external_id": "zona9:EC130",
+      "institution_name": "Museo de Historia Natural Gustavo Orcés V.",
+      "property": "P31",
+      "current_value": "Q33506 (museo)",
+      "proposed_value": "Q1970365",
+      "additional_changes": "Añadir también P131 = Q2900 (Quito) y descripción es «museo de historia natural de la Escuela Politécnica Nacional en Quito».",
+      "source_urls": [
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+        "https://www.epn.edu.ec/museo/"
+      ],
+      "evidence": "Dato sugerido para P31: \"Q1970365\". Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+      "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+      "source_date": "2019 (directorio) / consulta 2026-11-28",
+      "status": "pending-review",
+      "reviewer": "",
+      "reviewed_at": null,
+      "review_history": [],
+      "identity_confirmed": false,
+      "independent_source_confirmed": false,
+      "source_content_checked": false,
+      "contributions": [
+        {
+          "contributor": "Jokabel Rojas",
+          "original_id": "Z9-01",
+          "commit": "f44ecc2",
+          "original": null
+        }
+      ],
+      "note": "No se ha editado Wikidata. Edición manual después de la revisión del equipo.",
+      "proposal_kind": "existing-item"
+    },
+    {
+      "id": "JOKABEL-FINAL-Z9-02",
+      "qid": "Q2581892",
+      "external_id": "zona9:EC139",
+      "institution_name": "Observatorio Astronómico de Quito",
+      "property": "P31",
+      "current_value": "Q1254933 (observatorio astronómico)",
+      "proposed_value": null,
+      "additional_changes": "Añadir descripción es/en (no tiene ninguna).",
+      "source_urls": [
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+        "https://oaq.epn.edu.ec/"
+      ],
+      "evidence": "Dato sugerido para P31: null. Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+      "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+      "source_date": "2019 (directorio) / consulta 2026-11-28",
+      "status": "needs-evidence",
+      "reviewer": "",
+      "reviewed_at": null,
+      "review_history": [],
+      "identity_confirmed": false,
+      "independent_source_confirmed": false,
+      "source_content_checked": false,
+      "contributions": [
+        {
+          "contributor": "Jokabel Rojas",
+          "original_id": "Z9-02",
+          "commit": "f44ecc2",
+          "original": null
+        }
+      ],
+      "note": "No se ha editado Wikidata. Edición manual después de la revisión del equipo.",
+      "proposal_kind": "existing-item",
+      "missing_evidence": [
+        "Resolver alternativa/modelado o creación antes de preparar edición"
+      ]
+    },
+    {
+      "id": "JOKABEL-FINAL-Z9-03",
+      "qid": "Q5334343",
+      "external_id": "zona9:EC159",
+      "institution_name": "Museo Nacional de Medicina Eduardo Estrella",
+      "property": "P31",
+      "current_value": "Q17431399 (museo nacional)",
+      "proposed_value": "Q3329663",
+      "additional_changes": "Añadir P131 = Q2900 (Quito) y P6375 «Calles Sodiro y Valparaíso, antiguo Hospital Eugenio Espejo». Sin P131 ni P625 ninguna consulta territorial lo encuentra.",
+      "source_urls": [
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+        "https://www.salud.gob.ec/la-historia-y-evolucion-de-la-medicina-nacional-en-un-solo-museo/"
+      ],
+      "evidence": "Dato sugerido para P31: \"Q3329663\". Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+      "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+      "source_date": "2019 (directorio) / consulta 2026-11-28",
+      "status": "pending-review",
+      "reviewer": "",
+      "reviewed_at": null,
+      "review_history": [],
+      "identity_confirmed": false,
+      "independent_source_confirmed": false,
+      "source_content_checked": false,
+      "contributions": [
+        {
+          "contributor": "Jokabel Rojas",
+          "original_id": "Z9-03",
+          "commit": "f44ecc2",
+          "original": null
+        }
+      ],
+      "note": "No se ha editado Wikidata. Edición manual después de la revisión del equipo.",
+      "proposal_kind": "existing-item"
+    },
+    {
+      "id": "JOKABEL-FINAL-Z9-04",
+      "qid": "Q22111683",
+      "external_id": null,
+      "institution_name": "Museo de Zoología QCAZ (PUCE)",
+      "property": "P31",
+      "current_value": "Q33506 (museo)",
+      "proposed_value": "Q26959059",
+      "additional_changes": "Añadir etiqueta es «Museo de Zoología QCAZ», P131 = Q2900 y descripción es/en. No tiene P131 ni coordenadas.",
+      "source_urls": [
+        "http://bioweb.puce.edu.ec/QCAZ"
+      ],
+      "evidence": "Dato sugerido para P31: \"Q26959059\". Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+      "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+      "source_date": "2019 (directorio) / consulta 2026-11-28",
+      "status": "pending-review",
+      "reviewer": "",
+      "reviewed_at": null,
+      "review_history": [],
+      "identity_confirmed": false,
+      "independent_source_confirmed": false,
+      "source_content_checked": false,
+      "contributions": [
+        {
+          "contributor": "Jokabel Rojas",
+          "original_id": "Z9-04",
+          "commit": "f44ecc2",
+          "original": null
+        }
+      ],
+      "note": "No se ha editado Wikidata. Edición manual después de la revisión del equipo.",
+      "proposal_kind": "existing-item"
+    },
+    {
+      "id": "JOKABEL-FINAL-Z9-05",
+      "qid": "Q23072880",
+      "external_id": "zona9:EC150",
+      "institution_name": "Museo Ecuatoriano de Ciencias Naturales",
+      "property": "P31",
+      "current_value": "Q33506 (museo)",
+      "proposed_value": "Q1970365",
+      "additional_changes": "Añadir etiqueta es (solo tiene inglés). Revisar con el WikiProject la relación con INABIO (Q56569631), que comparte dirección, mediante P1366/P1365.",
+      "source_urls": [
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+        "http://inabio.biodiversidad.gob.ec"
+      ],
+      "evidence": "Dato sugerido para P31: \"Q1970365\". Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+      "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+      "source_date": "2019 (directorio) / consulta 2026-11-28",
+      "status": "uncertain",
+      "reviewer": "",
+      "reviewed_at": null,
+      "review_history": [],
+      "identity_confirmed": false,
+      "independent_source_confirmed": false,
+      "source_content_checked": false,
+      "contributions": [
+        {
+          "contributor": "Jokabel Rojas",
+          "original_id": "Z9-05",
+          "commit": "f44ecc2",
+          "original": null
+        }
+      ],
+      "note": "No se ha editado Wikidata. Edición manual después de la revisión del equipo.",
+      "proposal_kind": "existing-item",
+      "missing_evidence": [
+        "EC150 excluido; MECN y organismo INABIO no son automáticamente la misma institución"
+      ]
+    },
+    {
+      "id": "JOKABEL-FINAL-Z9-06",
+      "qid": "Q131313857",
+      "external_id": "zona9:EC164",
+      "institution_name": "Museo Templo de la Patria",
+      "property": "P31",
+      "current_value": "Q24699794 (edificio de museo)",
+      "proposed_value": null,
+      "additional_changes": "La clase «edificio de museo» describe la construcción, no la institución.",
+      "source_urls": [
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "evidence": "Dato sugerido para P31: null. Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+      "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+      "source_date": "2019 (directorio) / consulta 2026-11-28",
+      "status": "needs-evidence",
+      "reviewer": "",
+      "reviewed_at": null,
+      "review_history": [],
+      "identity_confirmed": false,
+      "independent_source_confirmed": false,
+      "source_content_checked": false,
+      "contributions": [
+        {
+          "contributor": "Jokabel Rojas",
+          "original_id": "Z9-06",
+          "commit": "f44ecc2",
+          "original": null
+        }
+      ],
+      "note": "No se ha editado Wikidata. Edición manual después de la revisión del equipo.",
+      "proposal_kind": "existing-item",
+      "missing_evidence": [
+        "Resolver alternativa/modelado o creación antes de preparar edición"
+      ]
+    },
+    {
+      "id": "JOKABEL-FINAL-Z9-07",
+      "qid": "Q111164741",
+      "external_id": "zona9:EC152",
+      "institution_name": "Museo Jacinto Jijón y Caamaño",
+      "property": "P131",
+      "current_value": "(sin valor)",
+      "proposed_value": "Q2900",
+      "additional_changes": "Añadir P6375 «Av. 12 de Octubre 1076 y Vicente Ramón Roca» y descripción en.",
+      "source_urls": [
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "evidence": "Dato sugerido para P131: \"Q2900\". Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+      "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+      "source_date": "2019 (directorio) / consulta 2026-11-28",
+      "status": "pending-review",
+      "reviewer": "",
+      "reviewed_at": null,
+      "review_history": [],
+      "identity_confirmed": false,
+      "independent_source_confirmed": false,
+      "source_content_checked": false,
+      "contributions": [
+        {
+          "contributor": "Jokabel Rojas",
+          "original_id": "Z9-07",
+          "commit": "f44ecc2",
+          "original": null
+        }
+      ],
+      "note": "No se ha editado Wikidata. Edición manual después de la revisión del equipo.",
+      "proposal_kind": "existing-item"
+    },
+    {
+      "id": "JOKABEL-FINAL-Z9-08",
+      "qid": "Q17374407",
+      "external_id": "zona9:EC158",
+      "institution_name": "Museo Nacional del Ecuador (MuNa)",
+      "property": "P131",
+      "current_value": "(sin valor)",
+      "proposed_value": "Q2900",
+      "additional_changes": "Añadir descripción es «museo nacional en Quito, Ecuador» y P6375 «Av. Patria, entre Av. 12 de Octubre y Av. 6 de Diciembre».",
+      "source_urls": [
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf"
+      ],
+      "evidence": "Dato sugerido para P131: \"Q2900\". Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+      "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+      "source_date": "2019 (directorio) / consulta 2026-11-28",
+      "status": "pending-review",
+      "reviewer": "",
+      "reviewed_at": null,
+      "review_history": [],
+      "identity_confirmed": false,
+      "independent_source_confirmed": false,
+      "source_content_checked": false,
+      "contributions": [
+        {
+          "contributor": "Jokabel Rojas",
+          "original_id": "Z9-08",
+          "commit": "f44ecc2",
+          "original": null
+        }
+      ],
+      "note": "No se ha editado Wikidata. Edición manual después de la revisión del equipo.",
+      "proposal_kind": "existing-item"
+    },
+    {
+      "id": "JOKABEL-FINAL-Z9-09",
+      "qid": null,
+      "external_id": "zona9:EC162",
+      "institution_name": "Centro Cultural – Planetario del Instituto Geográfico Militar",
+      "property": "P31",
+      "current_value": "(sin ficha en Wikidata)",
+      "proposed_value": null,
+      "additional_changes": "Sería el primer planetario del DMQ en Wikidata.",
+      "source_urls": [
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+        "https://www.exteriores.gob.es/Embajadas/quito/es/Comunicacion/Noticias/Paginas/Articulos/Exposici%C3%B3n-Astr%C3%B3nomas.aspx",
+        "https://www.fddb.org/domes/planetario-igm/"
+      ],
+      "evidence": "Dato sugerido para P31: null. Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+      "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+      "source_date": "2019 (directorio) / consulta 2026-11-28",
+      "status": "needs-evidence",
+      "reviewer": "",
+      "reviewed_at": null,
+      "review_history": [],
+      "identity_confirmed": false,
+      "independent_source_confirmed": false,
+      "source_content_checked": false,
+      "contributions": [
+        {
+          "contributor": "Jokabel Rojas",
+          "original_id": "Z9-09",
+          "commit": "f44ecc2",
+          "original": null
+        }
+      ],
+      "note": "No se ha editado Wikidata. Edición manual después de la revisión del equipo.",
+      "proposal_kind": "creation",
+      "missing_evidence": [
+        "Resolver alternativa/modelado o creación antes de preparar edición"
+      ]
+    },
+    {
+      "id": "JOKABEL-FINAL-Z9-10",
+      "qid": null,
+      "external_id": "zona9:EC151",
+      "institution_name": "Museo Interactivo de Ciencia (MIC)",
+      "property": "P31",
+      "current_value": "(sin ficha en Wikidata)",
+      "proposed_value": null,
+      "additional_changes": "",
+      "source_urls": [
+        "https://www.turismo.gob.ec/wp-content/uploads/2019/01/Directorio-Nacional-de-Museos-2019.pdf",
+        "https://www.e-revistes.uji.es/index.php/diferents/article/view/6817/7889",
+        "https://fundacionmuseosquito.gob.ec/museo-interactivo-de-ciencia/"
+      ],
+      "evidence": "Dato sugerido para P31: null. Las URL son referencias pendientes de comprobar; este resumen no acredita su contenido.",
+      "justification": "Comparar la propiedad con fuentes independientes y confirmar la identidad antes de proponer una edición manual.",
+      "source_date": "2019 (directorio) / consulta 2026-11-28",
+      "status": "needs-evidence",
+      "reviewer": "",
+      "reviewed_at": null,
+      "review_history": [],
+      "identity_confirmed": false,
+      "independent_source_confirmed": false,
+      "source_content_checked": false,
+      "contributions": [
+        {
+          "contributor": "Jokabel Rojas",
+          "original_id": "Z9-10",
+          "commit": "f44ecc2",
+          "original": null
+        }
+      ],
+      "note": "No se ha editado Wikidata. Edición manual después de la revisión del equipo.",
+      "proposal_kind": "creation",
+      "missing_evidence": [
+        "Resolver alternativa/modelado o creación antes de preparar edición"
+      ]
+    }
+  ],
+  "manual_edits_verified": 0,
+  "wiki": [
+    {
+      "qid": "Q111109459",
+      "labels": {
+        "es": "Museo Arqueológico Weilbauer",
+        "en": "Museo Arqueológico Weilbauer"
+      },
+      "descriptions": {
+        "es": "Museo Arqueológico en la ciudad de Quito",
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        },
+        {
+          "qid": "Q3329412",
+          "label": "museo arqueológico"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "coordinates": [],
+      "claim_states": {},
+      "revision_id": 2490363153,
+      "modified": "2026-05-12T10:02:54Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q111164741",
+      "labels": {
+        "es": "Museo Jacinto Jijón y Caamaño",
+        "en": "Museo Jacinto Jijón y Caamaño"
+      },
+      "descriptions": {
+        "es": "Museo arqueológico, etnológico y de arte.",
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "coordinates": [],
+      "claim_states": {},
+      "revision_id": 2012984897,
+      "modified": "2023-11-17T15:26:37Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q122840060",
+      "labels": {
+        "es": "Museo de sitio La Florida",
+        "en": null
+      },
+      "descriptions": {
+        "es": "museuo de Ecuador",
+        "en": "museum in Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "coordinates": [
+        {
+          "latitude": -0.14696625626572288,
+          "longitude": -78.50736107920429,
+          "altitude": null,
+          "precision": 1e-08,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {},
+      "revision_id": 2404626821,
+      "modified": "2025-09-14T07:31:20Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q126546688",
+      "labels": {
+        "es": "Palacio del Antiguo Círculo Militar",
+        "en": "Palacio del Antiguo Círculo Militar"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "palace and museum in Quito, Pichincha, Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q16560",
+          "label": "palacio"
+        },
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "coordinates": [
+        {
+          "latitude": -0.21917,
+          "longitude": -78.51059,
+          "altitude": null,
+          "precision": 1e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {},
+      "revision_id": 2540307728,
+      "modified": "2026-09-05T00:00:55Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q131313857",
+      "labels": {
+        "es": "Templo de la Patria",
+        "en": "Templo de la Patria Museum"
+      },
+      "descriptions": {
+        "es": "museo en Quito, Ecuador",
+        "en": "museum in Quito, Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q24699794",
+          "label": "edificio de museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Templo de la Patria, Quito, Ecuador, 2015-07-22, DD 38.JPG"
+      ],
+      "inception": [
+        {
+          "time": "+1975-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "coordinates": [
+        {
+          "latitude": -0.21871187549547105,
+          "longitude": -78.52749999999807,
+          "altitude": null,
+          "precision": 1e-08,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {},
+      "revision_id": 2346861174,
+      "modified": "2025-05-10T07:04:54Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q17374407",
+      "labels": {
+        "es": "Museo Nacional del Ecuador",
+        "en": "National Museum of Ecuador"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "national museum in Pichincha, Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Casa de la Cultura Ecuatoriana 01.JPG"
+      ],
+      "inception": [],
+      "coordinates": [
+        {
+          "latitude": -0.21,
+          "longitude": -78.495,
+          "altitude": null,
+          "precision": 0.001,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {},
+      "revision_id": 2520030041,
+      "modified": "2026-07-20T05:18:59Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q18416960",
+      "labels": {
+        "es": "Museo Alberto Mena Caamaño",
+        "en": "Alberto Mena Caamaño Museum"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "museum in Quito, Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Museo Alberto Mena Caamaño (Quito).JPG"
+      ],
+      "inception": [
+        {
+          "time": "+1957-01-01T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "coordinates": [
+        {
+          "latitude": -0.2198662,
+          "longitude": -78.5131179,
+          "altitude": null,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {},
+      "revision_id": 2390190527,
+      "modified": "2025-08-10T14:30:58Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q18416972",
+      "labels": {
+        "es": "Museo Casa de Sucre",
+        "en": "Sucre House"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "museum in Quito, Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "O Sexo 2, O Sexo, Agolada.JPG"
+      ],
+      "inception": [
+        {
+          "time": "+1977-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "coordinates": [
+        {
+          "latitude": -0.221667,
+          "longitude": -78.5131,
+          "altitude": null,
+          "precision": 0.0089832200704542,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {},
+      "revision_id": 2422374189,
+      "modified": "2025-10-27T04:05:33Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q18418370",
+      "labels": {
+        "es": "Centro Cultural Metropolitano",
+        "en": "Centro Cultural Metropolitano"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "Arts center in the Historic Center of Quito, Ecuador."
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q1329623",
+          "label": "centro cultural"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q272586",
+          "label": "Pichincha"
+        },
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Historic Center of Quito - World Heritage Site by UNESCO - Photo 051.JPG"
+      ],
+      "inception": [],
+      "coordinates": [
+        {
+          "latitude": -0.2204456,
+          "longitude": -78.5131545,
+          "altitude": null,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {},
+      "revision_id": 2312709442,
+      "modified": "2025-02-17T06:21:53Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q19896440",
+      "labels": {
+        "es": "Museo de la Ciudad (Quito)",
+        "en": "City Museum"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "History museum in Quito, Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "addresses": [
+        {
+          "text": "García Moreno, Quito 170405",
+          "language": "es"
+        }
+      ],
+      "websites": [],
+      "images": [
+        "Museo de la Ciudad, Quito (exterior) pic b1.JPG"
+      ],
+      "inception": [
+        {
+          "time": "+1998-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "coordinates": [
+        {
+          "latitude": -0.223056,
+          "longitude": -78.515,
+          "altitude": null,
+          "precision": 0.0089832209156373,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {},
+      "revision_id": 2441970116,
+      "modified": "2025-12-13T17:43:03Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q21869596",
+      "labels": {
+        "es": "Museo de sitio Intiñán",
+        "en": "Intiñan Museum"
+      },
+      "descriptions": {
+        "es": "museo ubicado en Quito, Ecuador",
+        "en": "museum in Quito, Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Mitad del Mundo GPS equator.JPG"
+      ],
+      "inception": [],
+      "coordinates": [
+        {
+          "latitude": -0.00071380555555556,
+          "longitude": -78.454411111111,
+          "altitude": null,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {},
+      "revision_id": 2475701866,
+      "modified": "2026-03-27T19:39:10Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q22111683",
+      "labels": {
+        "es": null,
+        "en": "Museo de Zoología QCAZ"
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [
+        "http://bioweb.puce.edu.ec/QCAZ"
+      ],
+      "images": [],
+      "inception": [],
+      "coordinates": [],
+      "claim_states": {},
+      "revision_id": 2245104708,
+      "modified": "2024-09-07T19:20:49Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q23072880",
+      "labels": {
+        "es": null,
+        "en": "Museo Ecuadoriano de Ciencias Naturales"
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q9055813",
+          "label": "Parque La Carolina"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "addresses": [
+        {
+          "text": "Rumipamba 341 y Av. de los Shyris Iñaquito",
+          "language": "es"
+        }
+      ],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "coordinates": [
+        {
+          "latitude": -0.186143,
+          "longitude": -78.4855838,
+          "altitude": null,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {},
+      "revision_id": 2029548461,
+      "modified": "2023-12-14T04:37:18Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q2581892",
+      "labels": {
+        "es": "Observatorio Astronómico de Quito",
+        "en": "Quito Astronomical Observatory"
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q1254933",
+          "label": "observatorio astronómico"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [
+        "https://oaq.epn.edu.ec/"
+      ],
+      "images": [
+        "Quito Observatory.JPG"
+      ],
+      "inception": [
+        {
+          "time": "+1873-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "coordinates": [
+        {
+          "latitude": -0.21494444444444,
+          "longitude": -78.502583333333,
+          "altitude": null,
+          "precision": 2.7777777777778e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {},
+      "revision_id": 2479271575,
+      "modified": "2026-04-07T21:51:45Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q5334343",
+      "labels": {
+        "es": "Museo Nacional de Medicina del Ecuador",
+        "en": "Ecuador National Museum of Medicine"
+      },
+      "descriptions": {
+        "es": "museo nacional ecuatoriano",
+        "en": "Museum in Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q17431399",
+          "label": "museo nacional"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "(Museum of Medicine, Quito) Museo Nacional de la Medicina (Doctor Eduardo Estrella Aguirre) exterior sign.jpg",
+        "The Ecuador National Museum of Medicine was established in 1982 by Dr. Eduardo Estrella Aguirre.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1983-03-05T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "coordinates": [],
+      "claim_states": {},
+      "revision_id": 2422471415,
+      "modified": "2025-10-27T09:54:27Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q56324110",
+      "labels": {
+        "es": "Museo Numismático del Ecuador",
+        "en": "Numismatic Museum of Ecuador"
+      },
+      "descriptions": {
+        "es": "museo de Ecuador",
+        "en": "museum in Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "coordinates": [
+        {
+          "latitude": -0.22101718570891185,
+          "longitude": -78.51395763154713,
+          "altitude": null,
+          "precision": 1e-08,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {},
+      "revision_id": 2551175107,
+      "modified": "2026-09-30T05:57:44Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q6033890",
+      "labels": {
+        "es": "Museo de Arte Precolombino Casa del Alabado",
+        "en": "Casa del Alabado Pre-Columbian Art Museum"
+      },
+      "descriptions": {
+        "es": "museo de arte precolombino en Ecuador",
+        "en": "museum"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q207694",
+          "label": "museo de arte"
+        },
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2900",
+          "label": "Quito"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [
+        "http://alabado.org"
+      ],
+      "images": [
+        "Quito Museo Casa del Alabado seen from Calle Cuenca.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+2010-04-11T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        },
+        {
+          "time": "+2010-01-01T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "coordinates": [
+        {
+          "latitude": -0.221258,
+          "longitude": -78.515822,
+          "altitude": null,
+          "precision": 0.001,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {},
+      "revision_id": 2377493453,
+      "modified": "2025-07-10T16:57:25Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    },
+    {
+      "qid": "Q6034022",
+      "labels": {
+        "es": "Museo de Historia Natural Gustavo Orcés V.",
+        "en": "Gustavo Orcés V. Natural History Museum"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "natural history museum in Quito, Ecuador"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [],
+      "operators": [],
+      "subjects": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Gustavo Orcés Natural History Museum in Quito, Ecuador. 001.JPG",
+        "The Gustavo Orcés Natural History Museum is on the campus of The National Polytechnic School in Quito, Ecuador..JPG",
+        "Inside the (Gustavo Orcés Natural History Museum) on the campus of The National Polytechnic School, Quito.JPG"
+      ],
+      "inception": [
+        {
+          "time": "+2005-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "coordinates": [
+        {
+          "latitude": -0.210394,
+          "longitude": -78.492844,
+          "altitude": null,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {},
+      "revision_id": 2492211494,
+      "modified": "2026-05-15T20:26:24Z",
+      "review_status": "unreviewed",
+      "country_membership": "search-unconfirmed",
+      "selection_country_qid": "Q736"
+    }
+  ],
+  "entity_validation": {
+    "requested": 92,
+    "retrieved": 92,
+    "errors": [],
+    "captures": [
+      {
+        "file": "22ce827c71a1466f50e7970b5b7beb88e5c4a39cf00adb99dc482c2b0ce023c8.json",
+        "at": "2026-11-29T04:33:47.839954+00:00"
+      },
+      {
+        "file": "6689e933c2d2fc66da1ced5e05f8bd0fd012a27aaf714fa081de964b41d95c20.json",
+        "at": "2026-11-29T04:33:50.060955+00:00"
+      },
+      {
+        "file": "74a734eb6e69dbddd77f0d391cb316d1777475bc3a93e97fd1eb3f4835c50c3b.json",
+        "at": "2026-11-29T04:33:52.178301+00:00"
+      }
+    ]
+  },
+  "wdqs_links": {
+    "generated_at": "2026-11-29T03:46Z (28-11-2026, 22:46 hora de Lima)",
+    "queries": {
+      "dmq-01-mapa-museos-por-capa.rq": {
+        "wdqs": "https://query.wikidata.org/#%23defaultView%3AMap%0A%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20Jokabel%20Rojas%20%C2%B7%20consulta%20verificada%20el%2028-11-2026%0A%23%20Todos%20los%20museos%20y%20planetarios%20de%20Wikidata%20en%20el%20Distrito%20Metropolitano%20de%20Quito%2C%0A%23%20coloreados%20por%20capa%3A%20%C2%ABAlcance%20oficial%C2%BB%20%28museo%20de%20ciencias%20Q588140%20o%20planetario%0A%23%20Q148319%20y%20subclases%29%20o%20%C2%ABMuseo%20gen%C3%A9rico%20%2F%20otra%20clase%C2%BB.%0A%23%20Detecci%C3%B3n%20territorial%20robusta%3A%20P131%20hacia%20Quito%20%28Q2900%29%20o%20DMQ%20%28Q2466472%29%2C%20o%20bien%0A%23%20coordenadas%20dentro%20del%20rect%C3%A1ngulo%20envolvente%20del%20l%C3%ADmite%20DMQ%20%28PUGS%202024%29%3B%20los%20puntos%20se%20comprueban%20despu%C3%A9s%20contra%20el%20pol%C3%ADgono.%20Evita%20P131%2B%20desde%20el%20territorio%2C%20que%0A%23%20agota%20el%20tiempo%20de%20WDQS%20%28504%29.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3Fcoord%20%3Flayer%20%28GROUP_CONCAT%28DISTINCT%20%3FtipoLabel%3B%20separator%3D%22%3B%20%22%29%20AS%20%3Ftipos%29%20WHERE%20%7B%0A%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%3Fitem%20wdt%3AP31%20%3Ftipo%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20%3Fitem%20wdt%3AP625%20%3Fcoord%20.%0A%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20BIND%28geof%3Alatitude%28%3Fcoord%29%20AS%20%3Flat%29%20BIND%28geof%3Alongitude%28%3Fcoord%29%20AS%20%3Flon%29%0A%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20OPTIONAL%20%7B%20VALUES%20%3FraizSci%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3FraizSci%20.%20BIND%281%20AS%20%3Fsci%29%20%7D%0A%20%20BIND%28IF%28BOUND%28%3Fsci%29%2C%20%22Alcance%20oficial%20%28ciencia%20o%20planetario%29%22%2C%20%22Museo%20gen%C3%A9rico%20%2F%20otra%20clase%22%29%20AS%20%3Flayer%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%3Fitem%20rdfs%3Alabel%20%3FitemLabel%20.%20%3Ftipo%20rdfs%3Alabel%20%3FtipoLabel%20.%20%7D%0A%7D%0AGROUP%20BY%20%3Fitem%20%3FitemLabel%20%3Fcoord%20%3Flayer%0A",
+        "embed": "https://query.wikidata.org/embed.html#%23defaultView%3AMap%0A%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20Jokabel%20Rojas%20%C2%B7%20consulta%20verificada%20el%2028-11-2026%0A%23%20Todos%20los%20museos%20y%20planetarios%20de%20Wikidata%20en%20el%20Distrito%20Metropolitano%20de%20Quito%2C%0A%23%20coloreados%20por%20capa%3A%20%C2%ABAlcance%20oficial%C2%BB%20%28museo%20de%20ciencias%20Q588140%20o%20planetario%0A%23%20Q148319%20y%20subclases%29%20o%20%C2%ABMuseo%20gen%C3%A9rico%20%2F%20otra%20clase%C2%BB.%0A%23%20Detecci%C3%B3n%20territorial%20robusta%3A%20P131%20hacia%20Quito%20%28Q2900%29%20o%20DMQ%20%28Q2466472%29%2C%20o%20bien%0A%23%20coordenadas%20dentro%20del%20rect%C3%A1ngulo%20envolvente%20del%20l%C3%ADmite%20DMQ%20%28PUGS%202024%29%3B%20los%20puntos%20se%20comprueban%20despu%C3%A9s%20contra%20el%20pol%C3%ADgono.%20Evita%20P131%2B%20desde%20el%20territorio%2C%20que%0A%23%20agota%20el%20tiempo%20de%20WDQS%20%28504%29.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3Fcoord%20%3Flayer%20%28GROUP_CONCAT%28DISTINCT%20%3FtipoLabel%3B%20separator%3D%22%3B%20%22%29%20AS%20%3Ftipos%29%20WHERE%20%7B%0A%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%3Fitem%20wdt%3AP31%20%3Ftipo%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20%3Fitem%20wdt%3AP625%20%3Fcoord%20.%0A%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20BIND%28geof%3Alatitude%28%3Fcoord%29%20AS%20%3Flat%29%20BIND%28geof%3Alongitude%28%3Fcoord%29%20AS%20%3Flon%29%0A%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20OPTIONAL%20%7B%20VALUES%20%3FraizSci%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3FraizSci%20.%20BIND%281%20AS%20%3Fsci%29%20%7D%0A%20%20BIND%28IF%28BOUND%28%3Fsci%29%2C%20%22Alcance%20oficial%20%28ciencia%20o%20planetario%29%22%2C%20%22Museo%20gen%C3%A9rico%20%2F%20otra%20clase%22%29%20AS%20%3Flayer%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%3Fitem%20rdfs%3Alabel%20%3FitemLabel%20.%20%3Ftipo%20rdfs%3Alabel%20%3FtipoLabel%20.%20%7D%0A%7D%0AGROUP%20BY%20%3Fitem%20%3FitemLabel%20%3Fcoord%20%3Flayer%0A"
+      },
+      "dmq-02-tabla-con-y-sin-coordenadas.rq": {
+        "wdqs": "https://query.wikidata.org/#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20tabla%20compartible%20%C2%B7%20verificada%20el%2028-11-2026%0A%23%20Misma%20detecci%C3%B3n%20que%20el%20mapa%2C%20pero%20las%20coordenadas%20son%20OPCIONALES%3A%20la%20tabla%0A%23%20conserva%20las%20instituciones%20sin%20ubicaci%C3%B3n.%20%C2%ABalcanceOficial%C2%BB%20%3D%201%20si%20pertenece%20a%20la%0A%23%20jerarqu%C3%ADa%20de%20museo%20de%20ciencias%20%28Q588140%29%20o%20planetario%20%28Q148319%29.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3FitemDescription%20%28MAX%28%3FesCiencia%29%20AS%20%3FalcanceOficial%29%20%28SAMPLE%28%3Fcoord%29%20AS%20%3Fcoordenadas%29%0A%20%20%20%20%20%20%20%28GROUP_CONCAT%28DISTINCT%20%3FtipoLabel%3B%20separator%3D%22%3B%20%22%29%20AS%20%3Ftipos%29%20WHERE%20%7B%0A%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%3Fitem%20wdt%3AP31%20%3Ftipo%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fcoord%20.%20%7D%0A%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20BIND%28IF%28BOUND%28%3Fcoord%29%2C%20geof%3Alatitude%28%3Fcoord%29%2C%2099%29%20AS%20%3Flat%29%20BIND%28IF%28BOUND%28%3Fcoord%29%2C%20geof%3Alongitude%28%3Fcoord%29%2C%2099%29%20AS%20%3Flon%29%0A%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20OPTIONAL%20%7B%20VALUES%20%3FraizSci%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3FraizSci%20.%20BIND%281%20AS%20%3Fsci%29%20%7D%0A%20%20BIND%28COALESCE%28%3Fsci%2C%200%29%20AS%20%3FesCiencia%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%0A%20%20%20%20%3Fitem%20rdfs%3Alabel%20%3FitemLabel%20%3B%20schema%3Adescription%20%3FitemDescription%20.%20%3Ftipo%20rdfs%3Alabel%20%3FtipoLabel%20.%20%7D%0A%7D%0AGROUP%20BY%20%3Fitem%20%3FitemLabel%20%3FitemDescription%0AORDER%20BY%20DESC%28%3FalcanceOficial%29%20%3FitemLabel%0A",
+        "embed": "https://query.wikidata.org/embed.html#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20tabla%20compartible%20%C2%B7%20verificada%20el%2028-11-2026%0A%23%20Misma%20detecci%C3%B3n%20que%20el%20mapa%2C%20pero%20las%20coordenadas%20son%20OPCIONALES%3A%20la%20tabla%0A%23%20conserva%20las%20instituciones%20sin%20ubicaci%C3%B3n.%20%C2%ABalcanceOficial%C2%BB%20%3D%201%20si%20pertenece%20a%20la%0A%23%20jerarqu%C3%ADa%20de%20museo%20de%20ciencias%20%28Q588140%29%20o%20planetario%20%28Q148319%29.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3FitemDescription%20%28MAX%28%3FesCiencia%29%20AS%20%3FalcanceOficial%29%20%28SAMPLE%28%3Fcoord%29%20AS%20%3Fcoordenadas%29%0A%20%20%20%20%20%20%20%28GROUP_CONCAT%28DISTINCT%20%3FtipoLabel%3B%20separator%3D%22%3B%20%22%29%20AS%20%3Ftipos%29%20WHERE%20%7B%0A%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%3Fitem%20wdt%3AP31%20%3Ftipo%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fcoord%20.%20%7D%0A%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20BIND%28IF%28BOUND%28%3Fcoord%29%2C%20geof%3Alatitude%28%3Fcoord%29%2C%2099%29%20AS%20%3Flat%29%20BIND%28IF%28BOUND%28%3Fcoord%29%2C%20geof%3Alongitude%28%3Fcoord%29%2C%2099%29%20AS%20%3Flon%29%0A%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20OPTIONAL%20%7B%20VALUES%20%3FraizSci%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Ftipo%20wdt%3AP279%2A%20%3FraizSci%20.%20BIND%281%20AS%20%3Fsci%29%20%7D%0A%20%20BIND%28COALESCE%28%3Fsci%2C%200%29%20AS%20%3FesCiencia%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%0A%20%20%20%20%3Fitem%20rdfs%3Alabel%20%3FitemLabel%20%3B%20schema%3Adescription%20%3FitemDescription%20.%20%3Ftipo%20rdfs%3Alabel%20%3FtipoLabel%20.%20%7D%0A%7D%0AGROUP%20BY%20%3Fitem%20%3FitemLabel%20%3FitemDescription%0AORDER%20BY%20DESC%28%3FalcanceOficial%29%20%3FitemLabel%0A"
+      },
+      "dmq-03-completitud-estermann.rq": {
+        "wdqs": "https://query.wikidata.org/#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20completitud%20de%20fichas%20%28marco%20de%20Beat%20Estermann%29%0A%23%207%20campos%3A%20pa%C3%ADs%2C%20etiqueta%2Bdescripci%C3%B3n%20es%2C%20etiqueta%2Bdescripci%C3%B3n%20en%2C%20entidad%20territorial%2C%0A%23%20direcci%C3%B3n%2C%20coordenadas%20y%20tipo%20espec%C3%ADfico%20%28distinto%20de%20%C2%ABmuseo%C2%BB%20Q33506%29.%0A%23%20Incluye%20las%20fichas%20conciliadas%20sin%20territorio%20ni%20coordenadas%20%28VALUES%29%2C%20que%20ninguna%0A%23%20consulta%20territorial%20puede%20encontrar.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3Fpais%20%3FesCompleto%20%3FenCompleto%20%3Fterritorio%20%3Fdireccion%20%3Fcoordenadas%20%3FtipoEspecifico%0A%20%20%20%20%20%20%20%28%28%3Fpais%20%2B%20%3FesCompleto%20%2B%20%3FenCompleto%20%2B%20%3Fterritorio%20%2B%20%3Fdireccion%20%2B%20%3Fcoordenadas%20%2B%20%3FtipoEspecifico%29%20AS%20%3Fcampos7%29%20WHERE%20%7B%0A%20%20%7B%20SELECT%20DISTINCT%20%3Fitem%20WHERE%20%7B%0A%20%20%20%20%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%20%20%20%20%3Fitem%20wdt%3AP31%20%3Ft%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ft%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20%20%20%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fc%20.%20%7D%0A%20%20%20%20%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20%20%20%20%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alatitude%28%3Fc%29%2C%2099%29%20AS%20%3Flat%29%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alongitude%28%3Fc%29%2C%2099%29%20AS%20%3Flon%29%0A%20%20%20%20%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20%20%20%7D%20%7D%0A%20%20UNION%20%7B%20VALUES%20%3Fitem%20%7B%20wd%3AQ22111683%20wd%3AQ5334343%20wd%3AQ111164741%20%7D%20%7D%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP17%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fpais%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20rdfs%3Alabel%20%3Fa%20FILTER%28LANG%28%3Fa%29%3D%22es%22%29%20%7D%20%26%26%20EXISTS%20%7B%20%3Fitem%20schema%3Adescription%20%3Fb%20FILTER%28LANG%28%3Fb%29%3D%22es%22%29%20%7D%2C%201%2C%200%29%20AS%20%3FesCompleto%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20rdfs%3Alabel%20%3Fc%20FILTER%28LANG%28%3Fc%29%3D%22en%22%29%20%7D%20%26%26%20EXISTS%20%7B%20%3Fitem%20schema%3Adescription%20%3Fd%20FILTER%28LANG%28%3Fd%29%3D%22en%22%29%20%7D%2C%201%2C%200%29%20AS%20%3FenCompleto%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP131%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fterritorio%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP6375%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fdireccion%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP625%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fcoordenadas%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP31%20%3Fe%20FILTER%28%3Fe%20%21%3D%20wd%3AQ33506%29%20%7D%2C%201%2C%200%29%20AS%20%3FtipoEspecifico%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%7D%0A%7D%0AORDER%20BY%20%3Fcampos7%0A",
+        "embed": "https://query.wikidata.org/embed.html#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20completitud%20de%20fichas%20%28marco%20de%20Beat%20Estermann%29%0A%23%207%20campos%3A%20pa%C3%ADs%2C%20etiqueta%2Bdescripci%C3%B3n%20es%2C%20etiqueta%2Bdescripci%C3%B3n%20en%2C%20entidad%20territorial%2C%0A%23%20direcci%C3%B3n%2C%20coordenadas%20y%20tipo%20espec%C3%ADfico%20%28distinto%20de%20%C2%ABmuseo%C2%BB%20Q33506%29.%0A%23%20Incluye%20las%20fichas%20conciliadas%20sin%20territorio%20ni%20coordenadas%20%28VALUES%29%2C%20que%20ninguna%0A%23%20consulta%20territorial%20puede%20encontrar.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3Fpais%20%3FesCompleto%20%3FenCompleto%20%3Fterritorio%20%3Fdireccion%20%3Fcoordenadas%20%3FtipoEspecifico%0A%20%20%20%20%20%20%20%28%28%3Fpais%20%2B%20%3FesCompleto%20%2B%20%3FenCompleto%20%2B%20%3Fterritorio%20%2B%20%3Fdireccion%20%2B%20%3Fcoordenadas%20%2B%20%3FtipoEspecifico%29%20AS%20%3Fcampos7%29%20WHERE%20%7B%0A%20%20%7B%20SELECT%20DISTINCT%20%3Fitem%20WHERE%20%7B%0A%20%20%20%20%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%20%20%20%20%3Fitem%20wdt%3AP31%20%3Ft%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ft%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20%20%20%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fc%20.%20%7D%0A%20%20%20%20%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20%20%20%20%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alatitude%28%3Fc%29%2C%2099%29%20AS%20%3Flat%29%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alongitude%28%3Fc%29%2C%2099%29%20AS%20%3Flon%29%0A%20%20%20%20%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20%20%20%7D%20%7D%0A%20%20UNION%20%7B%20VALUES%20%3Fitem%20%7B%20wd%3AQ22111683%20wd%3AQ5334343%20wd%3AQ111164741%20%7D%20%7D%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP17%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fpais%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20rdfs%3Alabel%20%3Fa%20FILTER%28LANG%28%3Fa%29%3D%22es%22%29%20%7D%20%26%26%20EXISTS%20%7B%20%3Fitem%20schema%3Adescription%20%3Fb%20FILTER%28LANG%28%3Fb%29%3D%22es%22%29%20%7D%2C%201%2C%200%29%20AS%20%3FesCompleto%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20rdfs%3Alabel%20%3Fc%20FILTER%28LANG%28%3Fc%29%3D%22en%22%29%20%7D%20%26%26%20EXISTS%20%7B%20%3Fitem%20schema%3Adescription%20%3Fd%20FILTER%28LANG%28%3Fd%29%3D%22en%22%29%20%7D%2C%201%2C%200%29%20AS%20%3FenCompleto%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP131%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fterritorio%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP6375%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fdireccion%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP625%20%5B%5D%20%7D%2C%201%2C%200%29%20AS%20%3Fcoordenadas%29%0A%20%20BIND%28IF%28EXISTS%20%7B%20%3Fitem%20wdt%3AP31%20%3Fe%20FILTER%28%3Fe%20%21%3D%20wd%3AQ33506%29%20%7D%2C%201%2C%200%29%20AS%20%3FtipoEspecifico%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%7D%0A%7D%0AORDER%20BY%20%3Fcampos7%0A"
+      },
+      "dmq-04-cientificos-fuera-de-la-consulta.rq": {
+        "wdqs": "https://query.wikidata.org/#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20instituciones%20cient%C3%ADficas%20que%20la%20consulta%20oficial%20no%20ve%0A%23%20Fichas%20conciliadas%20con%20el%20directorio%202019%20%2F%20Word%20biling%C3%BCe%20del%20equipo%3A%20museos%0A%23%20cient%C3%ADficos%20con%20P31%20gen%C3%A9rico%2C%20sin%20territorio%2C%20o%20con%20una%20clase%20que%20no%20es%20museo.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3FtipoLabel%20%3FterritorioLabel%20%3Fcoord%20%3FenAlcanceOficial%20WHERE%20%7B%0A%20%20VALUES%20%3Fitem%20%7B%20wd%3AQ6034022%20wd%3AQ23072880%20wd%3AQ22111683%20wd%3AQ5334343%20wd%3AQ2581892%20wd%3AQ56569631%20wd%3AQ60812562%20wd%3AQ5926850%20wd%3AQ131313857%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP31%20%3Ftipo%20.%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP131%20%3Fterritorio%20.%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fcoord%20.%20%7D%0A%20%20BIND%28IF%28EXISTS%20%7B%20VALUES%20%3Fr%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Fitem%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Fr%20%7D%2C%20%22s%C3%AD%22%2C%20%22no%22%29%20AS%20%3FenAlcanceOficial%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%7D%0A%7D%0A",
+        "embed": "https://query.wikidata.org/embed.html#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20instituciones%20cient%C3%ADficas%20que%20la%20consulta%20oficial%20no%20ve%0A%23%20Fichas%20conciliadas%20con%20el%20directorio%202019%20%2F%20Word%20biling%C3%BCe%20del%20equipo%3A%20museos%0A%23%20cient%C3%ADficos%20con%20P31%20gen%C3%A9rico%2C%20sin%20territorio%2C%20o%20con%20una%20clase%20que%20no%20es%20museo.%0ASELECT%20%3Fitem%20%3FitemLabel%20%3FtipoLabel%20%3FterritorioLabel%20%3Fcoord%20%3FenAlcanceOficial%20WHERE%20%7B%0A%20%20VALUES%20%3Fitem%20%7B%20wd%3AQ6034022%20wd%3AQ23072880%20wd%3AQ22111683%20wd%3AQ5334343%20wd%3AQ2581892%20wd%3AQ56569631%20wd%3AQ60812562%20wd%3AQ5926850%20wd%3AQ131313857%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP31%20%3Ftipo%20.%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP131%20%3Fterritorio%20.%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fcoord%20.%20%7D%0A%20%20BIND%28IF%28EXISTS%20%7B%20VALUES%20%3Fr%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Fitem%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Fr%20%7D%2C%20%22s%C3%AD%22%2C%20%22no%22%29%20AS%20%3FenAlcanceOficial%29%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%7D%0A%7D%0A"
+      },
+      "dmq-05-conteos-oficiales.rq": {
+        "wdqs": "https://query.wikidata.org/#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20conteos%0A%23%20Instituciones%20%C3%BAnicas%20por%20capa.%20Resultado%20del%2028-11-2026%3A%200%20en%20alcance%20oficial%2C%0A%23%2019%20museos%20gen%C3%A9ricos%20u%20otras%20clases%20detectados%20por%20territorio%20o%20coordenadas.%0ASELECT%20%3Fcapa%20%28COUNT%28DISTINCT%20%3Fitem%29%20AS%20%3Finstituciones%29%20%28SUM%28%3FconCoord%29%20AS%20%3FconCoordenadas%29%20WHERE%20%7B%0A%20%20%7B%20SELECT%20%3Fitem%20%28MAX%28%3Fs%29%20AS%20%3Fsci%29%20%28MAX%28%3Fk%29%20AS%20%3FconCoord%29%20WHERE%20%7B%0A%20%20%20%20%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%20%20%20%20%3Fitem%20wdt%3AP31%20%3Ft%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ft%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20%20%20%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fc%20.%20%7D%0A%20%20%20%20%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20%20%20%20%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alatitude%28%3Fc%29%2C%2099%29%20AS%20%3Flat%29%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alongitude%28%3Fc%29%2C%2099%29%20AS%20%3Flon%29%0A%20%20%20%20%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20%20%20%20%20OPTIONAL%20%7B%20VALUES%20%3FraizSci%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Ft%20wdt%3AP279%2A%20%3FraizSci%20.%20BIND%281%20AS%20%3Fsci0%29%20%7D%0A%20%20%20%20%20%20BIND%28COALESCE%28%3Fsci0%2C%200%29%20AS%20%3Fs%29%20BIND%28IF%28BOUND%28%3Fc%29%2C%201%2C%200%29%20AS%20%3Fk%29%0A%20%20%20%20%7D%20GROUP%20BY%20%3Fitem%20%7D%0A%20%20BIND%28IF%28%3Fsci%20%3D%201%2C%20%22Alcance%20oficial%20%28ciencia%20o%20planetario%29%22%2C%20%22Museo%20gen%C3%A9rico%20%2F%20otra%20clase%22%29%20AS%20%3Fcapa%29%0A%7D%0AGROUP%20BY%20%3Fcapa%0A",
+        "embed": "https://query.wikidata.org/embed.html#%23%20Mapa%20Vivo%20%C2%B7%20Zona%209%20%28DMQ%29%20%C2%B7%20conteos%0A%23%20Instituciones%20%C3%BAnicas%20por%20capa.%20Resultado%20del%2028-11-2026%3A%200%20en%20alcance%20oficial%2C%0A%23%2019%20museos%20gen%C3%A9ricos%20u%20otras%20clases%20detectados%20por%20territorio%20o%20coordenadas.%0ASELECT%20%3Fcapa%20%28COUNT%28DISTINCT%20%3Fitem%29%20AS%20%3Finstituciones%29%20%28SUM%28%3FconCoord%29%20AS%20%3FconCoordenadas%29%20WHERE%20%7B%0A%20%20%7B%20SELECT%20%3Fitem%20%28MAX%28%3Fs%29%20AS%20%3Fsci%29%20%28MAX%28%3Fk%29%20AS%20%3FconCoord%29%20WHERE%20%7B%0A%20%20%20%20%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ736%20.%20%7D%20UNION%20%7B%20VALUES%20%3Farea%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%20%3Farea%20.%20%7D%0A%20%20%20%20%20%20%3Fitem%20wdt%3AP31%20%3Ft%20.%20VALUES%20%3Fraiz%20%7B%20wd%3AQ33506%20wd%3AQ148319%20wd%3AQ588140%20%7D%20%3Ft%20wdt%3AP279%2A%20%3Fraiz%20.%0A%20%20%20%20%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fc%20.%20%7D%0A%20%20%20%20%20%20OPTIONAL%20%7B%20VALUES%20%3Farea2%20%7B%20wd%3AQ2900%20wd%3AQ2466472%20%7D%20%3Fitem%20wdt%3AP131%2Fwdt%3AP131%2A%20%3Farea2%20.%20BIND%281%20AS%20%3FenTerritorio%29%20%7D%0A%20%20%20%20%20%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alatitude%28%3Fc%29%2C%2099%29%20AS%20%3Flat%29%20BIND%28IF%28BOUND%28%3Fc%29%2C%20geof%3Alongitude%28%3Fc%29%2C%2099%29%20AS%20%3Flon%29%0A%20%20%20%20%20%20FILTER%28BOUND%28%3FenTerritorio%29%20%7C%7C%20%28%3Flat%20%3E%20-0.60%20%26%26%20%3Flat%20%3C%200.28%20%26%26%20%3Flon%20%3E%20-78.95%20%26%26%20%3Flon%20%3C%20-78.16%29%29%0A%20%20%20%20%20%20OPTIONAL%20%7B%20VALUES%20%3FraizSci%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%20%3Ft%20wdt%3AP279%2A%20%3FraizSci%20.%20BIND%281%20AS%20%3Fsci0%29%20%7D%0A%20%20%20%20%20%20BIND%28COALESCE%28%3Fsci0%2C%200%29%20AS%20%3Fs%29%20BIND%28IF%28BOUND%28%3Fc%29%2C%201%2C%200%29%20AS%20%3Fk%29%0A%20%20%20%20%7D%20GROUP%20BY%20%3Fitem%20%7D%0A%20%20BIND%28IF%28%3Fsci%20%3D%201%2C%20%22Alcance%20oficial%20%28ciencia%20o%20planetario%29%22%2C%20%22Museo%20gen%C3%A9rico%20%2F%20otra%20clase%22%29%20AS%20%3Fcapa%29%0A%7D%0AGROUP%20BY%20%3Fcapa%0A"
+      }
+    }
+  },
+  "source_commit": "f44ecc2",
+  "license": "Wikidata structured fields CC0; new editorial texts CC BY 4.0; factual research metadata separately attributed",
+  "closing_research": {
+    "version": "closing-1.0",
+    "document": {
+      "file": "Mapa_Vivo_Propuestas_Wikidata.docx",
+      "sha256": "206180f11924a9cd31a3068d2e6fa52f8bfe98ed51f2acc15307569f796c7703",
+      "license": "internal-reference-not-redistributed"
+    },
+    "checked_at": "2026-11-29T14:48:26.560560+00:00",
+    "institutions": 6,
+    "actions": 8,
+    "documentary_supported": 7,
+    "team_verified": 0,
+    "manual_edits": 0,
+    "proposals": [
+      {
+        "id": "CLOSING-EC130-P31",
+        "qid": "Q6034022",
+        "external_id": "zona9:EC130",
+        "institution_name": "Museo de Historia Natural Gustavo Orcés V.",
+        "property": "P31",
+        "current_value": [
+          "Q33506"
+        ],
+        "proposed_value": "Q1970365",
+        "source_urls": [
+          "https://www.epn.edu.ec/museo/",
+          "https://museosquito.gob.ec/espacios/museo-de-historia-natural-gustavo-orces-v/"
+        ],
+        "source_date": "2026-11-29T14:48:26.560560+00:00",
+        "evidence": "La EPN documenta un museo dedicado a biodiversidad, evolución y conservación y lo sitúa expresamente en Quito.",
+        "justification": "Añadir la declaración específica sin borrar tipos o territorios compatibles. El documento y la comprobación técnica no sustituyen la revisión humana.",
+        "expected_impact": "La clase Q1970365 enlaza por P279 con Q588140; P131 facilitaría la recuperación territorial.",
+        "status": "pending-review",
+        "reviewer": "",
+        "reviewed_at": null,
+        "review_history": [],
+        "identity_confirmed": false,
+        "independent_source_confirmed": false,
+        "source_content_checked": false,
+        "missing_evidence": [
+          "Revisión humana documentada de identidad, fuente y valor antes de editar."
+        ],
+        "scope": "scientific-priority",
+        "documentary_support": "source-content-checked; team-review-pending",
+        "already_present": false,
+        "api_revision": 2492211494,
+        "contributions": [
+          {
+            "contributor": "Documento de trabajo del equipo Eternal Horizon",
+            "original_id": "01-P31",
+            "commit": "local-closing-document",
+            "original": {
+              "file": "Mapa_Vivo_Propuestas_Wikidata.docx",
+              "sha256": "206180f11924a9cd31a3068d2e6fa52f8bfe98ed51f2acc15307569f796c7703",
+              "table": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "CLOSING-EC130-P131",
+        "qid": "Q6034022",
+        "external_id": "zona9:EC130",
+        "institution_name": "Museo de Historia Natural Gustavo Orcés V.",
+        "property": "P131",
+        "current_value": [],
+        "proposed_value": "Q2900",
+        "source_urls": [
+          "https://www.epn.edu.ec/museo/",
+          "https://museosquito.gob.ec/espacios/museo-de-historia-natural-gustavo-orces-v/"
+        ],
+        "source_date": "2026-11-29T14:48:26.560560+00:00",
+        "evidence": "La EPN documenta un museo dedicado a biodiversidad, evolución y conservación y lo sitúa expresamente en Quito.",
+        "justification": "Añadir la declaración específica sin borrar tipos o territorios compatibles. El documento y la comprobación técnica no sustituyen la revisión humana.",
+        "expected_impact": "La clase Q1970365 enlaza por P279 con Q588140; P131 facilitaría la recuperación territorial.",
+        "status": "pending-review",
+        "reviewer": "",
+        "reviewed_at": null,
+        "review_history": [],
+        "identity_confirmed": false,
+        "independent_source_confirmed": false,
+        "source_content_checked": false,
+        "missing_evidence": [
+          "Revisión humana documentada de identidad, fuente y valor antes de editar."
+        ],
+        "scope": "scientific-priority",
+        "documentary_support": "source-content-checked; team-review-pending",
+        "already_present": false,
+        "api_revision": 2492211494,
+        "contributions": [
+          {
+            "contributor": "Documento de trabajo del equipo Eternal Horizon",
+            "original_id": "01-P131",
+            "commit": "local-closing-document",
+            "original": {
+              "file": "Mapa_Vivo_Propuestas_Wikidata.docx",
+              "sha256": "206180f11924a9cd31a3068d2e6fa52f8bfe98ed51f2acc15307569f796c7703",
+              "table": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "CLOSING-EC159-P31",
+        "qid": "Q5334343",
+        "external_id": "zona9:EC159",
+        "institution_name": "Museo Nacional de la Historia de la Medicina Eduardo Estrella",
+        "property": "P31",
+        "current_value": [
+          "Q17431399"
+        ],
+        "proposed_value": "Q3329663",
+        "source_urls": [
+          "https://www.salud.gob.ec/la-historia-y-evolucion-de-la-medicina-nacional-en-un-solo-museo/",
+          "https://museosquito.gob.ec/espacios/museo-nacional-de-la-historia-de-la-medicina-eduardo-estrella/"
+        ],
+        "source_date": "2026-11-29T14:48:26.560560+00:00",
+        "evidence": "El Ministerio de Salud identifica el museo, su dependencia institucional y sus muestras sobre historia de la medicina. La ficha municipal permite contrastar su ubicación en Quito.",
+        "justification": "Añadir la declaración específica sin borrar tipos o territorios compatibles. El documento y la comprobación técnica no sustituyen la revisión humana.",
+        "expected_impact": "Q3329663 tiene P279 Q588140 en la captura API; conservar la declaración de museo nacional.",
+        "status": "pending-review",
+        "reviewer": "",
+        "reviewed_at": null,
+        "review_history": [],
+        "identity_confirmed": false,
+        "independent_source_confirmed": false,
+        "source_content_checked": false,
+        "missing_evidence": [
+          "Revisión humana documentada de identidad, fuente y valor antes de editar."
+        ],
+        "scope": "scientific-priority",
+        "documentary_support": "source-content-checked; team-review-pending",
+        "already_present": false,
+        "api_revision": 2422471415,
+        "contributions": [
+          {
+            "contributor": "Documento de trabajo del equipo Eternal Horizon",
+            "original_id": "02-P31",
+            "commit": "local-closing-document",
+            "original": {
+              "file": "Mapa_Vivo_Propuestas_Wikidata.docx",
+              "sha256": "206180f11924a9cd31a3068d2e6fa52f8bfe98ed51f2acc15307569f796c7703",
+              "table": 2
+            }
+          }
+        ]
+      },
+      {
+        "id": "CLOSING-EC159-P131",
+        "qid": "Q5334343",
+        "external_id": "zona9:EC159",
+        "institution_name": "Museo Nacional de la Historia de la Medicina Eduardo Estrella",
+        "property": "P131",
+        "current_value": [],
+        "proposed_value": "Q2900",
+        "source_urls": [
+          "https://www.salud.gob.ec/la-historia-y-evolucion-de-la-medicina-nacional-en-un-solo-museo/",
+          "https://museosquito.gob.ec/espacios/museo-nacional-de-la-historia-de-la-medicina-eduardo-estrella/"
+        ],
+        "source_date": "2026-11-29T14:48:26.560560+00:00",
+        "evidence": "El Ministerio de Salud identifica el museo, su dependencia institucional y sus muestras sobre historia de la medicina. La ficha municipal permite contrastar su ubicación en Quito.",
+        "justification": "Añadir la declaración específica sin borrar tipos o territorios compatibles. El documento y la comprobación técnica no sustituyen la revisión humana.",
+        "expected_impact": "Q3329663 tiene P279 Q588140 en la captura API; conservar la declaración de museo nacional.",
+        "status": "pending-review",
+        "reviewer": "",
+        "reviewed_at": null,
+        "review_history": [],
+        "identity_confirmed": false,
+        "independent_source_confirmed": false,
+        "source_content_checked": false,
+        "missing_evidence": [
+          "Revisión humana documentada de identidad, fuente y valor antes de editar."
+        ],
+        "scope": "scientific-priority",
+        "documentary_support": "source-content-checked; team-review-pending",
+        "already_present": false,
+        "api_revision": 2422471415,
+        "contributions": [
+          {
+            "contributor": "Documento de trabajo del equipo Eternal Horizon",
+            "original_id": "02-P131",
+            "commit": "local-closing-document",
+            "original": {
+              "file": "Mapa_Vivo_Propuestas_Wikidata.docx",
+              "sha256": "206180f11924a9cd31a3068d2e6fa52f8bfe98ed51f2acc15307569f796c7703",
+              "table": 2
+            }
+          }
+        ]
+      },
+      {
+        "id": "CLOSING-EC127-P31",
+        "qid": "Q6033890",
+        "external_id": "zona9:EC127",
+        "institution_name": "Museo de Arte Precolombino Casa del Alabado",
+        "property": "P31",
+        "current_value": [
+          "Q207694",
+          "Q33506"
+        ],
+        "proposed_value": "Q3329412",
+        "source_urls": [
+          "https://alabado.org/coleccion/"
+        ],
+        "source_date": "2026-11-29T14:48:26.560560+00:00",
+        "evidence": "La página de la colección describe objetos arqueológicos de culturas del Ecuador antiguo. No se propone una cantidad de piezas.",
+        "justification": "Añadir la declaración específica sin borrar tipos o territorios compatibles. El documento y la comprobación técnica no sustituyen la revisión humana.",
+        "expected_impact": "Añadir una clasificación arqueológica compatible con museo de arte; sin atribuir alcance científico oficial.",
+        "status": "pending-review",
+        "reviewer": "",
+        "reviewed_at": null,
+        "review_history": [],
+        "identity_confirmed": false,
+        "independent_source_confirmed": false,
+        "source_content_checked": false,
+        "missing_evidence": [
+          "Revisión humana documentada de identidad, fuente y valor antes de editar."
+        ],
+        "scope": "complementary",
+        "documentary_support": "source-content-checked; team-review-pending",
+        "already_present": false,
+        "api_revision": 2377493453,
+        "contributions": [
+          {
+            "contributor": "Documento de trabajo del equipo Eternal Horizon",
+            "original_id": "03-P31",
+            "commit": "local-closing-document",
+            "original": {
+              "file": "Mapa_Vivo_Propuestas_Wikidata.docx",
+              "sha256": "206180f11924a9cd31a3068d2e6fa52f8bfe98ed51f2acc15307569f796c7703",
+              "table": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "CLOSING-EC133-P31",
+        "qid": "Q19896440",
+        "external_id": "zona9:EC133",
+        "institution_name": "Museo de la Ciudad",
+        "property": "P31",
+        "current_value": [
+          "Q33506"
+        ],
+        "proposed_value": "Q16735822",
+        "source_urls": [
+          "https://museosquito.gob.ec/espacios/museo-de-la-ciudad/"
+        ],
+        "source_date": "2026-11-29T14:48:26.560560+00:00",
+        "evidence": "La red municipal caracteriza el espacio como museo de historia y memoria social.",
+        "justification": "Añadir la declaración específica sin borrar tipos o territorios compatibles. El documento y la comprobación técnica no sustituyen la revisión humana.",
+        "expected_impact": "Expresar la temática histórica mediante un tipo estructurado; no alterar horarios contradictorios.",
+        "status": "pending-review",
+        "reviewer": "",
+        "reviewed_at": null,
+        "review_history": [],
+        "identity_confirmed": false,
+        "independent_source_confirmed": false,
+        "source_content_checked": false,
+        "missing_evidence": [
+          "Revisión humana documentada de identidad, fuente y valor antes de editar."
+        ],
+        "scope": "complementary",
+        "documentary_support": "source-content-checked; team-review-pending",
+        "already_present": false,
+        "api_revision": 2441970116,
+        "contributions": [
+          {
+            "contributor": "Documento de trabajo del equipo Eternal Horizon",
+            "original_id": "04-P31",
+            "commit": "local-closing-document",
+            "original": {
+              "file": "Mapa_Vivo_Propuestas_Wikidata.docx",
+              "sha256": "206180f11924a9cd31a3068d2e6fa52f8bfe98ed51f2acc15307569f796c7703",
+              "table": 4
+            }
+          }
+        ]
+      },
+      {
+        "id": "CLOSING-EC122-P31",
+        "qid": "Q18416972",
+        "external_id": "zona9:EC122",
+        "institution_name": "Museo Casa de Sucre",
+        "property": "P31",
+        "current_value": [
+          "Q33506"
+        ],
+        "proposed_value": "Q16735822",
+        "source_urls": [
+          "https://museosquito.gob.ec/espacios/museo-casa-de-sucre/"
+        ],
+        "source_date": "2026-11-29T14:48:26.560560+00:00",
+        "evidence": "La ficha municipal describe una casa museo que interpreta la residencia de Sucre y procesos históricos de independencia.",
+        "justification": "Añadir la declaración específica sin borrar tipos o territorios compatibles. El documento y la comprobación técnica no sustituyen la revisión humana.",
+        "expected_impact": "Mejorar recuperación por tipología histórica, conservando la clase genérica compatible.",
+        "status": "pending-review",
+        "reviewer": "",
+        "reviewed_at": null,
+        "review_history": [],
+        "identity_confirmed": false,
+        "independent_source_confirmed": false,
+        "source_content_checked": false,
+        "missing_evidence": [
+          "Revisión humana documentada de identidad, fuente y valor antes de editar."
+        ],
+        "scope": "complementary",
+        "documentary_support": "source-content-checked; team-review-pending",
+        "already_present": false,
+        "api_revision": 2422374189,
+        "contributions": [
+          {
+            "contributor": "Documento de trabajo del equipo Eternal Horizon",
+            "original_id": "05-P31",
+            "commit": "local-closing-document",
+            "original": {
+              "file": "Mapa_Vivo_Propuestas_Wikidata.docx",
+              "sha256": "206180f11924a9cd31a3068d2e6fa52f8bfe98ed51f2acc15307569f796c7703",
+              "table": 5
+            }
+          }
+        ]
+      },
+      {
+        "id": "CLOSING-EC173-P131",
+        "qid": "Q21869596",
+        "external_id": "zona9:EC173",
+        "institution_name": "Museo Intiñán",
+        "property": "P131",
+        "current_value": [
+          "Q2900"
+        ],
+        "proposed_value": "Q1002025",
+        "source_urls": [
+          "https://museosquito.gob.ec/espacios/museo-de-sitio-intinan/"
+        ],
+        "source_date": "2026-11-29T14:48:26.560560+00:00",
+        "evidence": "La ficha municipal ubica el museo en San Antonio de Pichincha. La API de Q1002025 describe una parroquia rural del DMQ y enlaza esa categoría en Commons, pero carece de etiquetas ES/EN en esta captura.",
+        "justification": "Añadir la declaración específica sin borrar tipos o territorios compatibles. El documento y la comprobación técnica no sustituyen la revisión humana.",
+        "expected_impact": "Precisar pertenencia parroquial conservando Quito si es compatible; confirmar antes la identidad administrativa exacta.",
+        "status": "needs-evidence",
+        "reviewer": "",
+        "reviewed_at": null,
+        "review_history": [],
+        "identity_confirmed": false,
+        "independent_source_confirmed": false,
+        "source_content_checked": false,
+        "missing_evidence": [
+          "Revisión humana documentada de identidad, fuente y valor antes de editar.",
+          "Confirmar el QID de San Antonio de Pichincha con una identidad territorial inequívoca; la falta de etiqueta no invalida por sí sola la entidad."
+        ],
+        "scope": "complementary",
+        "documentary_support": "administrative-identity-check-pending",
+        "already_present": false,
+        "api_revision": 2475701866,
+        "contributions": [
+          {
+            "contributor": "Documento de trabajo del equipo Eternal Horizon",
+            "original_id": "06-P131",
+            "commit": "local-closing-document",
+            "original": {
+              "file": "Mapa_Vivo_Propuestas_Wikidata.docx",
+              "sha256": "206180f11924a9cd31a3068d2e6fa52f8bfe98ed51f2acc15307569f796c7703",
+              "table": 6
+            }
+          }
+        ]
+      }
+    ],
+    "clarifications": [
+      {
+        "qid": "Q6034022",
+        "property": "P131",
+        "from": "Quito",
+        "to": "Q2900",
+        "source_document_sha256": "206180f11924a9cd31a3068d2e6fa52f8bfe98ed51f2acc15307569f796c7703",
+        "reason": "El documento final propone explícitamente Quito Q2900; aclaración de valor sugerido, sin aprobar ni editar la declaración."
+      },
+      {
+        "qid": "Q5334343",
+        "property": "P131",
+        "from": "Quito",
+        "to": "Q2900",
+        "source_document_sha256": "206180f11924a9cd31a3068d2e6fa52f8bfe98ed51f2acc15307569f796c7703",
+        "reason": "El documento final propone explícitamente Quito Q2900; aclaración de valor sugerido, sin aprobar ni editar la declaración."
+      }
+    ],
+    "vicky_note": "pending-not-received",
+    "baseline": {
+      "total": 26,
+      "kinds": {
+        "existing-item": 17,
+        "creation": 4,
+        "identity": 0,
+        "uncertain": 5
+      },
+      "ids": [
+        "proposal-d140c8e020fdd59f",
+        "proposal-6c3aa2693a282649",
+        "proposal-e1a9bbb667345ca5",
+        "proposal-1c0b6cab1bc77abd",
+        "proposal-b654f39b0a319ba5",
+        "proposal-ca3517c06c49a486",
+        "proposal-25398197c587989c",
+        "JR-MV-06-P31",
+        "Z9-EC130-2",
+        "Z9-EC130-3",
+        "Z9-EC159-5",
+        "Z9-EC159-6",
+        "Z9-EC151-7",
+        "Z9-EC162-8",
+        "Z9-EC130-9",
+        "WORD-WF-0d6e33c2373bb19e52fac053",
+        "WORD-WF-98166580d256018d011794d7",
+        "WORD-WF-505d5e54327c5ca921f92a8c",
+        "JOKABEL-FINAL-Z9-02",
+        "JOKABEL-FINAL-Z9-04",
+        "JOKABEL-FINAL-Z9-05",
+        "JOKABEL-FINAL-Z9-06",
+        "JOKABEL-FINAL-Z9-07",
+        "JOKABEL-FINAL-Z9-08",
+        "JOKABEL-FINAL-Z9-09",
+        "JOKABEL-FINAL-Z9-10"
+      ]
+    }
+  },
+  "public_profile": "factual-minimum-v1"
+}
