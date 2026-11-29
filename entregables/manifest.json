@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "application_base_commit": "6d733f0",
+  "status": "awaiting-user-final-documents",
+  "documents_received": false,
+  "selection_approved": false,
+  "publication_approved": false,
+  "files": [],
+  "note": "Only final documents personally supplied and explicitly approved by the user may be included. No historical draft is selected."
+}
